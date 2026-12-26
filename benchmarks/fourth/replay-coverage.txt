@@ -1,0 +1,17 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 868 15454 112 283 72 1757 1562 20 19 0
+arm64 434 6523 15 117 15 747 644 15 15 0
+jpeg 312 6848 31 70 29 0 0 0 0 0
+kiss 124 3335 11 50 9 273 201 8 8 0
+recast 432 5271 70 163 34 1484 1361 12 11 0
+x64 434 8931 97 166 57 1010 918 5 4 0
+Remaining opaque instructions [('idiv', 67), ('rep', 14), ('ldpsw', 13), ('sbb', 6), ('mov', 5), ('bt', 3), ('div', 2), ('xchg', 2)]
+Changes by build and function, previous hit, current hit, IDA hit
+arm64_clang_2_recast rcCalcGridSize True False True
+arm64_clang_s_recast rcCalcGridSize True False True
+arm64_gcc_s_recast rcCalcGridSize True False True
+x64_clang_0_recast rcCalcGridSize True False True
+x64_clang_2_recast rcCalcGridSize True False True
+x64_gcc_0_recast rcCalcGridSize True False True
+x64_gcc_2_recast rcCalcGridSize True False True
+x64_gcc_s_recast rcCalcGridSize True False True

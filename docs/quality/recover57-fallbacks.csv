@@ -1,0 +1,24 @@
+Address,Previous,Current,Indirect exits,Unknown entry names,Unavailable values after calls,Notes
+0x100001b74,Registers,PartialSsa,3,,1,unresolved indirect branch at 0x100001c80 | unresolved indirect branch at 0x100001cc8 | unresolved indirect branch at 0x100001dd8
+0x100004b9c,Registers,PartialSsa,0,unknown_entry_x9,3,"3 register values unavailable after calls, marked unknown_after_call"
+0x100005ad0,Registers,PartialSsa,0,unknown_entry_x11,0,
+0x10000e388,Registers,PartialSsa,0,unknown_entry_x8,0,
+0x10000ef4c,Registers,PartialSsa,0,unknown_entry_x12 unknown_entry_x14,2,"incomplete callee arguments marked with ... | 1 register values unavailable after calls, marked unknown_after_call"
+0x100010ffc,Registers,PartialSsa,0,unknown_entry_x11 unknown_entry_x12 unknown_entry_x13 unknown_entry_x14 unknown_entry_x16,6,"incomplete callee arguments marked with ... | 6 register values unavailable after calls, marked unknown_after_call"
+0x100014b70,Registers,PartialSsa,2,,163,"control stops at 0x100016818 | unresolved indirect branch at 0x100015768 | unresolved indirect branch at 0x1000157a0 | unresolved flag dependencies in 34 condition values | 121 register values unavailable after calls, marked unknown_after_call"
+0x10001b2f0,Registers,PartialSsa,0,unknown_entry_v8 unknown_entry_v9,8,"control stops at 0x10001d4b0 | unresolved indirect call at 0x10001baf0 | unresolved indirect call at 0x10001d244 | unresolved indirect call at 0x10001d300 | unresolved indirect call at 0x10001d354 | incomplete callee arguments marked with ... | 4 register values unavailable after calls, marked unknown_after_call"
+0x10001fbcc,Registers,PartialSsa,1,,0,unresolved indirect branch at 0x10001fbe4
+0x1000206c4,Registers,PartialSsa,1,,0,unresolved indirect branch at 0x1000206dc
+0x100022ef4,Registers,PartialSsa,1,unknown_entry_x8,0,unresolved indirect branch at 0x100022f04
+0x100022f94,Registers,PartialSsa,1,unknown_entry_x21 unknown_entry_x8,0,unresolved indirect branch at 0x100022f98 | 1 unproven entry registers retained as unknown_entry values
+0x100022fe4,Registers,PartialSsa,0,unknown_entry_x8,0,
+0x100023218,Registers,Registers,0,,0,control leaves estimated function range at 0x100023280
+0x10002ba7c,Registers,PartialSsa,1,,0,unresolved indirect branch at 0x10002bb38 | unresolved indirect call at 0x10002bd00 | unresolved indirect call at 0x10002bd68 | unresolved indirect call at 0x10002bda0 | unresolved indirect call at 0x10002bdd0 | unresolved indirect call at 0x10002bdec | incomplete callee arguments marked with ...
+0x10002c0d0,Registers,PartialSsa,1,unknown_entry_v0 unknown_entry_v1 unknown_entry_v16 unknown_entry_v2 unknown_entry_v3 unknown_entry_v4 unknown_entry_v5 unknown_entry_v6 unknown_entry_v7 unknown_entry_x10 unknown_entry_x11 unknown_entry_x12 unknown_entry_x13 unknown_entry_x14 unknown_entry_x15,15,"unresolved indirect call at 0x10002c33c | unresolved indirect branch at 0x10002c370 | unresolved indirect call at 0x10002c384 | unresolved indirect call at 0x10002c3d4 | 15 register values unavailable after calls, marked unknown_after_call"
+0x10002ced0,Registers,PartialSsa,1,,0,unresolved indirect call at 0x10002cf2c | unresolved indirect call at 0x10002cf5c | unresolved indirect call at 0x10002cfb4 | unresolved indirect call at 0x10002d010 | unresolved indirect branch at 0x10002d058
+0x10002e5c0,Registers,PartialSsa,1,,0,unresolved indirect call at 0x10002e5f4 | unresolved indirect branch at 0x10002e624
+0x10002e6f0,Registers,PartialSsa,1,,0,unresolved indirect call at 0x10002e72c | unresolved indirect branch at 0x10002e76c
+0x10002ee9c,Registers,PartialSsa,0,unknown_entry_v8 unknown_entry_v9,1,"unresolved indirect call at 0x10002f0d0 | unresolved indirect call at 0x10002f0e8 | unresolved indirect call at 0x10002f274 | unresolved indirect call at 0x10002f2f0 | unresolved indirect call at 0x10002f308 | unresolved indirect call at 0x10002f33c | 1 register values unavailable after calls, marked unknown_after_call"
+0x10002f384,Registers,PartialSsa,2,,0,unresolved indirect branch at 0x10002f414 | unresolved indirect branch at 0x10002f450
+0x100030080,Registers,PartialSsa,1,,0,unresolved indirect branch at 0x1000300c0 | incomplete callee arguments marked with ...
+0x100031658,Registers,PartialSsa,1,,59,"control stops at 0x100032d90 | unresolved indirect branch at 0x100031774 | incomplete callee arguments marked with ... | 50 register values unavailable after calls, marked unknown_after_call"

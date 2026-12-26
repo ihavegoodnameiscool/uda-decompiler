@@ -1,0 +1,16 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 868 15454 3429 283 115 1757 1566 20 19 0
+arm64 434 6523 2806 117 43 747 648 15 15 0
+jpeg 312 6848 3257 70 53 0 0 0 0 0
+kiss 124 3335 47 50 13 273 201 8 8 0
+recast 432 5271 125 163 49 1484 1365 12 11 0
+x64 434 8931 623 166 72 1010 918 5 4 0
+Remaining opaque instructions [('shl', 1274), ('shrn2', 245), ('pmuludq', 205), ('smlal', 138), ('mul', 132), ('smlal2', 122), ('sshll', 97), ('psrlq', 96), ('smull', 94), ('sshll2', 88), ('saddl2', 82), ('saddl', 82), ('psllq', 78), ('idiv', 67), ('pcmpgtd', 67), ('smull2', 64), ('ssubl2', 46), ('ssubl', 46), ('zip1', 40), ('zip2', 40)]
+Changes by build and function, previous hit, current hit, IDA hit
+arm64_clang_2_recast rcCalcGridSize True False True
+arm64_clang_s_recast rcCalcGridSize True False True
+x64_clang_0_recast rcCalcGridSize True False True
+x64_clang_2_recast rcCalcGridSize True False True
+x64_gcc_0_recast rcCalcGridSize True False True
+x64_gcc_2_recast rcCalcGridSize True False True
+x64_gcc_s_recast rcCalcGridSize True False True

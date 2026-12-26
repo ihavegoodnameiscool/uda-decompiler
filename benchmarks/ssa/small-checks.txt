@@ -1,0 +1,20 @@
+x86_64-linux-gnu -O0 weighted passed
+x86_64-linux-gnu -O0 clamp passed
+x86_64-linux-gnu -O0 pick passed
+x86_64-linux-gnu -O0 checksum passed
+x86_64-linux-gnu -O2 weighted passed
+x86_64-linux-gnu -O2 clamp passed
+x86_64-linux-gnu -O2 pick passed
+x86_64-linux-gnu -O2 checksum passed
+thumbv7m-none-eabi -O0 weighted passed
+thumbv7m-none-eabi -O0 clamp passed
+thumbv7m-none-eabi -O0 pick passed
+thumbv7m-none-eabi -O0 checksum passed
+thumbv7m-none-eabi -O2 weighted passed
+thumbv7m-none-eabi -O2 clamp passed
+thumbv7m-none-eabi -O2 pick passed
+thumbv7m-none-eabi -O2 checksum passed
+Stripped ELF recovered four disjoint function ranges
+Thumb VFP matched eight register effects
+ida 16 of 16
+uda 16 of 16

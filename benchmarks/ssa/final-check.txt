@@ -1,0 +1,11 @@
+ssa-expanded 2808 byte-identical
+ssa-fifth 864 byte-identical
+ssa-new 868 byte-identical
+ssa-previous 1019 byte-identical
+ssa-second 1210 byte-identical
+ssa-semantic 16 byte-identical
+ssa-third 905 byte-identical
+ssa360 360 byte-identical
+decbench 250 byte-identical
+{'functions': 84, 'instructions': 3451, 'direct_transfers': 556}
+250/250 passed standalone C syntax checking

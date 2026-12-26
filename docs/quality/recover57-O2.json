@@ -1,0 +1,116 @@
+{
+  "arity_agreement": [
+    801,
+    801
+  ],
+  "arity_compared": 823,
+  "changed": 308,
+  "columns": [
+    "Previous UDA",
+    "Current UDA",
+    "IDA"
+  ],
+  "excess_gotos": [
+    405,
+    332
+  ],
+  "ida_only_count": 92,
+  "matched": 1146,
+  "metrics": [
+    {
+      "breaks": 1706,
+      "casts": 3086,
+      "continues": 204,
+      "deep_expressions": 507,
+      "deep_lines": 8842,
+      "fields": 697,
+      "for_loops": 1,
+      "gotos": 2268,
+      "indexed": 1819,
+      "indirect_calls": 555,
+      "labels": 1272,
+      "lines": 56201,
+      "locals": 9369,
+      "long_lines": 253,
+      "max_depth": 12,
+      "one_shot": 171,
+      "single_use": 2234,
+      "unknown_values": 313,
+      "updates": 1503
+    },
+    {
+      "breaks": 1731,
+      "casts": 2131,
+      "continues": 183,
+      "deep_expressions": 587,
+      "deep_lines": 9086,
+      "fields": 814,
+      "for_loops": 1,
+      "gotos": 2177,
+      "indexed": 1867,
+      "indirect_calls": 381,
+      "labels": 1213,
+      "lines": 53830,
+      "locals": 10017,
+      "long_lines": 444,
+      "max_depth": 12,
+      "one_shot": 172,
+      "single_use": 1904,
+      "unknown_values": 628,
+      "updates": 1097
+    },
+    {
+      "breaks": 384,
+      "casts": 9002,
+      "continues": 44,
+      "deep_expressions": 156,
+      "deep_lines": 14186,
+      "fields": 86,
+      "for_loops": 131,
+      "gotos": 2771,
+      "indexed": 5172,
+      "indirect_calls": 187,
+      "labels": 1551,
+      "lines": 64432,
+      "locals": 8203,
+      "long_lines": 9,
+      "max_depth": 13,
+      "one_shot": 0,
+      "single_use": 1591,
+      "unknown_values": 0,
+      "updates": 2094
+    }
+  ],
+  "rendering_all": [
+    {
+      "PartialSsa": 190,
+      "Registers": 23,
+      "Ssa": 944
+    },
+    {
+      "PartialSsa": 212,
+      "Registers": 1,
+      "Ssa": 944
+    }
+  ],
+  "sha256": "4b1f7ad8e57345a9c4a53e6e6b16212350d8a4392d853a3801d14ff7c13d1d93",
+  "tag_candidates": 1,
+  "type_matches": [
+    110,
+    110
+  ],
+  "typed_formals": 143,
+  "uda_only": [
+    "0x100002a30",
+    "0x100002a34",
+    "0x100002a38",
+    "0x100002a3c",
+    "0x100002a40",
+    "0x100010854",
+    "0x100010904",
+    "0x10001098c",
+    "0x100024a94",
+    "0x1000271d4",
+    "0x100030624"
+  ]
+}

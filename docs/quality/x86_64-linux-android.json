@@ -1,0 +1,114 @@
+{
+  "corpus": 1,
+  "scores": [
+    {
+      "calls": 2,
+      "checked_memory": 800,
+      "checked_returns": 4800,
+      "functions": 12,
+      "ida": {
+        "bodies": 12,
+        "boolean_results": 0,
+        "pointer_parameters": 1,
+        "two_parameters": 12,
+        "without_goto": 12
+      },
+      "missing": [],
+      "opt": 0,
+      "phi_nodes": 7,
+      "ssa": 12,
+      "typed_bodies": 12,
+      "uda": {
+        "bodies": 12,
+        "boolean_results": 1,
+        "pointer_parameters": 2,
+        "two_parameters": 12,
+        "without_goto": 12
+      },
+      "unknown_types": 0,
+      "warnings": 0
+    },
+    {
+      "calls": 2,
+      "checked_memory": 800,
+      "checked_returns": 4800,
+      "functions": 12,
+      "ida": {
+        "bodies": 12,
+        "boolean_results": 0,
+        "pointer_parameters": 1,
+        "two_parameters": 12,
+        "without_goto": 11
+      },
+      "missing": [],
+      "opt": 1,
+      "phi_nodes": 8,
+      "ssa": 12,
+      "typed_bodies": 12,
+      "uda": {
+        "bodies": 12,
+        "boolean_results": 1,
+        "pointer_parameters": 2,
+        "two_parameters": 12,
+        "without_goto": 11
+      },
+      "unknown_types": 0,
+      "warnings": 0
+    },
+    {
+      "calls": 2,
+      "checked_memory": 800,
+      "checked_returns": 4800,
+      "functions": 12,
+      "ida": {
+        "bodies": 12,
+        "boolean_results": 0,
+        "pointer_parameters": 1,
+        "two_parameters": 12,
+        "without_goto": 11
+      },
+      "missing": [],
+      "opt": 2,
+      "phi_nodes": 8,
+      "ssa": 12,
+      "typed_bodies": 12,
+      "uda": {
+        "bodies": 12,
+        "boolean_results": 1,
+        "pointer_parameters": 2,
+        "two_parameters": 12,
+        "without_goto": 11
+      },
+      "unknown_types": 0,
+      "warnings": 0
+    },
+    {
+      "calls": 2,
+      "checked_memory": 800,
+      "checked_returns": 4800,
+      "functions": 12,
+      "ida": {
+        "bodies": 12,
+        "boolean_results": 0,
+        "pointer_parameters": 1,
+        "two_parameters": 12,
+        "without_goto": 11
+      },
+      "missing": [],
+      "opt": 3,
+      "phi_nodes": 8,
+      "ssa": 12,
+      "typed_bodies": 12,
+      "uda": {
+        "bodies": 12,
+        "boolean_results": 1,
+        "pointer_parameters": 2,
+        "two_parameters": 12,
+        "without_goto": 11
+      },
+      "unknown_types": 0,
+      "warnings": 0
+    }
+  ],
+  "target": "x86_64-linux-android"
+}

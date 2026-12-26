@@ -1,0 +1,32 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 864 111 111 44 44 1165 1139 7 0 0
+arm64 432 17 17 6 6 606 590 0 0 0
+ray 432 6 6 5 5 487 461 0 0 0
+speex 432 105 105 39 39 678 678 7 0 0
+x64 432 94 94 38 38 559 549 7 0 0
+Remaining opaque instructions [('div', 52), ('idiv', 23), ('mul', 8), ('ld2', 6), ('sbb', 6), ('rep', 5), ('ld4', 4), ('st2', 3), ('ld1r', 3), ('add', 1)]
+Changes by build and function, previous hit, current hit, IDA hit
+arm64_clang_0_speex jitter_buffer_tick False True True
+arm64_clang_2_ray Vector4Length False True True
+arm64_clang_2_speex jitter_buffer_tick False True True
+arm64_clang_2_speex jitter_buffer_remaining_span False True True
+arm64_clang_s_ray QuaternionLength False True True
+arm64_clang_s_ray Vector3Distance False True True
+arm64_clang_s_ray Vector4Length False True True
+arm64_clang_s_ray Vector2Distance False True True
+arm64_clang_s_speex jitter_buffer_tick False True True
+arm64_gcc_0_speex update_timings False True True
+arm64_gcc_2_ray Vector4Length False True False
+arm64_gcc_2_ray Vector2Distance False True False
+arm64_gcc_2_ray Vector3Distance False True False
+arm64_gcc_s_ray QuaternionNormalize False True True
+arm64_gcc_s_ray Vector3OrthoNormalize False True True
+arm64_gcc_s_ray QuaternionFromVector3ToVector3 False True True
+x64_clang_0_ray Vector3RotateByAxisAngle False True True
+x64_clang_0_ray Vector3Normalize False True True
+x64_clang_0_ray QuaternionToAxisAngle False True True
+x64_clang_2_ray Vector2Length False True False
+x64_clang_s_ray Vector3Length False True False
+x64_gcc_2_ray Vector3Distance False True False
+x64_gcc_2_ray QuaternionLength False True False
+x64_gcc_2_ray Vector2Length False True False

@@ -1,0 +1,16 @@
+[package]
+name = "uda"
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+uda-core = { path = "../uda-core" }
+clap = { version = "4", features = ["derive"] }
+serde_json = "1"
+uda-analysis = { path = "../uda-analysis" }
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,0 +1,466 @@
+{
+  "shared_functions": 243,
+  "previous": 73,
+  "current": 88,
+  "ida": 77,
+  "focus_count": 17,
+  "recovered": 14,
+  "functions": [
+    {
+      "file": "bin_015.c",
+      "function": "fill_inbuf",
+      "architecture": "ELF64-x86-64",
+      "ida_exact": [
+        "type_match"
+      ],
+      "previous_exact": [],
+      "current_exact": [],
+      "shared": {
+        "byte_match": {
+          "previous": 0.09090909090909091,
+          "current": 0.1875,
+          "ida": 0.3815789473684211
+        },
+        "ged": {
+          "previous": 61.0,
+          "current": 2.0,
+          "ida": 4.0
+        },
+        "type_match": {
+          "previous": 0.5,
+          "current": 0.5,
+          "ida": 1.0
+        }
+      }
+    },
+    {
+      "file": "bin_024.c",
+      "function": "sendAccel",
+      "architecture": "ELF32-ARM",
+      "ida_exact": [
+        "type_match"
+      ],
+      "previous_exact": [],
+      "current_exact": [],
+      "shared": {
+        "ged": {
+          "previous": 3.0,
+          "current": 3.0,
+          "ida": 3.0
+        },
+        "type_match": {
+          "previous": 0.0,
+          "current": 0.0,
+          "ida": 1.0
+        }
+      }
+    },
+    {
+      "file": "bin_067.c",
+      "function": "user_name",
+      "architecture": "ELF64-x86-64",
+      "ida_exact": [
+        "ged"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "ged"
+      ],
+      "shared": {
+        "byte_match": {
+          "previous": 0.13385826771653545,
+          "current": 0.13385826771653545,
+          "ida": 0.6521739130434783
+        },
+        "ged": {
+          "previous": 5.0,
+          "current": 0.0,
+          "ida": 0.0
+        },
+        "type_match": {
+          "previous": 0.6,
+          "current": 0.6,
+          "ida": 0.6
+        }
+      }
+    },
+    {
+      "file": "bin_070.c",
+      "function": "usart_set_baudrate",
+      "architecture": "ELF32-ARM",
+      "ida_exact": [
+        "ged",
+        "type_match"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "ged"
+      ],
+      "shared": {
+        "ged": {
+          "previous": 4.0,
+          "current": 0.0,
+          "ida": 0.0
+        },
+        "type_match": {
+          "previous": 0.6666666666666666,
+          "current": 0.3333333333333333,
+          "ida": 1.0
+        }
+      }
+    },
+    {
+      "file": "bin_074.c",
+      "function": "read_files",
+      "architecture": "ELF64-x86-64",
+      "ida_exact": [
+        "ged"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "ged"
+      ],
+      "shared": {
+        "byte_match": {
+          "previous": 0.056417489421720736,
+          "current": 0.0893371757925072,
+          "ida": 0.3359073359073359
+        },
+        "ged": {
+          "previous": 5.0,
+          "current": 0.0,
+          "ida": 0.0
+        },
+        "type_match": {
+          "previous": 0.0,
+          "current": 0.0,
+          "ida": 0.4
+        }
+      }
+    },
+    {
+      "file": "bin_112.c",
+      "function": "print_problem",
+      "architecture": "ELF64-x86-64",
+      "ida_exact": [
+        "ged"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "ged"
+      ],
+      "shared": {
+        "byte_match": {
+          "previous": 0.17263843648208468,
+          "current": 0.1821138211382114,
+          "ida": 0.6779661016949152
+        },
+        "ged": {
+          "previous": 5.0,
+          "current": 0.0,
+          "ida": 0.0
+        },
+        "type_match": {
+          "previous": 0.5,
+          "current": 0.5,
+          "ida": 0.6666666666666666
+        }
+      }
+    },
+    {
+      "file": "bin_120.c",
+      "function": "i2cWait",
+      "architecture": "ELF32-ARM",
+      "ida_exact": [
+        "ged"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "ged"
+      ],
+      "shared": {
+        "ged": {
+          "previous": 15.0,
+          "current": 0.0,
+          "ida": 0.0
+        },
+        "type_match": {
+          "previous": 0.3333333333333333,
+          "current": 0.3333333333333333,
+          "ida": 0.4
+        }
+      }
+    },
+    {
+      "file": "bin_130.c",
+      "function": "validate_trigname",
+      "architecture": "ELF64-x86-64",
+      "ida_exact": [
+        "ged"
+      ],
+      "previous_exact": [],
+      "current_exact": [],
+      "shared": {
+        "byte_match": {
+          "previous": 0.11891891891891893,
+          "current": 0.23076923076923078,
+          "ida": 0.36363636363636365
+        },
+        "ged": {
+          "previous": 45.0,
+          "current": 8.0,
+          "ida": 0.0
+        },
+        "type_match": {
+          "previous": 0.0,
+          "current": 0.0,
+          "ida": 0.0
+        }
+      }
+    },
+    {
+      "file": "bin_144.c",
+      "function": "console_getc",
+      "architecture": "ELF32-ARM",
+      "ida_exact": [
+        "type_match"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "type_match"
+      ],
+      "shared": {
+        "ged": {
+          "previous": 18.0,
+          "current": 18.0,
+          "ida": 8.0
+        },
+        "type_match": {
+          "previous": 0.5,
+          "current": 1.0,
+          "ida": 1.0
+        }
+      }
+    },
+    {
+      "file": "bin_147.c",
+      "function": "perror_fatal",
+      "architecture": "ELF64-x86-64",
+      "ida_exact": [
+        "ged",
+        "type_match"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "ged"
+      ],
+      "shared": {
+        "byte_match": {
+          "previous": 0.04205607476635514,
+          "current": 0.2,
+          "ida": 0.5
+        },
+        "ged": {
+          "previous": 132.0,
+          "current": 0.0,
+          "ida": 0.0
+        },
+        "type_match": {
+          "previous": 0.0,
+          "current": 0.0,
+          "ida": 1.0
+        }
+      }
+    },
+    {
+      "file": "bin_154.c",
+      "function": "rl_message",
+      "architecture": "ELF64-x86-64",
+      "ida_exact": [
+        "ged"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "ged"
+      ],
+      "shared": {
+        "byte_match": {
+          "previous": 0.06086956521739131,
+          "current": 0.04918032786885246,
+          "ida": 0.38461538461538464
+        },
+        "ged": {
+          "previous": 10.0,
+          "current": 0.0,
+          "ida": 0.0
+        },
+        "type_match": {
+          "previous": 0.0,
+          "current": 0.0,
+          "ida": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "file": "bin_159.c",
+      "function": "PartialCRC",
+      "architecture": "PE32-i386",
+      "ida_exact": [
+        "type_match"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "type_match"
+      ],
+      "shared": {
+        "ged": {
+          "previous": 3.0,
+          "current": 3.0,
+          "ida": 7.0
+        },
+        "type_match": {
+          "previous": 0.3333333333333333,
+          "current": 1.0,
+          "ida": 1.0
+        }
+      }
+    },
+    {
+      "file": "bin_185.c",
+      "function": "print_line_tail",
+      "architecture": "ELF64-x86-64",
+      "ida_exact": [
+        "ged"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "ged"
+      ],
+      "shared": {
+        "byte_match": {
+          "previous": 0.18716577540106952,
+          "current": 0.18947368421052632,
+          "ida": 0.3364485981308411
+        },
+        "ged": {
+          "previous": 25.0,
+          "current": 0.0,
+          "ida": 0.0
+        },
+        "type_match": {
+          "previous": 0.6,
+          "current": 0.6,
+          "ida": 0.4
+        }
+      }
+    },
+    {
+      "file": "bin_196.c",
+      "function": "bsOpenReadStream",
+      "architecture": "ELF64-x86-64",
+      "ida_exact": [
+        "ged"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "ged"
+      ],
+      "shared": {
+        "byte_match": {
+          "previous": 0.0891089108910891,
+          "current": 0.25,
+          "ida": 0.391304347826087
+        },
+        "ged": {
+          "previous": 28.0,
+          "current": 0.0,
+          "ida": 0.0
+        },
+        "type_match": {
+          "previous": 0.0,
+          "current": 0.0,
+          "ida": 0.0
+        }
+      }
+    },
+    {
+      "file": "bin_198.c",
+      "function": "IRC_Connect",
+      "architecture": "PE32-i386",
+      "ida_exact": [
+        "ged"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "ged"
+      ],
+      "shared": {
+        "ged": {
+          "previous": 9.0,
+          "current": 0.0,
+          "ida": 0.0
+        },
+        "type_match": {
+          "previous": 0.0,
+          "current": 0.0,
+          "ida": 0.42857142857142855
+        }
+      }
+    },
+    {
+      "file": "bin_220.c",
+      "function": "close_files",
+      "architecture": "ELF64-x86-64",
+      "ida_exact": [
+        "type_match"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "type_match"
+      ],
+      "shared": {
+        "byte_match": {
+          "previous": 0.21705426356589147,
+          "current": 0.21705426356589147,
+          "ida": 0.5017667844522968
+        },
+        "ged": {
+          "previous": 28.0,
+          "current": 28.0,
+          "ida": 28.0
+        },
+        "type_match": {
+          "previous": 0.0,
+          "current": 1.0,
+          "ida": 1.0
+        }
+      }
+    },
+    {
+      "file": "bin_222.c",
+      "function": "xmemcmpi",
+      "architecture": "PE32-i386",
+      "ida_exact": [
+        "ged",
+        "type_match"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "ged",
+        "type_match"
+      ],
+      "shared": {
+        "ged": {
+          "previous": 5.0,
+          "current": 0.0,
+          "ida": 0.0
+        },
+        "type_match": {
+          "previous": 0.0,
+          "current": 1.0,
+          "ida": 1.0
+        }
+      }
+    }
+  ]
+}

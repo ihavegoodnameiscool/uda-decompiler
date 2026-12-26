@@ -1,0 +1,9 @@
+group,cases,old,uda,ida,syntax,gain,loss,uda_closer,ida_closer
+all,718,270,270,294,716,0,0,104,222
+both_graphs,701,264,264,294,700,0,0,104,222
+libschrift,300,85,85,102,300,0,0,62,94
+utf8proc,418,185,185,192,416,0,0,42,128
+arm64,359,127,127,146,358,0,0,45,112
+x64,359,143,143,148,358,0,0,59,110
+multiple_branches,356,51,51,76,354,0,0,80,167
+shared_multiple_branches,345,51,51,76,344,0,0,80,167

@@ -1,0 +1,8 @@
+arm64 -O0 100 guard pairs x 144 inputs
+1792 incorrect results out of 14400
+arm64 -O2 100 guard pairs x 144 inputs
+1792 incorrect results out of 14400
+x86_64 -O0 100 guard pairs x 144 inputs
+1792 incorrect results out of 14400
+x86_64 -O2 100 guard pairs x 144 inputs
+1792 incorrect results out of 14400

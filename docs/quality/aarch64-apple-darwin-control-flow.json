@@ -1,0 +1,290 @@
+{
+  "corpus": 7,
+  "scores": [
+    {
+      "baseline": {
+        "bodies": 58,
+        "boolean_results": 1,
+        "loops": 8,
+        "pointer_parameters": 7,
+        "surface": {
+          "casts": 2,
+          "gotos": 0,
+          "indirect_calls": 11,
+          "locals": 137,
+          "single_use": 43
+        },
+        "switches": 1,
+        "two_parameters": 52,
+        "without_goto": 58
+      },
+      "calls": 44,
+      "checked_call_arguments": 88,
+      "checked_inputs": 104,
+      "checked_listings": 10848,
+      "checked_memory": 2712,
+      "checked_returns": 23504,
+      "dynamic_cases": 6,
+      "dynamic_sites": 7,
+      "forwarded_loads": 7,
+      "functions": 52,
+      "ida": {
+        "bodies": 58,
+        "boolean_results": 1,
+        "loops": 8,
+        "pointer_parameters": 9,
+        "surface": {
+          "casts": 51,
+          "gotos": 0,
+          "indirect_calls": 1,
+          "locals": 41,
+          "single_use": 7
+        },
+        "switches": 1,
+        "two_parameters": 52,
+        "without_goto": 58
+      },
+      "joined_loads": 3,
+      "missing": [],
+      "opt": 0,
+      "phi_nodes": 36,
+      "reused_loads": 3,
+      "sha256": "f89e638478bfda50ae21ddfa3d4b6235135b67d9369dbef4b6c4f12a29bd38fe",
+      "ssa": 52,
+      "typed_bodies": 52,
+      "uda": {
+        "bodies": 58,
+        "boolean_results": 1,
+        "loops": 8,
+        "pointer_parameters": 7,
+        "surface": {
+          "casts": 2,
+          "gotos": 0,
+          "indirect_calls": 11,
+          "locals": 137,
+          "single_use": 43
+        },
+        "switches": 1,
+        "two_parameters": 52,
+        "without_goto": 58
+      },
+      "unknown_targets": 0,
+      "unknown_types": 0,
+      "warnings": 0
+    },
+    {
+      "baseline": {
+        "bodies": 58,
+        "boolean_results": 1,
+        "loops": 3,
+        "pointer_parameters": 9,
+        "surface": {
+          "casts": 29,
+          "gotos": 0,
+          "indirect_calls": 7,
+          "locals": 85,
+          "single_use": 29
+        },
+        "switches": 1,
+        "two_parameters": 52,
+        "without_goto": 58
+      },
+      "calls": 51,
+      "checked_call_arguments": 102,
+      "checked_inputs": 104,
+      "checked_listings": 10848,
+      "checked_memory": 2712,
+      "checked_returns": 23504,
+      "dynamic_cases": 6,
+      "dynamic_sites": 13,
+      "forwarded_loads": 0,
+      "functions": 52,
+      "ida": {
+        "bodies": 58,
+        "boolean_results": 1,
+        "loops": 3,
+        "pointer_parameters": 7,
+        "surface": {
+          "casts": 128,
+          "gotos": 0,
+          "indirect_calls": 1,
+          "locals": 88,
+          "single_use": 28
+        },
+        "switches": 0,
+        "two_parameters": 52,
+        "without_goto": 58
+      },
+      "joined_loads": 0,
+      "missing": [],
+      "opt": 1,
+      "phi_nodes": 25,
+      "reused_loads": 0,
+      "sha256": "90c5519df5f0e8483b84002f4c8612bd208e72f90866e7c9d8313264b352ef4c",
+      "ssa": 52,
+      "typed_bodies": 52,
+      "uda": {
+        "bodies": 58,
+        "boolean_results": 1,
+        "loops": 3,
+        "pointer_parameters": 9,
+        "surface": {
+          "casts": 29,
+          "gotos": 0,
+          "indirect_calls": 7,
+          "locals": 85,
+          "single_use": 29
+        },
+        "switches": 1,
+        "two_parameters": 52,
+        "without_goto": 58
+      },
+      "unknown_targets": 0,
+      "unknown_types": 0,
+      "warnings": 0
+    },
+    {
+      "baseline": {
+        "bodies": 58,
+        "boolean_results": 1,
+        "loops": 3,
+        "pointer_parameters": 9,
+        "surface": {
+          "casts": 29,
+          "gotos": 0,
+          "indirect_calls": 7,
+          "locals": 85,
+          "single_use": 29
+        },
+        "switches": 1,
+        "two_parameters": 52,
+        "without_goto": 58
+      },
+      "calls": 51,
+      "checked_call_arguments": 102,
+      "checked_inputs": 104,
+      "checked_listings": 10848,
+      "checked_memory": 2712,
+      "checked_returns": 23504,
+      "dynamic_cases": 6,
+      "dynamic_sites": 13,
+      "forwarded_loads": 0,
+      "functions": 52,
+      "ida": {
+        "bodies": 58,
+        "boolean_results": 1,
+        "loops": 3,
+        "pointer_parameters": 7,
+        "surface": {
+          "casts": 128,
+          "gotos": 0,
+          "indirect_calls": 1,
+          "locals": 88,
+          "single_use": 28
+        },
+        "switches": 0,
+        "two_parameters": 52,
+        "without_goto": 58
+      },
+      "joined_loads": 0,
+      "missing": [],
+      "opt": 2,
+      "phi_nodes": 25,
+      "reused_loads": 0,
+      "sha256": "5aed4d82aece7c0135daceb9d4a58bd2c58e72d4b24093f7be4148baf4fe3f67",
+      "ssa": 52,
+      "typed_bodies": 52,
+      "uda": {
+        "bodies": 58,
+        "boolean_results": 1,
+        "loops": 3,
+        "pointer_parameters": 9,
+        "surface": {
+          "casts": 29,
+          "gotos": 0,
+          "indirect_calls": 7,
+          "locals": 85,
+          "single_use": 29
+        },
+        "switches": 1,
+        "two_parameters": 52,
+        "without_goto": 58
+      },
+      "unknown_targets": 0,
+      "unknown_types": 0,
+      "warnings": 0
+    },
+    {
+      "baseline": {
+        "bodies": 58,
+        "boolean_results": 1,
+        "loops": 3,
+        "pointer_parameters": 9,
+        "surface": {
+          "casts": 29,
+          "gotos": 0,
+          "indirect_calls": 7,
+          "locals": 90,
+          "single_use": 40
+        },
+        "switches": 1,
+        "two_parameters": 52,
+        "without_goto": 58
+      },
+      "calls": 52,
+      "checked_call_arguments": 104,
+      "checked_inputs": 104,
+      "checked_listings": 10848,
+      "checked_memory": 2712,
+      "checked_returns": 23504,
+      "dynamic_cases": 6,
+      "dynamic_sites": 13,
+      "forwarded_loads": 0,
+      "functions": 52,
+      "ida": {
+        "bodies": 58,
+        "boolean_results": 1,
+        "loops": 3,
+        "pointer_parameters": 7,
+        "surface": {
+          "casts": 142,
+          "gotos": 0,
+          "indirect_calls": 1,
+          "locals": 81,
+          "single_use": 26
+        },
+        "switches": 0,
+        "two_parameters": 52,
+        "without_goto": 58
+      },
+      "joined_loads": 0,
+      "missing": [],
+      "opt": 3,
+      "phi_nodes": 19,
+      "reused_loads": 0,
+      "sha256": "0ddd910b5f8331f8a1a6f074091238a01bca6bc7bbef3834b9bb0e5050ad7219",
+      "ssa": 52,
+      "typed_bodies": 52,
+      "uda": {
+        "bodies": 58,
+        "boolean_results": 1,
+        "loops": 3,
+        "pointer_parameters": 9,
+        "surface": {
+          "casts": 29,
+          "gotos": 0,
+          "indirect_calls": 7,
+          "locals": 90,
+          "single_use": 40
+        },
+        "switches": 1,
+        "two_parameters": 52,
+        "without_goto": 58
+      },
+      "unknown_targets": 0,
+      "unknown_types": 0,
+      "warnings": 0
+    }
+  ],
+  "target": "aarch64-apple-darwin"
+}

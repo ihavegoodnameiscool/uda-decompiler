@@ -1,0 +1,12 @@
+101 kernels -O0
+All kernels passed 65536 input groups
+101 kernels -O2
+All kernels passed 65536 input groups
+101 kernels -O2 -fsanitize=undefined
+All kernels passed 65536 input groups
+-O0
+32 SSA kernels passed 65536 input groups
+-O2
+32 SSA kernels passed 65536 input groups
+-O2 -fsanitize=undefined -fno-sanitize-recover=all
+32 SSA kernels passed 65536 input groups

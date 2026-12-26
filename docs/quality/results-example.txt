@@ -1,0 +1,40 @@
+// 0x2e0   Arm64   inferred integer inputs and result
+(bits64, bits64) _make_pair(bits64 arg1, bits64 arg2) {
+    return ((arg1 + arg2), (arg1 ^ arg2));
+}
+
+// 0x31c   Arm64   inferred integer inputs and result
+bits64 _consume_pair(bits64 arg1, bits64 arg2) {
+    bits64 result;
+    bits64 result_hi;
+    (result, result_hi) = _make_pair(arg1, arg2); /* 0x338 */
+    return (result - result_hi);
+}
+
+// 0x35c   Arm64   inferred integer inputs and result
+void _make_record(bits64 arg1, bits64 arg2, ptr out /* x8 */) {
+    store64(out, arg1);
+    store64((out + 8), arg2);
+    store64((out + 16), (arg1 + arg2));
+    return;
+}
+
+// 0x394   Arm64   inferred integer inputs and result
+bits64 _consume_record(bits64 arg1, bits64 arg2) {
+    bits64 buffer[3];
+    _make_record(arg1, arg2, out = buffer); /* 0x3b4 */
+    return ((buffer[0] ^ buffer[1]) + buffer[2]);
+}
+
+// 0x3d8   Arm64   inferred integer inputs and result
+bits64 _locals(bits64 arg1, bits64 arg2) {
+    bits32 local;
+    if (((u32(arg1) & 1) == 0)) {
+        local = u32((arg2 + 3));
+    } else {
+        local = u32(arg2);
+    }
+    bits64 result = _consume_pair(arg1, arg2); /* 0x41c */
+    return (result + local);
+}
+

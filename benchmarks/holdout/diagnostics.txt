@@ -1,0 +1,11 @@
+old Counter({'ok': 2632, 'uda: C export does not support this listing yet': 176})
+uda Counter({'ok': 2632, 'uda: C export does not support this listing yet': 176})
+ida Counter({'ok': 2705, 'parse': 75, 'no output': 28})
+uda lines vs old smaller equal larger 229 2167 236
+uda lines vs ida smaller equal larger 437 176 1994
+uda ged vs old smaller equal larger 10 2586 36
+uda ged vs ida smaller equal larger 482 924 1137
+arm64 exports 1242 1377
+x64 exports 1390 1403
+ida hits without requested starts 569
+separate IDA signature normalization, extra parsed and extra hits 29 3

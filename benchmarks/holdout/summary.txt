@@ -1,0 +1,29 @@
+unique project / names 439
+all 2808 546 545 682
+arm64 1404 251 250 338
+x64 1404 295 295 344
+clang 1368 241 240 284
+gcc 1440 305 305 398
+O0 504 146 145 254
+O1 576 102 102 114
+O2 576 91 91 93
+O3 576 75 75 77
+Os 576 132 132 144
+math 648 141 141 176
+pugi 720 171 171 198
+tiny 720 169 169 206
+yaml 720 65 64 102
+0 754 417 417 423
+1 471 110 110 144
+2 1583 19 18 115
+c 1368 206 205 278
+cpp 1440 340 340 404
+old output parsed median 2632 2632 51.0
+uda output parsed median 2632 2632 50.0
+ida output parsed median 2780 2705 29.0
+uda vs old common 2632 hits 545 546 lower ged 10 36
+uda only 0 old only 1
+uda vs ida common 2543 hits 536 667 lower ged 482 1137
+uda only 28 ida only 165
+ida requested starts 332
+timeouts 0 0 0

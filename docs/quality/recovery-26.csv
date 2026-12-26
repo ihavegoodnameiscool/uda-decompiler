@@ -1,0 +1,27 @@
+address,before,after,frame_before,frame_after,unspecified_before,unspecified_after,post_call_unknowns_after,note
+0x10000180c,PartialSsa,PartialSsa,0,0,0,0,1,x9 after a call reaches a loop merge and a store
+0x100001fec,PartialSsa,PartialSsa,0,0,0,0,0,x22 and x28 enter a loop without proved definitions
+0x100004010,PartialSsa,PartialSsa,0,0,0,0,0,x23 and x26 enter a loop without proved definitions
+0x1000042b8,PartialSsa,PartialSsa,0,0,0,0,1,A merged x9 value after a call can reach a store
+0x100007634,PartialSsa,PartialSsa,1,1,0,0,0,No proved bound for the local address at 0x100007678
+0x100007a1c,PartialSsa,PartialSsa,1,1,0,0,0,No proved bound for the local address at 0x100007c24
+0x100008b6c,PartialSsa,PartialSsa,1,1,0,0,0,No proved bound for the local address at 0x100008d50
+0x100009678,PartialSsa,PartialSsa,1,1,0,0,0,No proved bound for the local address at 0x10000985c
+0x10000ddf8,PartialSsa,PartialSsa,1,1,2,2,2,"Frame, post-call values and return paths remain unresolved"
+0x10000ffa4,PartialSsa,PartialSsa,0,0,0,0,18,x6 and x7 after calls reach further calls
+0x100011448,PartialSsa,PartialSsa,1,1,1,1,23,Frame and post-call values remain unresolved
+0x10001457c,PartialSsa,PartialSsa,0,0,1,1,0,A caller can forward the scalar alongside the output buffer
+0x100014650,PartialSsa,PartialSsa,0,0,0,0,0,The zero arm still stores a word from x20
+0x100018180,PartialSsa,PartialSsa,1,0,0,0,0,Recovered 32-byte local buffer. x23 and x27 still enter a merge
+0x10001b10c,PartialSsa,PartialSsa,1,1,1,1,0,An output call leaves x0 unspecified on a return path. Frame also remains
+0x10001d850,PartialSsa,Ssa,1,0,0,0,0,Recovered 48-byte local buffer with atomic publication intact
+0x10001dda4,PartialSsa,Ssa,0,0,1,0,0,Observed caller overwrites x0 before reading it
+0x100022ec8,PartialSsa,PartialSsa,0,0,0,0,0,No indexed caller context for the x25 input and result
+0x100022f14,PartialSsa,Ssa,1,0,0,0,0,Bounded 296-byte copy with x0 and x23 results
+0x100022f9c,PartialSsa,Ssa,0,0,0,0,0,Recovered caller x22 and retained the memory barrier
+0x100022fb0,PartialSsa,Ssa,0,0,0,0,0,Recovered caller x20 and x21 in a tail adapter
+0x100023478,PartialSsa,Ssa,0,0,1,0,0,Zero tag skips the unobserved second result
+0x10002615c,PartialSsa,PartialSsa,0,0,0,0,2,Both post-call x1 and incoming x22 are unresolved
+0x10002ac18,PartialSsa,Ssa,0,0,1,0,0,Removed unused x0 operand of a return-only leaf
+0x1000303cc,PartialSsa,PartialSsa,0,0,0,0,0,x23 and x28 reach merges without proved definitions
+0x1000309ec,PartialSsa,PartialSsa,0,0,0,0,8,x6 and x7 after calls reach further calls

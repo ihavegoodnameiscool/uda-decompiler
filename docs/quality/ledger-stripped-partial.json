@@ -1,0 +1,631 @@
+{
+  "candidates": 585,
+  "failed_starts": 0,
+  "incomplete": 98,
+  "with_warnings": 443,
+  "graph_issues": {
+    "explicit stop": {
+      "functions": 35,
+      "occurrences": 35,
+      "example_functions": [
+        4294972228,
+        4295008544,
+        4295010252
+      ]
+    },
+    "indirect branch": {
+      "functions": 25,
+      "occurrences": 30,
+      "example_functions": [
+        4294974324,
+        4294986652,
+        4294990544
+      ]
+    },
+    "indirect call": {
+      "functions": 52,
+      "occurrences": 127,
+      "example_functions": [
+        4294969480,
+        4294969652,
+        4295022872
+      ]
+    },
+    "outside estimated range": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4295111192
+      ]
+    }
+  },
+  "decompiler_issues": {
+    "SSA built but not printable": {
+      "functions": 72,
+      "occurrences": 72,
+      "example_functions": [
+        4294969948,
+        4294976336,
+        4294977508
+      ]
+    },
+    "SSA size limit": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4295078640
+      ]
+    },
+    "partial call": {
+      "functions": 390,
+      "occurrences": 1371,
+      "example_functions": [
+        4294969480,
+        4294969500,
+        4294969528
+      ]
+    },
+    "unlifted instruction": {
+      "functions": 100,
+      "occurrences": 1231,
+      "example_functions": [
+        4294970164,
+        4294976784,
+        4294977292
+      ]
+    },
+    "unresolved flags": {
+      "functions": 114,
+      "occurrences": 114,
+      "example_functions": [
+        4294970164,
+        4294971616,
+        4294975468
+      ]
+    }
+  },
+  "fallback_reasons": {
+    "graph warning": {
+      "functions": 78,
+      "occurrences": 78,
+      "example_functions": [
+        4294972228,
+        4294974324,
+        4294986652
+      ]
+    },
+    "other SSA construction failure": {
+      "functions": 61,
+      "occurrences": 61,
+      "example_functions": [
+        4294971616,
+        4294973452,
+        4294975468
+      ]
+    },
+    "unknown SSA input": {
+      "functions": 59,
+      "occurrences": 59,
+      "example_functions": [
+        4294969948,
+        4294976336,
+        4294977508
+      ]
+    },
+    "unlifted instruction": {
+      "functions": 69,
+      "occurrences": 69,
+      "example_functions": [
+        4294970164,
+        4294976784,
+        4294977292
+      ]
+    },
+    "unresolved stack access": {
+      "functions": 8,
+      "occurrences": 8,
+      "example_functions": [
+        4295110476,
+        4295110500,
+        4295110524
+      ]
+    }
+  },
+  "renderers": {
+    "partial SSA": 211,
+    "registers": 275,
+    "typed SSA": 99
+  },
+  "partial_calls": 1371,
+  "corroborated_calls": 0,
+  "repeated_widths": 539,
+  "explicit_frames": 113,
+  "result_views": 9,
+  "partial_reasons": {
+    "forwarded uncertainty": {
+      "functions": 275,
+      "occurrences": 931,
+      "example_functions": [
+        4294969948,
+        4294970164,
+        4294971616
+      ]
+    },
+    "incomplete callee reads": {
+      "functions": 149,
+      "occurrences": 267,
+      "example_functions": [
+        4294969500,
+        4294969528,
+        4294969556
+      ]
+    },
+    "indirect target": {
+      "functions": 52,
+      "occurrences": 127,
+      "example_functions": [
+        4294969480,
+        4294969652,
+        4295022872
+      ]
+    },
+    "unknown import": {
+      "functions": 21,
+      "occurrences": 38,
+      "example_functions": [
+        4295023416,
+        4295029268,
+        4295036480
+      ]
+    },
+    "variadic arguments": {
+      "functions": 2,
+      "occurrences": 8,
+      "example_functions": [
+        4295070436,
+        4295072844
+      ]
+    }
+  },
+  "partial_with_registers": 1138,
+  "instruction_visits": 50867,
+  "nonreturning_calls": 190,
+  "inferred_nonreturning_calls": 160,
+  "jump_tables": 7,
+  "table_cases": 351,
+  "known_prototypes": 344,
+  "opaque_visits": 1231,
+  "opaque_mnemonics": {
+    "add": {
+      "functions": 8,
+      "occurrences": 144,
+      "example_functions": [
+        4295099008,
+        4295099428,
+        4295144132
+      ]
+    },
+    "addp": {
+      "functions": 7,
+      "occurrences": 11,
+      "example_functions": [
+        4295099008,
+        4295099428,
+        4295146108
+      ]
+    },
+    "addv": {
+      "functions": 1,
+      "occurrences": 6,
+      "example_functions": [
+        4295103628
+      ]
+    },
+    "and": {
+      "functions": 7,
+      "occurrences": 114,
+      "example_functions": [
+        4295103628,
+        4295146108,
+        4295147728
+      ]
+    },
+    "bic": {
+      "functions": 1,
+      "occurrences": 2,
+      "example_functions": [
+        4295148952
+      ]
+    },
+    "cas": {
+      "functions": 7,
+      "occurrences": 7,
+      "example_functions": [
+        4295022872,
+        4295023416,
+        4295072844
+      ]
+    },
+    "casa": {
+      "functions": 6,
+      "occurrences": 11,
+      "example_functions": [
+        4295076088,
+        4295088208,
+        4295090252
+      ]
+    },
+    "casal": {
+      "functions": 8,
+      "occurrences": 15,
+      "example_functions": [
+        4294981568,
+        4295026356,
+        4295036480
+      ]
+    },
+    "casb": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4295075172
+      ]
+    },
+    "casl": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4295177916
+      ]
+    },
+    "ccmn": {
+      "functions": 5,
+      "occurrences": 6,
+      "example_functions": [
+        4295052144,
+        4295076088,
+        4295078640
+      ]
+    },
+    "cmeq": {
+      "functions": 7,
+      "occurrences": 43,
+      "example_functions": [
+        4294970164,
+        4295060520,
+        4295063732
+      ]
+    },
+    "cmgt": {
+      "functions": 5,
+      "occurrences": 15,
+      "example_functions": [
+        4295146108,
+        4295147728,
+        4295152684
+      ]
+    },
+    "cmhi": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4295144132
+      ]
+    },
+    "dmb": {
+      "functions": 35,
+      "occurrences": 48,
+      "example_functions": [
+        4294976784,
+        4294977292,
+        4294978304
+      ]
+    },
+    "dup": {
+      "functions": 14,
+      "occurrences": 29,
+      "example_functions": [
+        4295038024,
+        4295050832,
+        4295052144
+      ]
+    },
+    "ext": {
+      "functions": 2,
+      "occurrences": 10,
+      "example_functions": [
+        4295103628,
+        4295148952
+      ]
+    },
+    "fmov": {
+      "functions": 17,
+      "occurrences": 58,
+      "example_functions": [
+        4294970164,
+        4295026024,
+        4295060520
+      ]
+    },
+    "isb": {
+      "functions": 3,
+      "occurrences": 3,
+      "example_functions": [
+        4295076088,
+        4295088208,
+        4295094968
+      ]
+    },
+    "ld1": {
+      "functions": 2,
+      "occurrences": 8,
+      "example_functions": [
+        4295099008,
+        4295099428
+      ]
+    },
+    "ld4": {
+      "functions": 1,
+      "occurrences": 4,
+      "example_functions": [
+        4295152684
+      ]
+    },
+    "ldadd": {
+      "functions": 10,
+      "occurrences": 11,
+      "example_functions": [
+        4295027648,
+        4295036480,
+        4295038024
+      ]
+    },
+    "ldaddab": {
+      "functions": 3,
+      "occurrences": 3,
+      "example_functions": [
+        4295076088,
+        4295088208,
+        4295089864
+      ]
+    },
+    "ldaddal": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4295177980
+      ]
+    },
+    "ldaddl": {
+      "functions": 35,
+      "occurrences": 51,
+      "example_functions": [
+        4294976784,
+        4294977292,
+        4294978304
+      ]
+    },
+    "ldapr": {
+      "functions": 12,
+      "occurrences": 15,
+      "example_functions": [
+        4294981568,
+        4295022872,
+        4295026356
+      ]
+    },
+    "ldaprb": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4295094476
+      ]
+    },
+    "ldapurb": {
+      "functions": 3,
+      "occurrences": 4,
+      "example_functions": [
+        4295076088,
+        4295088208,
+        4295089864
+      ]
+    },
+    "ldp": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4295166444
+      ]
+    },
+    "mov": {
+      "functions": 3,
+      "occurrences": 4,
+      "example_functions": [
+        4295148952,
+        4295152684,
+        4295154496
+      ]
+    },
+    "movi": {
+      "functions": 17,
+      "occurrences": 116,
+      "example_functions": [
+        4294970164,
+        4295023416,
+        4295072844
+      ]
+    },
+    "mrs": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4294996096
+      ]
+    },
+    "msr": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4294996096
+      ]
+    },
+    "mvn": {
+      "functions": 1,
+      "occurrences": 18,
+      "example_functions": [
+        4295152684
+      ]
+    },
+    "orr": {
+      "functions": 5,
+      "occurrences": 102,
+      "example_functions": [
+        4294970164,
+        4295111800,
+        4295112452
+      ]
+    },
+    "shrn": {
+      "functions": 6,
+      "occurrences": 26,
+      "example_functions": [
+        4294970164,
+        4295060520,
+        4295063732
+      ]
+    },
+    "stlr": {
+      "functions": 3,
+      "occurrences": 6,
+      "example_functions": [
+        4295090252,
+        4295093548,
+        4295094968
+      ]
+    },
+    "stlrb": {
+      "functions": 3,
+      "occurrences": 4,
+      "example_functions": [
+        4295072844,
+        4295097024,
+        4295177404
+      ]
+    },
+    "stlurb": {
+      "functions": 1,
+      "occurrences": 2,
+      "example_functions": [
+        4295036480
+      ]
+    },
+    "swpab": {
+      "functions": 3,
+      "occurrences": 3,
+      "example_functions": [
+        4295076088,
+        4295088208,
+        4295089864
+      ]
+    },
+    "swpal": {
+      "functions": 2,
+      "occurrences": 2,
+      "example_functions": [
+        4295097024,
+        4295177404
+      ]
+    },
+    "swpb": {
+      "functions": 2,
+      "occurrences": 2,
+      "example_functions": [
+        4295025556,
+        4295074936
+      ]
+    },
+    "swplb": {
+      "functions": 3,
+      "occurrences": 4,
+      "example_functions": [
+        4295036480,
+        4295097024,
+        4295177404
+      ]
+    },
+    "udiv": {
+      "functions": 10,
+      "occurrences": 17,
+      "example_functions": [
+        4295000468,
+        4295001728,
+        4295002988
+      ]
+    },
+    "umaxp": {
+      "functions": 3,
+      "occurrences": 3,
+      "example_functions": [
+        4294970164,
+        4295111800,
+        4295112452
+      ]
+    },
+    "umaxv": {
+      "functions": 2,
+      "occurrences": 4,
+      "example_functions": [
+        4295103628,
+        4295144132
+      ]
+    },
+    "umulh": {
+      "functions": 13,
+      "occurrences": 16,
+      "example_functions": [
+        4295007148,
+        4295078640,
+        4295111472
+      ]
+    },
+    "ushl": {
+      "functions": 1,
+      "occurrences": 36,
+      "example_functions": [
+        4295148952
+      ]
+    },
+    "ushll": {
+      "functions": 7,
+      "occurrences": 107,
+      "example_functions": [
+        4295078640,
+        4295146108,
+        4295147728
+      ]
+    },
+    "ushll2": {
+      "functions": 6,
+      "occurrences": 91,
+      "example_functions": [
+        4295146108,
+        4295147728,
+        4295148952
+      ]
+    },
+    "ushr": {
+      "functions": 1,
+      "occurrences": 36,
+      "example_functions": [
+        4295152684
+      ]
+    },
+    "zip1": {
+      "functions": 1,
+      "occurrences": 6,
+      "example_functions": [
+        4295103628
+      ]
+    }
+  }
+}

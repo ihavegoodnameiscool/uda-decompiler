@@ -1,0 +1,109 @@
+function,instruction,slot_bytes,candidate_addresses,argument_evidence,inferred_registers,tentative_registers,before,after
+0x100000888,0x100000890,,,open,,,PartialSsa,PartialSsa
+0x100000934,0x100000948,,0x1000009b4,inferred from callback candidates,x0 x1,,PartialSsa,Ssa
+0x10000db38,0x10000db90,0,,tlv_descriptor.thunk,x0,,PartialSsa,PartialSsa
+0x10000db38,0x10000dd64,72,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10000db38,0x10000dd88,56,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10000e394,0x10000e450,72,0x100021bc8 0x1000229dc,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x100014200,0x10001427c,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x100014200,0x1000143b0,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,PartialSsa,PartialSsa
+0x100014200,0x1000144b8,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x100014200,0x1000144e8,32,,open,,,PartialSsa,PartialSsa
+0x100014200,0x100014564,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,PartialSsa,PartialSsa
+0x100016a8c,0x100016b54,16,0x10001de98,inferred from callback candidates,x0,,PartialSsa,PartialSsa
+0x1000192e4,0x100019424,16,0x10001de98,inferred from callback candidates,x0,,PartialSsa,PartialSsa
+0x100019c4c,0x10001a000,40,0x10000089c,open,,x0,PartialSsa,PartialSsa
+0x10001a830,0x10001a84c,24,,open,,,PartialSsa,PartialSsa
+0x10001a830,0x10001a894,24,,open,,x0,PartialSsa,PartialSsa
+0x10001a8f8,0x10001ab5c,40,,open,,x0 x1,PartialSsa,PartialSsa
+0x10001b2f0,0x10001baf0,32,,open,,x0 x1,Registers,Registers
+0x10001b2f0,0x10001d244,32,,open,,x0 x1,Registers,Registers
+0x10001b2f0,0x10001d300,32,,open,,x0 x1,Registers,Registers
+0x10001b2f0,0x10001d354,32,,open,,x0 x1,Registers,Registers
+0x10001e04c,0x10001e098,0,,tlv_descriptor.thunk,x0,,PartialSsa,PartialSsa
+0x10001e04c,0x10001e128,0,,open,,x0,PartialSsa,PartialSsa
+0x10001f4a8,0x10001f4c4,32,,open,,x0 x1,PartialSsa,PartialSsa
+0x10001f4f0,0x10001f544,8,,open,,,PartialSsa,PartialSsa
+0x10001f72c,0x10001f7cc,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10001f72c,0x10001f8ac,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x100020c70,0x100020cdc,16,0x10001de98,inferred from callback candidates,x0,,PartialSsa,Ssa
+0x1000226ac,0x1000227f4,16,0x10001de98,inferred from callback candidates,x0,,PartialSsa,PartialSsa
+0x1000228b0,0x100022964,16,0x10001de98,inferred from callback candidates,x0,,PartialSsa,Ssa
+0x100022ac4,0x100022d7c,40,0x10000e69c 0x10000e6a8,open,,x0,PartialSsa,PartialSsa
+0x100023074,0x100023098,0,,inferred receiver from guarded cleanup,x0,,PartialSsa,Ssa
+0x100023100,0x100023124,0,,inferred receiver from guarded cleanup,x0,,PartialSsa,Ssa
+0x100023178,0x10002318c,32,,open,,,PartialSsa,PartialSsa
+0x10002ab58,0x10002ab7c,0,,inferred receiver from guarded cleanup,x0,,PartialSsa,Ssa
+0x10002b5fc,0x10002b678,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002b5fc,0x10002b690,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002b5fc,0x10002b6ac,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,PartialSsa,PartialSsa
+0x10002b5fc,0x10002b6c0,24,0x10002a5d8 0x10002e9c0 0x10002f4c4 0x10002f8f4 0x100030154,open,,x0 x1,PartialSsa,PartialSsa
+0x10002b5fc,0x10002b6ec,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002b5fc,0x10002b75c,24,0x10002a5d8 0x10002e9c0 0x10002f4c4 0x10002f8f4 0x100030154,open,,x0 x1,PartialSsa,PartialSsa
+0x10002b5fc,0x10002b7a8,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,PartialSsa,PartialSsa
+0x10002b8a0,0x10002b8fc,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002b8a0,0x10002b914,24,0x10001ffa4 0x10002a614,open,,x0 x1,PartialSsa,PartialSsa
+0x10002b8a0,0x10002b944,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002b8a0,0x10002b998,24,0x10001ffa4 0x10002a614,open,,x0 x1,PartialSsa,PartialSsa
+0x10002b8a0,0x10002b9bc,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,PartialSsa,PartialSsa
+0x10002b9e8,0x10002ba20,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002ba34,0x10002ba60,24,0x10002e770,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002ba7c,0x10002bd00,32,,open,,x0 x1,Registers,Registers
+0x10002ba7c,0x10002bd68,32,,open,,x0 x1,Registers,Registers
+0x10002ba7c,0x10002bda0,24,,open,,x0 x1 x2,Registers,Registers
+0x10002ba7c,0x10002bdd0,32,,open,,x0 x1,Registers,Registers
+0x10002ba7c,0x10002bdec,24,,open,,x0 x1 x2,Registers,Registers
+0x10002be28,0x10002be64,24,,open,,x0,PartialSsa,PartialSsa
+0x10002be28,0x10002bea4,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,PartialSsa,PartialSsa
+0x10002be28,0x10002bec0,24,0x100020914,open,,x0 x1,PartialSsa,PartialSsa
+0x10002be28,0x10002bedc,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,PartialSsa,PartialSsa
+0x10002be28,0x10002bf24,24,0x100020914,open,,x0 x1,PartialSsa,PartialSsa
+0x10002be28,0x10002bf40,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,PartialSsa,PartialSsa
+0x10002be28,0x10002bf64,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,PartialSsa,PartialSsa
+0x10002be28,0x10002bf78,24,0x10001ff34,open,,x0 x1,PartialSsa,PartialSsa
+0x10002be28,0x10002bfc0,24,0x10001ff34,open,,x0 x1,PartialSsa,PartialSsa
+0x10002be28,0x10002bfdc,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,PartialSsa,PartialSsa
+0x10002be28,0x10002bff8,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,PartialSsa,PartialSsa
+0x10002c000,0x10002c038,24,,open,,x0,PartialSsa,PartialSsa
+0x10002c000,0x10002c0b0,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002c0d0,0x10002c33c,32,,open,,x0 x1,Registers,Registers
+0x10002c0d0,0x10002c384,24,,open,,x0 x1 x2,Registers,Registers
+0x10002c0d0,0x10002c3d4,32,,open,,x0 x1,Registers,Registers
+0x10002ced0,0x10002cf2c,8,,open,,x0 x1,Registers,Registers
+0x10002ced0,0x10002cf5c,24,0x10001f8f0 0x10001f974 0x10001fa44 0x100020890 0x10002a074 0x10002e770,open,,x0 x1 x2,Registers,Registers
+0x10002ced0,0x10002cfb4,24,0x10001f8f0 0x10001f974 0x10001fa44 0x100020890 0x10002a074 0x10002e770,open,,x0 x1 x2,Registers,Registers
+0x10002ced0,0x10002d010,8,,open,,x0 x1,Registers,Registers
+0x10002e5c0,0x10002e5f4,32,,open,,x0 x1,Registers,Registers
+0x10002e6f0,0x10002e72c,24,,open,,x0 x1 x2,Registers,Registers
+0x10002e770,0x10002e7f4,24,,open,,,PartialSsa,PartialSsa
+0x10002e770,0x10002e96c,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002e9ec,0x10002ea28,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002e9ec,0x10002eab4,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002e9ec,0x10002eaf8,8,,open,,x0,PartialSsa,PartialSsa
+0x10002e9ec,0x10002ebc0,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002e9ec,0x10002ebec,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,PartialSsa,PartialSsa
+0x10002e9ec,0x10002ec1c,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002e9ec,0x10002ec3c,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002e9ec,0x10002ec68,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,PartialSsa,PartialSsa
+0x10002ee9c,0x10002f0d0,24,,open,,x0 x1 x2,Registers,Registers
+0x10002ee9c,0x10002f0e8,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,Registers,Registers
+0x10002ee9c,0x10002f274,32,,open,,x0 x1,Registers,Registers
+0x10002ee9c,0x10002f2f0,24,,open,,x0 x1 x2,Registers,Registers
+0x10002ee9c,0x10002f308,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,Registers,Registers
+0x10002ee9c,0x10002f33c,32,,open,,x0 x1,Registers,Registers
+0x10002f518,0x10002f544,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002f518,0x10002f5dc,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002faa4,0x10002fad8,24,,"inferred receiver and string slice, higher registers clobbered",x0 x1 x2,,PartialSsa,PartialSsa
+0x10002fc68,0x10002fca0,32,,open,,x0 x1,PartialSsa,PartialSsa
+0x10002fc68,0x10002fe4c,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002fc68,0x10002fe68,,,open,,x0 x1,PartialSsa,PartialSsa
+0x10002fc68,0x10002fe84,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002fc68,0x10002ff54,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002fc68,0x10002ff6c,,,open,,x0 x1,PartialSsa,PartialSsa
+0x10002ffd8,0x100030000,32,,open,,x0 x1,PartialSsa,PartialSsa
+0x10002ffd8,0x100030038,32,,open,,x0 x1,PartialSsa,PartialSsa
+0x10002ffd8,0x100030058,24,,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x10002ffd8,0x100030068,32,,open,,x0 x1,PartialSsa,PartialSsa
+0x100033114,0x100033188,,0x10000e388,open,,x0 x1 x2,PartialSsa,PartialSsa
+0x100033330,0x10003335c,,,open,,x0 x1,PartialSsa,PartialSsa
+0x1000334bc,0x1000335c0,32,0x10000d8b8 0x10000d918,open,,x0 x1,PartialSsa,PartialSsa

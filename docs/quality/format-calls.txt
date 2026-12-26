@@ -1,0 +1,18 @@
+// 0x2e0   Arm64   inferred integer inputs and result
+_show_messages(x0, x1) {
+    x19 = x0;
+    x21 = u32(load32(x0));
+    x20 = load64((x0 + 8));
+    if (i32(u32(x1)) < i32(1)) {
+        x0 = _emit(0, "Current identity is %d", i32(x21), ...); /* via 0x328 0x338 */
+    } else {
+        x0 = _name(x19, 0xffffffff, 0); /* 0x314 */
+        x0 = _emit(0, "%s %d", cstr(x0), i32(x21), ...); /* via 0x308 0x338 */
+    }
+    if ((u32(x21) == 5) && (x20 != 0)) {
+        x0 = _emit(0, "Current asset id is %lld", i64(x20), ...); /* 0x358 */
+    }
+    return 0;
+}
+// warning: incomplete callee arguments marked with ...
+// warning: stack arguments inferred from format strings and outgoing stores

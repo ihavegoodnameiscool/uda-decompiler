@@ -1,0 +1,88 @@
+function,forwarded_group,open_calls_before,before,after,fresh_session,named_after,recovery_or_remaining_blockers,open_calls,open_entry
+0x100000888,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,indirect target,1,1
+0x10000089c,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,incomplete callee reads,1,1
+0x1000008b8,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,incomplete callee reads,1,1
+0x10000180c,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber,0,0
+0x100001fec,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value,0,0
+0x100003e60,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber,0,0
+0x100004010,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value,0,0
+0x1000042b8,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber,0,0
+0x100007634,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame,0,0
+0x100007a1c,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame,0,0
+0x100008b6c,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame,0,0
+0x100009678,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame,0,0
+0x10000d918,1,1,PartialSsa,Ssa,Ssa,Ssa,callback table through wrapper,0,1
+0x10000db38,0,5,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + incomplete callee reads + indirect target,4,0
+0x10000ddf8,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + entry value + explicit frame + uncertain result,0,1
+0x10000e054,1,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + forwarded uncertainty,1,1
+0x10000e394,0,3,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + incomplete callee reads + indirect target,3,0
+0x10000e548,1,1,PartialSsa,Ssa,Ssa,Ssa,repeated receiver method,0,1
+0x10000e568,1,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + entry value + explicit frame + forwarded uncertainty,1,1
+0x10000e844,1,1,PartialSsa,Ssa,Ssa,Ssa,callback table through two wrappers,0,1
+0x10000e870,1,1,PartialSsa,Ssa,Ssa,Ssa,repeated receiver method and local stack,0,1
+0x10000ebc0,1,2,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + entry value + explicit frame + forwarded uncertainty,1,1
+0x10000f214,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber,0,0
+0x10000ffa4,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber,0,0
+0x100011448,1,9,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + entry value + explicit frame + uncertain result,0,0
+0x100014200,0,4,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + incomplete callee reads + indirect target,4,0
+0x10001457c,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,uncertain result,0,0
+0x100014650,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value,0,0
+0x1000147d8,1,4,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + forwarded uncertainty,4,1
+0x100016c28,1,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber,0,1
+0x100017a04,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + incomplete callee reads,1,1
+0x100018180,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame,0,0
+0x1000192e4,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,explicit frame + variadic arguments,1,0
+0x100019c4c,0,2,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + indirect target,1,0
+0x10001a564,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + incomplete callee reads,1,0
+0x10001a6f8,0,2,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + entry value + explicit frame + incomplete callee reads,2,1
+0x10001a830,0,2,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + indirect target,2,1
+0x10001a8f8,0,9,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + entry value + explicit frame + forwarded uncertainty + incomplete callee reads + indirect target,7,0
+0x10001af4c,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + entry value + explicit frame + incomplete callee reads,1,1
+0x10001b10c,0,2,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + incomplete callee reads + uncertain result,1,1
+0x10001d850,1,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame,0,1
+0x10001dda4,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,uncertain result,0,1
+0x10001dec8,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame,0,1
+0x10001e04c,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + entry value + explicit frame + indirect target,1,0
+0x10001f2b8,1,1,PartialSsa,Ssa,Ssa,Ssa,callee stack confinement,0,0
+0x10001f4a8,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + indirect target,1,1
+0x10001f4f0,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + indirect target,1,1
+0x10001f72c,0,3,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + incomplete callee reads + indirect target,3,0
+0x10002072c,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + incomplete callee reads,1,1
+0x100022ac4,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + entry value + explicit frame + indirect target,1,0
+0x100022ec8,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value,0,0
+0x100022f14,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,explicit frame,0,0
+0x100022f9c,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value,0,0
+0x100022fb0,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value,0,0
+0x100022fbc,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,incomplete callee reads,1,1
+0x100023178,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + indirect target,1,1
+0x100023280,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,incomplete callee reads,1,1
+0x100023478,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,uncertain result,0,0
+0x10002615c,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + entry value,0,1
+0x100026500,1,2,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + entry value + explicit frame + forwarded uncertainty,2,0
+0x100029230,0,9,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + entry value + explicit frame + incomplete callee reads,9,1
+0x10002a074,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,incomplete callee reads,1,1
+0x10002a09c,0,3,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + entry value + explicit frame + incomplete callee reads,3,1
+0x10002a640,1,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,forwarded uncertainty,1,1
+0x10002a670,1,2,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + forwarded uncertainty,2,1
+0x10002a6b8,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + incomplete callee reads,1,1
+0x10002aa94,1,1,PartialSsa,Ssa,Ssa,Ssa,forwarded byte pointer and length,0,1
+0x10002abd0,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,incomplete callee reads,1,1
+0x10002ac18,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,uncertain result,0,0
+0x10002b5fc,0,5,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + incomplete callee reads + indirect target,5,1
+0x10002b8a0,0,3,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + indirect target,3,1
+0x10002be28,0,5,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + indirect target,5,1
+0x10002c000,0,3,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + incomplete callee reads + indirect target,3,1
+0x10002d084,0,0,PartialSsa,PartialSsa,PartialSsa,Ssa,call clobber,0,0
+0x10002e63c,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,incomplete callee reads,1,1
+0x10002e770,0,2,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + indirect target,2,1
+0x10002e9ec,0,9,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + incomplete callee reads + indirect target,9,1
+0x10002f518,0,2,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + incomplete callee reads + indirect target,2,1
+0x10002fc68,0,6,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + indirect target,6,1
+0x10002ffd8,0,4,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + indirect target,4,1
+0x1000302b8,1,1,PartialSsa,Ssa,Ssa,Ssa,callback table through tail adapter,0,1
+0x1000303cc,0,0,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value,0,0
+0x1000309ec,1,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber,0,1
+0x100033114,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + indirect target,1,1
+0x100033330,0,1,PartialSsa,PartialSsa,PartialSsa,PartialSsa,indirect target,1,1
+0x100033464,0,2,PartialSsa,PartialSsa,PartialSsa,PartialSsa,entry value + explicit frame + incomplete callee reads,1,1
+0x1000334bc,0,2,PartialSsa,PartialSsa,PartialSsa,PartialSsa,call clobber + entry value + explicit frame + forwarded uncertainty + indirect target,2,1

@@ -1,0 +1,53 @@
+{
+  "arity_agreement": [
+    799,
+    799
+  ],
+  "arity_compared": 821,
+  "changed": 317,
+  "columns": [
+    "Previous UDA",
+    "Current UDA",
+    "IDA"
+  ],
+  "ida_only_count": 92,
+  "matched": 1146,
+  "metrics": [
+    {
+      "casts": 3762,
+      "gotos": 4841,
+      "indirect_calls": 555,
+      "locals": 13451,
+      "single_use": 3745
+    },
+    {
+      "casts": 3762,
+      "gotos": 4597,
+      "indirect_calls": 555,
+      "locals": 11370,
+      "single_use": 3473
+    },
+    {
+      "casts": 8234,
+      "gotos": 2963,
+      "indirect_calls": 379,
+      "locals": 7917,
+      "single_use": 1401
+    }
+  ],
+  "sha256": "93243a4b0af3c3b1f1e9611945b7e52779a1356adbaeb639684ba62c33a1d3dc",
+  "tag_candidates": 1,
+  "uda_only": [
+    "0x1000028bc",
+    "0x1000028c0",
+    "0x1000028c4",
+    "0x1000028c8",
+    "0x1000028cc",
+    "0x1000106e0",
+    "0x100010790",
+    "0x100010818",
+    "0x100024920",
+    "0x100027060",
+    "0x1000304b0"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "families": [
+    "leaf",
+    "relay",
+    "join",
+    "loop",
+    "spill",
+    "branch",
+    "nested",
+    "chain",
+    "guarded",
+    "carry"
+  ],
+  "runs": [
+    {
+      "calls": 1120,
+      "checked_returns": 16000,
+      "frames": 0,
+      "functions": 1600,
+      "open_calls": 0,
+      "optimization": 0,
+      "partial": 0,
+      "stripped": false,
+      "typed": 1600
+    },
+    {
+      "calls": 1120,
+      "checked_returns": 16000,
+      "frames": 0,
+      "functions": 1600,
+      "open_calls": 0,
+      "optimization": 0,
+      "partial": 0,
+      "stripped": true,
+      "typed": 1600
+    },
+    {
+      "calls": 1120,
+      "checked_returns": 16000,
+      "frames": 0,
+      "functions": 1600,
+      "open_calls": 0,
+      "optimization": 1,
+      "partial": 0,
+      "stripped": false,
+      "typed": 1600
+    },
+    {
+      "calls": 1120,
+      "checked_returns": 16000,
+      "frames": 0,
+      "functions": 1600,
+      "open_calls": 0,
+      "optimization": 1,
+      "partial": 0,
+      "stripped": true,
+      "typed": 1600
+    },
+    {
+      "calls": 1120,
+      "checked_returns": 16000,
+      "frames": 0,
+      "functions": 1600,
+      "open_calls": 0,
+      "optimization": 2,
+      "partial": 0,
+      "stripped": false,
+      "typed": 1600
+    },
+    {
+      "calls": 1120,
+      "checked_returns": 16000,
+      "frames": 0,
+      "functions": 1600,
+      "open_calls": 0,
+      "optimization": 2,
+      "partial": 0,
+      "stripped": true,
+      "typed": 1600
+    },
+    {
+      "calls": 1120,
+      "checked_returns": 16000,
+      "frames": 0,
+      "functions": 1600,
+      "open_calls": 0,
+      "optimization": 3,
+      "partial": 0,
+      "stripped": false,
+      "typed": 1600
+    },
+    {
+      "calls": 1120,
+      "checked_returns": 16000,
+      "frames": 0,
+      "functions": 1600,
+      "open_calls": 0,
+      "optimization": 3,
+      "partial": 0,
+      "stripped": true,
+      "typed": 1600
+    }
+  ],
+  "target": "aarch64-apple-darwin",
+  "variants_per_family": 160
+}

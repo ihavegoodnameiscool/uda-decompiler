@@ -1,0 +1,8 @@
+Source -O2, export -O0
+65732 input pairs, 10 fault paths and 2 quotient boundaries passed
+Source -O2, export -O2
+65732 input pairs, 10 fault paths and 2 quotient boundaries passed
+Source -Os, export -O0
+65732 input pairs, 10 fault paths and 2 quotient boundaries passed
+Source -Os, export -O2
+65732 input pairs, 10 fault paths and 2 quotient boundaries passed

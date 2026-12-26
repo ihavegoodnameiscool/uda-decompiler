@@ -1,0 +1,26 @@
+_run 0x510   callees   (8 functions examined)
+  _run 0x510  @ 0x52c  ->  _evaluate 0x4bc
+  _evaluate 0x4bc  @ 0x4cc  inferred ->  Item::score 0x764
+
+// 0x510   inferred integer inputs and result
+bits64 _run(bits64 arg1, bits32 arg2, bits64 arg3) {
+    Item *result = _create(arg1, arg2); /* 0x520 */
+    bits64 result2 = _evaluate(result, arg3); /* 0x52c */
+    Item *result3 = Item::~Item(result); /* 0x538 */
+    _ZdlPv(result3); /* 0x53c */
+    return result2;
+}
+
+// 0x4bc   inferred integer inputs and result
+bits64 _evaluate(Item *arg1, bits64 arg2) {
+    ptr<bits64> loaded = arg1->vtable;
+    bits64 loaded2 = load64(loaded);
+    /* dispatch slot 0 (+0x0) */
+    bits64 result = Item::score(arg1, arg2); /* inferred 0x4cc */
+    return result + 2;
+}
+
+// 0x764   inferred integer inputs and result
+bits64 Item::score(Item *this, bits64 arg2) {
+    return this->field_10 + this->field_8 * arg2;
+}

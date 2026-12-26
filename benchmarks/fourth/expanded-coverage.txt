@@ -1,0 +1,11 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 2808 1171 419 334 149 5749 5565 6 1 1
+arm64 1404 232 68 44 26 3134 3019 5 0 0
+math 648 327 227 81 70 421 376 6 1 1
+pugi 720 264 10 77 6 1625 1550 0 0 0
+tiny 720 84 3 47 3 1650 1647 0 0 0
+x64 1404 939 351 290 123 2615 2546 1 1 1
+yaml 720 496 179 129 70 2053 1992 0 0 0
+Remaining opaque instructions [('rep', 122), ('adc', 64), ('bt', 60), ('sbb', 45), ('mul', 35), ('adcs', 34), ('shrd', 20), ('shld', 13), ('idiv', 7), ('sbc', 4), ('fmov', 2), ('add', 2), ('mov', 2), ('div', 2), ('psrlq', 2), ('psllq', 2), ('cmeq', 1), ('addv', 1), ('or', 1)]
+Changes by build and function, previous hit, current hit, IDA hit
+x64_gcc_0_math mp_set_double False True True

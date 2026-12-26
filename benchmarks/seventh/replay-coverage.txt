@@ -1,0 +1,8 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 705 31 31 17 17 783 783 0 0 0
+arm64 353 1 1 1 1 293 293 0 0 0
+libcsv 274 3 3 3 3 324 324 0 0 0
+sds 431 28 28 14 14 459 459 0 0 0
+x64 352 30 30 16 16 490 490 0 0 0
+Remaining opaque instructions [('sbb', 15), ('bt', 7), ('rep', 5), ('mov', 2), ('adc', 2)]
+Changes by build and function, previous hit, current hit, IDA hit

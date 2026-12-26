@@ -1,0 +1,88 @@
+{
+  "quality": {
+    "aarch64-apple-darwin": {
+      "functions": 216,
+      "checked_returns": 97632,
+      "checked_memory": 10848,
+      "checked_listings": 43392,
+      "checked_call_arguments": 396,
+      "warnings": 0,
+      "reference_bodies": 240
+    },
+    "x86_64-linux-android": {
+      "functions": 216,
+      "checked_returns": 97632,
+      "checked_memory": 10848,
+      "checked_listings": 43392,
+      "checked_call_arguments": 352,
+      "warnings": 0,
+      "reference_bodies": 240
+    },
+    "aarch64-linux-android": {
+      "functions": 216,
+      "checked_returns": 97632,
+      "checked_memory": 10848,
+      "checked_listings": 43392,
+      "checked_call_arguments": 396,
+      "warnings": 0,
+      "reference_bodies": 240
+    }
+  },
+  "expanded": {
+    "functions": 12800,
+    "checked_returns": 128000,
+    "typed": 12800,
+    "partial": 0,
+    "open_calls": 0
+  },
+  "dev": {
+    "functions": 31104,
+    "checked": 248832,
+    "failed": 0
+  },
+  "holdout": {
+    "functions": 10368,
+    "checked": 82944,
+    "failed": 0
+  },
+  "loops": {
+    "checked_listings": 189440,
+    "loops": 740,
+    "sha256": "38c94f1561192df6530786a0d82dd1d44301502b0a557b0ab8366bfdd2e4571d"
+  },
+  "i686-linux-android": {
+    "status": "Failed the shared_left call count at O0 in the quality harness",
+    "reference_count": 2,
+    "baseline_inferred": 3,
+    "final_inferred": 3
+  },
+  "workspace": {
+    "passed": 466,
+    "failed": 0,
+    "ignored": 2
+  },
+  "ledger": [
+    "585 candidates, 77 incomplete graphs (0 failed starts), 97 with warnings",
+    "50642 instruction visits, 0 opaque",
+    "Rendering {\"partial SSA\": 63, \"typed SSA\": 522}",
+    "34 partial call sites, 12 with known register reads"
+  ],
+  "ledger-stripped": [
+    "585 candidates, 77 incomplete graphs (0 failed starts), 97 with warnings",
+    "50642 instruction visits, 0 opaque",
+    "Rendering {\"partial SSA\": 73, \"typed SSA\": 512}",
+    "34 partial call sites, 12 with known register reads"
+  ],
+  "O2": [
+    "1157 candidates, 177 incomplete graphs (0 failed starts), 307 with warnings",
+    "67469 instruction visits, 0 opaque",
+    "Rendering {\"partial SSA\": 212, \"registers\": 1, \"typed SSA\": 944}",
+    "331 partial call sites, 256 with known register reads"
+  ],
+  "Os": [
+    "1157 candidates, 177 incomplete graphs (0 failed starts), 307 with warnings",
+    "62768 instruction visits, 0 opaque",
+    "Rendering {\"partial SSA\": 212, \"registers\": 1, \"typed SSA\": 944}",
+    "331 partial call sites, 256 with known register reads"
+  ]
+}

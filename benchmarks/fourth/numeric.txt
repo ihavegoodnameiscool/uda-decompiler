@@ -1,0 +1,4 @@
+101 kernels -O0
+All kernels passed 65536 input groups
+101 kernels -O2
+All kernels passed 65536 input groups

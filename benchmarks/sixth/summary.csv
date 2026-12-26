@@ -1,0 +1,15 @@
+run,group,cases,previous,uda,ida,syntax,gain,loss,uda_closer,ida_closer
+blind,all,852,385,385,389,848,0,0,130,240
+blind,both_graphs,844,385,385,387,842,0,0,130,240
+blind,parson,432,181,181,195,428,0,0,60,98
+blind,tinyexpr,420,204,204,194,420,0,0,70,142
+blind,arm64,426,195,195,178,424,0,0,86,111
+blind,x64,426,190,190,211,424,0,0,44,129
+blind,multiple_branches,347,69,69,95,345,0,0,77,160
+replay,all,852,385,385,389,850,0,0,130,242
+replay,both_graphs,846,385,385,389,844,0,0,130,242
+replay,parson,432,181,181,195,430,0,0,60,100
+replay,tinyexpr,420,204,204,194,420,0,0,70,142
+replay,arm64,426,195,195,178,426,0,0,86,113
+replay,x64,426,190,190,211,424,0,0,44,129
+replay,multiple_branches,347,69,69,95,347,0,0,77,162

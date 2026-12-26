@@ -1,0 +1,63 @@
+5480ec395a30bb76712776e46237596b25973f8e15e89909fe6dfbf2633f9d60
+x64_clang_0_bz
+x64_clang_0_jsoncpp
+x64_clang_0_zlib
+x64_clang_2_bz
+x64_clang_2_jsoncpp
+x64_clang_2_zlib
+x64_clang_s_bz
+x64_clang_s_jsoncpp
+x64_clang_s_zlib
+x64_gcc_0_bz
+x64_gcc_0_jsoncpp
+x64_gcc_0_zlib
+x64_gcc_2_bz
+x64_gcc_2_jsoncpp
+x64_gcc_2_zlib
+x64_gcc_s_bz
+x64_gcc_s_jsoncpp
+x64_gcc_s_zlib
+unique project / names 144
+all 1019 318 319 352
+arm64 510 159 159 175
+x64 509 159 160 177
+clang 509 158 158 169
+gcc 510 160 161 183
+O0 412 166 167 173
+O2 281 68 68 78
+Os 326 84 84 101
+bz 202 53 52 63
+jsoncpp 432 220 221 228
+zlib 385 45 46 61
+0 291 236 236 255
+1 109 43 43 49
+2 619 39 40 48
+c 587 98 98 124
+cpp 432 220 221 228
+old output parsed median 1010 1010 52.5
+uda output parsed median 1010 1010 52.5
+ida output parsed median 1009 1008 33
+uda vs old common 1010 hits 319 318 lower ged 32 23
+uda only 4 old only 3
+uda vs ida common 999 hits 318 352 lower ged 190 418
+uda only 16 ida only 49
+ida requested starts 48
+timeouts 0 0 0
+binary 5480ec395a30bb76712776e46237596b25973f8e15e89909fe6dfbf2633f9d60
+verified cases 1019
+old syntax OK 999
+old gotos 1366
+old long_lines 6787
+old missing or unparsed 9
+old hits 318
+uda syntax OK 999
+uda gotos 1357
+uda long_lines 6645
+uda missing or unparsed 9
+uda hits 319
+ida gotos 1061
+ida long_lines 62
+ida missing or unparsed 11
+ida hits 352
+distinct gains 4 largest recurring gain 1
+approximate 95% cluster bootstrap interval in percentage points -6.69 -0.3

@@ -1,0 +1,19 @@
+function,call,target,previous_blocker,evidence,arguments
+0x10001ff34,0x10001ff58,0x10002ba34,incomplete callee reads,argument bound inferred from nested receiver and slice,x0
+0x100025d20,0x100025d4c,0x10002fb04,incomplete callee reads,dispatch arguments inferred from independent callers,x0 x1
+0x100025d20,0x100025dc8,0x10002fb04,incomplete callee reads,dispatch arguments inferred from independent callers,x0 x1
+0x100025d20,0x100025de0,0x10002fb04,incomplete callee reads,dispatch arguments inferred from independent callers,x0 x1
+0x100025d20,0x100025e14,0x10002fb04,incomplete callee reads,dispatch arguments inferred from independent callers,x0 x1
+0x1000289dc,0x100028afc,0x10002fb04,incomplete callee reads,dispatch arguments inferred from independent callers,x0 x1
+0x1000289dc,0x100028b94,0x10002fb04,incomplete callee reads,dispatch arguments inferred from independent callers,x0 x1
+0x1000289dc,0x100028bac,0x10002fb04,incomplete callee reads,dispatch arguments inferred from independent callers,x0 x1
+0x1000289dc,0x100028bd4,0x10002fb04,incomplete callee reads,dispatch arguments inferred from independent callers,x0 x1
+0x10002a630,0x10002a63c,0x10002a704,forwarded uncertainty,forwarded argument count inferred from independent callers,x0 x1 x2
+0x10002a704,0x10002a728,0x10002ba34,incomplete callee reads,argument bound inferred from nested receiver and slice,x0
+0x10002b5fc,0x10002b6ec,dynamic,indirect target,inferred paired receiver and immutable slice,x0 x1 x2
+0x10002b8a0,0x10002b8fc,dynamic,indirect target,inferred paired receiver and immutable slice,x0 x1 x2
+0x10002b9e8,0x10002ba20,dynamic,indirect target,inferred paired receiver and immutable slice,x0 x1 x2
+0x10002ba34,0x10002ba60,dynamic,indirect target,inferred from callback candidates,x0 x1 x2
+0x10002e9ec,0x10002ea28,dynamic,indirect target,inferred paired receiver and immutable slice,x0 x1 x2
+0x10002e9ec,0x10002ebc0,dynamic,indirect target,inferred paired receiver and immutable slice,x0 x1 x2
+0x10002f518,0x10002f544,dynamic,indirect target,inferred paired receiver and immutable slice,x0 x1 x2

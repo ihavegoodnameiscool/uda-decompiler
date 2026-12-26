@@ -1,0 +1,72 @@
+address,explicit_frame,unspecified_results_or_entries,open_calls,unknown_registers,warnings
+0x100000888,0,0,0x100000890 indirect target,,unresolved indirect call at 0x100000890
+0x10000089c,0,0,0x1000008a8 incomplete callee reads,,incomplete callee arguments marked with ...
+0x1000008b8,0,0,0x1000008c4 incomplete callee reads,,incomplete callee arguments marked with ...
+0x10000180c,0,0,,x9,"1 register values unavailable after calls, marked unknown_after_call"
+0x100001fec,0,0,,x22 x28,2 unproven entry registers retained as unknown_entry values
+0x100004010,0,0,,x23 x26,2 unproven entry registers retained as unknown_entry values
+0x1000042b8,0,0,,x9,"1 register values unavailable after calls, marked unknown_after_call"
+0x100007634,1,0,,x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30,
+0x100007a1c,1,0,,x19 x20 x21 x22 x29 x30,
+0x100008b6c,1,0,,x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30,
+0x100009678,1,0,,x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30,
+0x10000db38,1,0,0x10000dd64 indirect target | 0x10000dd88 indirect target,x19 x20 x21 x22 x23 x24 x25 x26 x29 x30,unresolved indirect call at 0x10000dd64 | unresolved indirect call at 0x10000dd88
+0x10000ddf8,1,2,,x19 x20 x21 x22 x23 x24 x29 x30 x5 x7,"2 register values unavailable after calls, marked unknown_after_call"
+0x10000e054,1,0,0x10000e280 forwarded uncertainty,x19 x20 x21 x22 x23 x24 x29 x30,incomplete callee arguments marked with ...
+0x10000e394,1,0,0x10000e450 indirect target | 0x10000e468 incomplete callee reads | 0x10000e47c incomplete callee reads,x19 x20 x21 x22 x23 x24 x29 x30,unresolved indirect call at 0x10000e450 | incomplete callee arguments marked with ...
+0x10000e568,1,0,0x10000e5e4 forwarded uncertainty,x19 x20 x21 x22 x29 x30 x5 x7,"incomplete callee arguments marked with ... | 4 register values unavailable after calls, marked unknown_after_call"
+0x10000ebc0,1,0,0x10000ece8 forwarded uncertainty,x10 x11 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x8,"control stops at 0x10000ef48 | incomplete callee arguments marked with ... | 3 register values unavailable after calls, marked unknown_after_call"
+0x10000ffa4,0,0,,x6 x7,"18 register values unavailable after calls, marked unknown_after_call"
+0x100011448,1,1,,x14 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x4 x9,"control stops at 0x100012674 | 23 register values unavailable after calls, marked unknown_after_call"
+0x100014200,1,0,0x10001427c indirect target | 0x1000142f0 incomplete callee reads | 0x1000144b8 indirect target | 0x1000144e8 indirect target,x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30,unresolved indirect call at 0x10001427c | unresolved indirect call at 0x1000143b0 | unresolved indirect call at 0x1000144b8 | unresolved indirect call at 0x1000144e8 | unresolved indirect call at 0x100014564 | incomplete callee arguments marked with ...
+0x10001457c,0,1,,,
+0x100014650,0,0,,x20,1 unproven entry registers retained as unknown_entry values
+0x1000147d8,1,0,0x100014980 forwarded uncertainty | 0x1000149c4 forwarded uncertainty | 0x100014aac forwarded uncertainty | 0x100014ae8 forwarded uncertainty,x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30,incomplete callee arguments marked with ...
+0x100017a04,0,0,0x100018054 incomplete callee reads,x1,"incomplete callee arguments marked with ... | 11 register values unavailable after calls, marked unknown_after_call"
+0x100018180,1,0,,x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30,
+0x1000192e4,1,0,0x1000193f8 variadic arguments,,unresolved indirect call at 0x100019424 | incomplete callee arguments marked with ...
+0x100019c4c,1,0,0x10001a000 indirect target,x19 x20 x21 x22 x23 x24 x29 x30,control stops at 0x10001a24c | unresolved indirect call at 0x10001a000
+0x10001a6f8,1,0,0x10001a720 incomplete callee reads | 0x10001a74c incomplete callee reads,x1 x19 x20 x21 x22 x29 x30,"incomplete callee arguments marked with ... | 2 register values unavailable after calls, marked unknown_after_call"
+0x10001a830,1,0,0x10001a84c indirect target | 0x10001a894 indirect target,x19 x20 x29 x30,unresolved indirect call at 0x10001a84c | unresolved indirect call at 0x10001a894
+0x10001a8f8,1,0,0x10001ab04 incomplete callee reads | 0x10001ab20 forwarded uncertainty | 0x10001ab30 incomplete callee reads | 0x10001ab5c indirect target | 0x10001ab68 incomplete callee reads | 0x10001ab7c forwarded uncertainty | 0x10001abb4 incomplete callee reads,flag_!= x1 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x8,"control stops at 0x10001ac60 | unresolved indirect call at 0x10001ab5c | incomplete callee arguments marked with ... | unresolved flag dependencies in 2 condition values | 14 register values unavailable after calls, marked unknown_after_call"
+0x10001af4c,1,0,0x10001afe0 incomplete callee reads,x1 x19 x20 x21 x22 x29 x30,"incomplete callee arguments marked with ... | 1 register values unavailable after calls, marked unknown_after_call"
+0x10001b10c,1,1,,x19 x20 x21 x22 x29 x30,
+0x10001d850,1,0,,x19 x20 x21 x22 x23 x24 x25 x26 x29 x30,
+0x10001dda4,0,1,,,
+0x10001e04c,1,0,0x10001e128 indirect target,x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x9,"control stops at 0x10001ebc8 | unresolved indirect call at 0x10001e128 | 1 register values unavailable after calls, marked unknown_after_call"
+0x10001f4f0,1,0,0x10001f544 indirect target,x19 x20 x29 x30,unresolved indirect call at 0x10001f544
+0x10002072c,1,0,0x100020768 incomplete callee reads,x29 x30,incomplete callee arguments marked with ...
+0x100022ac4,1,0,0x100022d7c indirect target,x1 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30,"unresolved indirect call at 0x100022d7c | 5 register values unavailable after calls, marked unknown_after_call"
+0x100022ec8,0,0,,x25,1 unproven entry registers retained as unknown_entry values
+0x100022f14,1,0,,,
+0x100022f9c,0,0,,x22,1 unproven entry registers retained as unknown_entry values
+0x100022fb0,0,0,,x20 x21,2 unproven entry registers retained as unknown_entry values
+0x100022fbc,0,0,0x100022fc0 incomplete callee reads,,incomplete callee arguments marked with ...
+0x100023178,0,0,0x10002318c indirect target,x1,"unresolved indirect call at 0x10002318c | 1 register values unavailable after calls, marked unknown_after_call"
+0x100023280,0,0,0x10002328c incomplete callee reads,,incomplete callee arguments marked with ...
+0x100023478,0,1,,,
+0x10002615c,0,0,,x1 x22,"1 unproven entry registers retained as unknown_entry values | 2 register values unavailable after calls, marked unknown_after_call"
+0x100026500,1,1,0x100026c9c forwarded uncertainty | 0x100026d04 forwarded uncertainty,x19 x20 x21 x22 x23 x24 x29 x3 x30 x4 x5 x6,"incomplete callee arguments marked with ... | 7 register values unavailable after calls, marked unknown_after_call"
+0x10002a074,0,0,0x10002a098 incomplete callee reads,,incomplete callee arguments marked with ...
+0x10002a09c,1,0,0x10002a1e0 incomplete callee reads | 0x10002a3e0 incomplete callee reads | 0x10002a488 incomplete callee reads,x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x3 x30 x4 x5 x6 x7,"incomplete callee arguments marked with ... | 5 register values unavailable after calls, marked unknown_after_call"
+0x10002a640,0,0,0x10002a644 forwarded uncertainty,,incomplete callee arguments marked with ...
+0x10002a670,1,0,0x10002a678 forwarded uncertainty | 0x10002a6a8 forwarded uncertainty,x29 x30,incomplete callee arguments marked with ...
+0x10002a6b8,1,0,0x10002a6f4 incomplete callee reads,x29 x30,incomplete callee arguments marked with ...
+0x10002abd0,0,0,0x10002abe0 incomplete callee reads,,incomplete callee arguments marked with ...
+0x10002ac18,0,1,,,
+0x10002b5fc,1,0,0x10002b678 indirect target | 0x10002b690 indirect target | 0x10002b6c0 indirect target | 0x10002b730 incomplete callee reads | 0x10002b75c indirect target,x19 x20 x21 x22 x23 x24 x25 x26 x29 x30,unresolved indirect call at 0x10002b678 | unresolved indirect call at 0x10002b690 | unresolved indirect call at 0x10002b6ac | unresolved indirect call at 0x10002b6c0 | unresolved indirect call at 0x10002b6ec | unresolved indirect call at 0x10002b75c | unresolved indirect call at 0x10002b7a8 | incomplete callee arguments marked with ...
+0x10002b8a0,1,0,0x10002b914 indirect target | 0x10002b944 indirect target | 0x10002b998 indirect target,x19 x20 x21 x22 x23 x24 x29 x30,unresolved indirect call at 0x10002b8fc | unresolved indirect call at 0x10002b914 | unresolved indirect call at 0x10002b944 | unresolved indirect call at 0x10002b998 | unresolved indirect call at 0x10002b9bc
+0x10002be28,1,0,0x10002be64 indirect target | 0x10002bec0 indirect target | 0x10002bf24 indirect target | 0x10002bf78 indirect target | 0x10002bfc0 indirect target,x19 x20 x21 x22 x23 x24 x25 x26 x29 x30,unresolved indirect call at 0x10002be64 | unresolved indirect call at 0x10002bea4 | unresolved indirect call at 0x10002bec0 | unresolved indirect call at 0x10002bedc | unresolved indirect call at 0x10002bf24 | unresolved indirect call at 0x10002bf40 | unresolved indirect call at 0x10002bf64 | unresolved indirect call at 0x10002bf78 | unresolved indirect call at 0x10002bfc0 | unresolved indirect call at 0x10002bfdc | unresolved indirect call at 0x10002bff8
+0x10002c000,1,0,0x10002c038 indirect target | 0x10002c05c incomplete callee reads | 0x10002c0b0 indirect target,x19 x20 x21 x22 x23 x24 x29 x30,unresolved indirect call at 0x10002c038 | unresolved indirect call at 0x10002c0b0 | incomplete callee arguments marked with ...
+0x10002e63c,0,0,0x10002e63c incomplete callee reads,,incomplete callee arguments marked with ...
+0x10002e770,1,0,0x10002e7f4 indirect target | 0x10002e96c indirect target,x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30,unresolved indirect call at 0x10002e7f4 | unresolved indirect call at 0x10002e96c
+0x10002e9ec,1,0,0x10002ea54 incomplete callee reads | 0x10002eab4 indirect target | 0x10002eae4 incomplete callee reads | 0x10002eaf8 indirect target | 0x10002eb1c incomplete callee reads | 0x10002eb40 incomplete callee reads | 0x10002eb94 incomplete callee reads | 0x10002ec1c indirect target | 0x10002ec3c indirect target,x19 x20 x29 x30,unresolved indirect call at 0x10002ea28 | unresolved indirect call at 0x10002eab4 | unresolved indirect call at 0x10002eaf8 | unresolved indirect call at 0x10002ebc0 | unresolved indirect call at 0x10002ebec | unresolved indirect call at 0x10002ec1c | unresolved indirect call at 0x10002ec3c | unresolved indirect call at 0x10002ec68 | incomplete callee arguments marked with ...
+0x10002f518,1,0,0x10002f570 incomplete callee reads | 0x10002f5dc indirect target,x19 x20 x29 x30,unresolved indirect call at 0x10002f544 | unresolved indirect call at 0x10002f5dc | incomplete callee arguments marked with ...
+0x10002fc68,1,0,0x10002fca0 indirect target | 0x10002fe4c indirect target | 0x10002fe68 indirect target | 0x10002fe84 indirect target | 0x10002ff54 indirect target | 0x10002ff6c indirect target,x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30,unresolved indirect call at 0x10002fca0 | unresolved indirect call at 0x10002fe4c | unresolved indirect call at 0x10002fe68 | unresolved indirect call at 0x10002fe84 | unresolved indirect call at 0x10002ff54 | unresolved indirect call at 0x10002ff6c
+0x10002ffd8,1,0,0x100030000 indirect target | 0x100030038 indirect target | 0x100030058 indirect target | 0x100030068 indirect target,x19 x20 x21 x22 x29 x30,unresolved indirect call at 0x100030000 | unresolved indirect call at 0x100030038 | unresolved indirect call at 0x100030058 | unresolved indirect call at 0x100030068
+0x1000303cc,0,0,,x23 x28,control stops at 0x1000308d0 | 2 unproven entry registers retained as unknown_entry values
+0x1000309ec,0,0,,x6 x7,"control stops at 0x1000315b8 | 8 register values unavailable after calls, marked unknown_after_call"
+0x100033114,1,0,0x100033188 indirect target,x19 x20 x21 x22 x23 x24 x29 x30,unresolved indirect call at 0x100033188
+0x100033330,0,0,0x10003335c indirect target,,unresolved indirect call at 0x10003335c
+0x100033464,1,0,0x100033470 incomplete callee reads,x29 x30,incomplete callee arguments marked with ...
+0x1000334bc,1,0,0x100033504 forwarded uncertainty | 0x1000335c0 indirect target,x19 x20 x21 x22 x29 x30 x4,"control stops at 0x10003368c | unresolved indirect call at 0x1000335c0 | incomplete callee arguments marked with ... | 1 register values unavailable after calls, marked unknown_after_call"

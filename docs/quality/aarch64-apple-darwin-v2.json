@@ -1,0 +1,130 @@
+{
+  "corpus": 2,
+  "scores": [
+    {
+      "calls": 2,
+      "checked_memory": 904,
+      "checked_returns": 9040,
+      "functions": 20,
+      "ida": {
+        "bodies": 20,
+        "boolean_results": 1,
+        "loops": 2,
+        "pointer_parameters": 1,
+        "switches": 1,
+        "two_parameters": 20,
+        "without_goto": 20
+      },
+      "missing": [],
+      "opt": 0,
+      "phi_nodes": 11,
+      "ssa": 20,
+      "typed_bodies": 20,
+      "uda": {
+        "bodies": 20,
+        "boolean_results": 1,
+        "loops": 2,
+        "pointer_parameters": 2,
+        "switches": 1,
+        "two_parameters": 20,
+        "without_goto": 20
+      },
+      "unknown_types": 0,
+      "warnings": 0
+    },
+    {
+      "calls": 2,
+      "checked_memory": 904,
+      "checked_returns": 9040,
+      "functions": 20,
+      "ida": {
+        "bodies": 20,
+        "boolean_results": 1,
+        "loops": 1,
+        "pointer_parameters": 1,
+        "switches": 0,
+        "two_parameters": 20,
+        "without_goto": 20
+      },
+      "missing": [],
+      "opt": 1,
+      "phi_nodes": 4,
+      "ssa": 20,
+      "typed_bodies": 20,
+      "uda": {
+        "bodies": 20,
+        "boolean_results": 1,
+        "loops": 1,
+        "pointer_parameters": 2,
+        "switches": 1,
+        "two_parameters": 20,
+        "without_goto": 20
+      },
+      "unknown_types": 0,
+      "warnings": 0
+    },
+    {
+      "calls": 2,
+      "checked_memory": 904,
+      "checked_returns": 9040,
+      "functions": 20,
+      "ida": {
+        "bodies": 20,
+        "boolean_results": 1,
+        "loops": 1,
+        "pointer_parameters": 1,
+        "switches": 0,
+        "two_parameters": 20,
+        "without_goto": 20
+      },
+      "missing": [],
+      "opt": 2,
+      "phi_nodes": 4,
+      "ssa": 20,
+      "typed_bodies": 20,
+      "uda": {
+        "bodies": 20,
+        "boolean_results": 1,
+        "loops": 1,
+        "pointer_parameters": 2,
+        "switches": 1,
+        "two_parameters": 20,
+        "without_goto": 20
+      },
+      "unknown_types": 0,
+      "warnings": 0
+    },
+    {
+      "calls": 2,
+      "checked_memory": 904,
+      "checked_returns": 9040,
+      "functions": 20,
+      "ida": {
+        "bodies": 20,
+        "boolean_results": 1,
+        "loops": 1,
+        "pointer_parameters": 1,
+        "switches": 0,
+        "two_parameters": 20,
+        "without_goto": 20
+      },
+      "missing": [],
+      "opt": 3,
+      "phi_nodes": 4,
+      "ssa": 20,
+      "typed_bodies": 20,
+      "uda": {
+        "bodies": 20,
+        "boolean_results": 1,
+        "loops": 1,
+        "pointer_parameters": 2,
+        "switches": 1,
+        "two_parameters": 20,
+        "without_goto": 20
+      },
+      "unknown_types": 0,
+      "warnings": 0
+    }
+  ],
+  "target": "aarch64-apple-darwin"
+}

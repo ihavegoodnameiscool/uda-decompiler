@@ -1,0 +1,115 @@
+{
+  "shared_functions": 243,
+  "previous": 87,
+  "current": 88,
+  "ida": 77,
+  "focus_count": 4,
+  "recovered": 1,
+  "functions": [
+    {
+      "file": "bin_015.c",
+      "function": "fill_inbuf",
+      "architecture": "ELF64-x86-64",
+      "ida_exact": [
+        "type_match"
+      ],
+      "previous_exact": [],
+      "current_exact": [],
+      "shared": {
+        "byte_match": {
+          "previous": 0.1875,
+          "current": 0.1875,
+          "ida": 0.3815789473684211
+        },
+        "ged": {
+          "previous": 2.0,
+          "current": 2.0,
+          "ida": 4.0
+        },
+        "type_match": {
+          "previous": 0.5,
+          "current": 0.5,
+          "ida": 1.0
+        }
+      }
+    },
+    {
+      "file": "bin_024.c",
+      "function": "sendAccel",
+      "architecture": "ELF32-ARM",
+      "ida_exact": [
+        "type_match"
+      ],
+      "previous_exact": [],
+      "current_exact": [],
+      "shared": {
+        "ged": {
+          "previous": 3.0,
+          "current": 3.0,
+          "ida": 3.0
+        },
+        "type_match": {
+          "previous": 0.0,
+          "current": 0.0,
+          "ida": 1.0
+        }
+      }
+    },
+    {
+      "file": "bin_067.c",
+      "function": "user_name",
+      "architecture": "ELF64-x86-64",
+      "ida_exact": [
+        "ged"
+      ],
+      "previous_exact": [],
+      "current_exact": [
+        "ged"
+      ],
+      "shared": {
+        "byte_match": {
+          "previous": 0.14049586776859505,
+          "current": 0.25,
+          "ida": 0.6521739130434783
+        },
+        "ged": {
+          "previous": 6.0,
+          "current": 0.0,
+          "ida": 0.0
+        },
+        "type_match": {
+          "previous": 0.6,
+          "current": 0.6,
+          "ida": 0.6
+        }
+      }
+    },
+    {
+      "file": "bin_130.c",
+      "function": "validate_trigname",
+      "architecture": "ELF64-x86-64",
+      "ida_exact": [
+        "ged"
+      ],
+      "previous_exact": [],
+      "current_exact": [],
+      "shared": {
+        "byte_match": {
+          "previous": 0.23076923076923078,
+          "current": 0.23076923076923078,
+          "ida": 0.36363636363636365
+        },
+        "ged": {
+          "previous": 8.0,
+          "current": 8.0,
+          "ida": 0.0
+        },
+        "type_match": {
+          "previous": 0.0,
+          "current": 0.5,
+          "ida": 0.0
+        }
+      }
+    }
+  ]
+}

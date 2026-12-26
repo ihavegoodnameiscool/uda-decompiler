@@ -1,0 +1,11 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 868 43 43 37 37 1538 1538 1 0 0
+arm64 434 15 15 15 15 640 640 0 0 0
+jpeg 312 17 17 17 17 0 0 0 0 0
+kiss 124 3 3 3 3 185 185 0 0 0
+recast 432 23 23 17 17 1353 1353 1 0 0
+x64 434 28 28 22 22 898 898 1 0 0
+Remaining opaque instructions [('rep', 14), ('ldpsw', 13), ('sbb', 6), ('mov', 5), ('bt', 3), ('xchg', 2)]
+Changes by build and function, previous hit, current hit, IDA hit
+x64_clang_0_kiss find_cached_fft False True False
+x64_gcc_0_kiss find_cached_fft False True False

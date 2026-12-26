@@ -1,0 +1,361 @@
+build,function,address,nodes,branches,uda_output,uda_assisted,uda_lines,uda_compiled,uda_error,uda_ged,uda_type_match,uda_byte_match,uda_hit,ida_output,ida_assisted,ida_lines,ida_compiled,ida_error,ida_ged,ida_type_match,ida_byte_match,ida_hit,auto_output,auto_assisted,auto_lines,auto_compiled,auto_error,auto_ged,auto_type_match,auto_byte_match,auto_hit
+json0,cJSON_GetStringValue,0x4011fd,3,1,True,False,13,True,,0.0,0.0,0.3,True,True,False,7,True,,0.0,0.0,0.55,True,True,False,7,True,,0.0,0.0,0.55,True
+json0,cJSON_AddItemToObject,0x4044c0,1,0,True,False,17,True,,0.0,0.0,0.14285714285714285,True,True,False,4,True,,0.0,0.0,0.875,True,True,False,4,True,,0.0,0.0,0.875,True
+json0,parse_hex4,0x401e89,19,8,True,False,92,True,,11.0,0.6666666666666666,0.15384615384615385,False,True,False,30,False,,0.0,0.3333333333333333,0.0,True,True,False,30,False,,0.0,0.3333333333333333,0.0,True
+json0,cJSON_IsNumber,0x405bd6,3,1,True,False,12,True,,0.0,0.0,0.2571428571428571,True,True,False,4,False,,6.0,0.0,0.0,False,True,False,4,False,,6.0,0.0,0.0,False
+json0,cJSON_AddArrayToObject,0x40489b,3,1,True,False,28,True,,0.0,0.0,0.23728813559322035,True,True,False,10,True,,0.0,0.0,0.92,True,True,False,10,True,,0.0,0.0,0.92,True
+json0,cJSON_free,0x405ffd,1,0,True,False,12,True,,0.0,0.0,0.23076923076923078,True,True,False,4,True,,0.0,1.0,0.6666666666666666,True,True,False,4,True,,0.0,1.0,0.6666666666666666,True
+json0,cJSON_Duplicate,0x40561b,25,13,True,False,144,True,,9.0,0.16666666666666666,0.06569343065693431,False,True,False,70,True,,4.0,0.16666666666666666,0.1951219512195122,False,True,False,70,True,,4.0,0.16666666666666666,0.1951219512195122,False
+json0,cJSON_AddBoolToObject,0x4046c6,3,1,True,False,32,True,,0.0,0.25,0.20270270270270271,True,True,False,10,True,,0.0,0.25,0.9285714285714286,True,True,False,10,True,,0.0,0.25,0.9285714285714286,True
+json0,cJSON_AddFalseToObject,0x404671,3,1,True,False,28,True,,0.0,0.0,0.23728813559322035,True,True,False,10,True,,0.0,0.0,0.92,True,True,False,10,True,,0.0,0.0,0.92,True
+json0,cJSON_IsArray,0x405c2c,3,1,True,False,12,True,,0.0,0.0,0.2571428571428571,True,True,False,4,False,,6.0,0.0,0.0,False,True,False,4,False,,6.0,0.0,0.0,False
+json0,cJSON_CreateFloatArray,0x4052e8,17,8,True,False,101,True,,8.0,0.3333333333333333,0.06538461538461539,False,True,False,30,False,,8.0,0.3333333333333333,0.0,False,True,False,30,False,,8.0,0.3333333333333333,0.0,False
+json0,parse_array,0x403439,34,18,True,False,189,True,,36.0,0.0,0.09838998211091235,False,True,False,66,True,,16.0,0.0,0.3643122676579926,False,True,False,66,True,,16.0,0.0,0.3643122676579926,False
+json0,cJSON_GetArraySize,0x403fee,6,2,True,False,18,True,,0.0,0.3333333333333333,0.2,True,True,False,12,True,,0.0,0.0,0.45161290322580644,True,True,False,12,True,,0.0,0.0,0.45161290322580644,True
+json0,print,0x402bc8,16,8,True,False,125,True,,11.0,0.16666666666666666,0.07627118644067797,False,True,False,62,True,,7.0,0.16666666666666666,0.37777777777777777,False,True,False,62,True,,7.0,0.16666666666666666,0.37777777777777777,False
+json0,cJSON_AddItemReferenceToObject,0x40456d,5,2,True,False,26,True,,0.0,0.0,0.35185185185185186,True,True,False,9,True,,0.0,0.0,0.34210526315789475,True,True,False,9,True,,0.0,0.0,0.34210526315789475,True
+json0,cJSON_ReplaceItemInArray,0x404d05,3,1,True,False,29,True,,0.0,0.3333333333333333,0.1791044776119403,True,True,False,9,True,,0.0,0.3333333333333333,0.3333333333333333,True,True,False,9,True,,0.0,0.3333333333333333,0.3333333333333333,True
+json0,cJSON_CreateStringArray,0x405511,17,8,True,False,91,True,,8.0,0.3333333333333333,0.10747663551401869,False,True,False,30,False,,8.0,0.3333333333333333,0.0,False,True,False,30,False,,8.0,0.3333333333333333,0.0,False
+json0,cJSON_IsRaw,0x405c82,3,1,True,False,12,True,,0.0,0.0,0.2571428571428571,True,True,False,4,False,,6.0,0.0,0.0,False,True,False,4,False,,6.0,0.0,0.0,False
+json0,cJSON_SetValuestring,0x40182b,17,8,True,False,91,True,,17.0,0.3333333333333333,0.10572687224669604,False,True,False,31,True,,0.0,0.3333333333333333,0.256198347107438,True,True,False,31,True,,0.0,0.3333333333333333,0.256198347107438,True
+json0,cJSON_malloc,0x405fdf,1,0,True,False,12,True,,0.0,1.0,0.24,True,True,False,4,True,,0.0,1.0,0.7272727272727273,True,True,False,4,True,,0.0,1.0,0.7272727272727273,True
+json0,cJSON_InsertItemInArray,0x404af3,14,6,True,False,52,True,,0.0,0.25,0.22,True,True,False,20,True,,0.0,0.25,0.45263157894736844,True,True,False,20,True,,0.0,0.25,0.45263157894736844,True
+json0,cJSON_HasObjectItem,0x4041eb,1,0,True,False,16,True,,0.0,0.0,0.20930232558139536,True,True,False,4,True,,0.0,0.0,1.0,True,True,False,4,True,,0.0,0.0,1.0,True
+json0,cJSON_Minify,0x405a0f,13,5,True,False,33,True,,32.0,0.0,0.24778761061946902,False,True,False,48,True,,6.0,0.0,0.3302752293577982,False,True,False,48,True,,6.0,0.0,0.3302752293577982,False
+json0,cJSON_IsNull,0x405bab,3,1,True,False,12,True,,0.0,0.0,0.2571428571428571,True,True,False,4,False,,6.0,0.0,0.0,False,True,False,4,False,,6.0,0.0,0.0,False
+json0,print_array,0x4036d6,18,8,True,False,153,True,,16.0,0.2,0.10539845758354756,False,True,False,57,True,,11.0,0.0,0.31746031746031744,False,True,False,57,True,,11.0,0.0,0.31746031746031744,False
+json0,print_object,0x403c3c,39,18,True,False,273,True,,40.0,0.42857142857142855,0.09183673469387756,False,True,False,115,False,,25.0,0.14285714285714285,0.0,False,True,False,115,False,,25.0,0.14285714285714285,0.0,False
+json0,print_number,0x401c40,25,11,True,False,187,True,,4.0,0.0,0.06408345752608048,False,True,False,56,False,,16.0,0.1111111111111111,0.0,False,True,False,56,False,,16.0,0.1111111111111111,0.0,False
+json0,cJSON_strdup,0x40133f,5,2,True,False,36,True,,0.0,0.5,0.23376623376623376,True,True,False,14,True,,0.0,0.25,0.7073170731707317,True,True,False,14,True,,0.0,0.25,0.7073170731707317,True
+json0,create_reference,0x40423f,5,2,True,False,62,True,,0.0,0.0,0.11666666666666667,True,True,False,19,True,,0.0,0.0,0.46875,True,True,False,19,True,,0.0,0.0,0.46875,True
+json0,cJSON_GetObjectItemCaseSensitive,0x4041c1,1,0,True,False,15,True,,0.0,0.0,0.23529411764705882,True,True,False,4,True,,0.0,0.0,1.0,True,True,False,4,True,,0.0,0.0,1.0,True
+json0,cJSON_CreateObject,0x4051a2,3,1,True,False,13,True,,0.0,0.0,0.43478260869565216,True,True,False,9,True,,0.0,0.0,0.6875,True,True,False,9,True,,0.0,0.0,0.6875,True
+json0,cJSON_CreateString,0x404fcc,4,2,True,False,30,True,,0.0,0.0,0.25,True,True,False,14,True,,3.0,0.5,0.46511627906976744,False,True,False,14,True,,3.0,0.5,0.46511627906976744,False
+json0,skip_oneline_comment,0x40580d,5,1,True,False,28,True,,5.0,0.0,0.2602739726027397,False,True,False,17,False,,5.0,0.0,0.0,False,True,False,17,False,,5.0,0.0,0.0,False
+json0,cJSON_InitHooks,0x4013c0,10,4,True,False,27,True,,5.0,0.0,0.2077922077922078,False,True,False,29,True,,10.0,0.0,0.22857142857142856,False,True,False,29,True,,10.0,0.0,0.22857142857142856,False
+json0,cJSON_Compare,0x405caf,64,22,True,False,199,True,,73.0,0.14285714285714285,0.13944954128440368,False,True,False,95,False,,29.0,0.14285714285714285,0.0,False,True,False,95,False,,29.0,0.14285714285714285,0.0,False
+json0,cJSON_CreateArray,0x405174,3,1,True,False,13,True,,0.0,0.0,0.43478260869565216,True,True,False,9,True,,0.0,0.0,0.6875,True,True,False,9,True,,0.0,0.0,0.6875,True
+json0,cJSON_CreateNumber,0x404f43,7,3,True,False,42,True,,0.0,0.0,0.072992700729927,True,True,False,23,True,,0.0,0.5,0.39215686274509803,True,True,False,23,True,,0.0,0.5,0.39215686274509803,True
+json0,cJSON_ParseWithOpts,0x402965,3,1,True,False,30,True,,0.0,0.75,0.171875,True,True,False,9,True,,0.0,0.5,0.88,True,True,False,9,True,,0.0,0.5,0.88,True
+json0,cJSON_AddNullToObject,0x4045c7,3,1,True,False,28,True,,0.0,0.0,0.23728813559322035,True,True,False,10,True,,0.0,0.0,0.92,True,True,False,10,True,,0.0,0.0,0.92,True
+json0,cJSON_New_Item,0x401477,3,1,True,False,16,True,,0.0,0.0,0.25,True,True,False,9,True,,0.0,0.0,0.8571428571428571,True,True,False,9,True,,0.0,0.0,0.8571428571428571,True
+json0,cJSON_DetachItemFromObjectCaseSensitive,0x404a5b,1,0,True,False,20,True,,0.0,0.0,0.23404255319148937,True,True,False,7,True,,0.0,0.0,1.0,True,True,False,7,True,,0.0,0.0,1.0,True
+json0,cJSON_ReplaceItemViaPointer,0x404bd5,21,10,True,False,99,True,,10.0,0.0,0.11742424242424243,False,True,False,28,False,,0.0,0.0,0.0,True,True,False,28,False,,0.0,0.0,0.0,True
+json0,cJSON_ParseWithLengthOpts,0x4029b3,23,13,True,False,123,True,,5.0,0.2857142857142857,0.10135135135135136,False,True,False,65,False,,7.0,0.0,0.0,False,True,False,65,False,,7.0,0.0,0.0,False
+json0,cJSON_AddItemToObjectCS,0x4044f5,1,0,True,False,17,True,,0.0,0.0,0.14285714285714285,True,True,False,4,True,,0.0,0.0,0.875,True,True,False,4,True,,0.0,0.0,0.875,True
+json0,cJSON_AddNumberToObject,0x404723,3,1,True,False,32,True,,0.0,0.0,0.21428571428571427,True,True,False,10,True,,0.0,0.25,0.896551724137931,True,True,False,10,True,,0.0,0.25,0.896551724137931,True
+json0,add_item_to_array,0x4042db,11,5,True,False,59,True,,0.0,0.0,0.08333333333333333,True,True,False,23,True,,0.0,0.0,0.36486486486486486,True,True,False,23,True,,0.0,0.0,0.36486486486486486,True
+json0,cJSON_CreateBool,0x404f04,6,2,True,False,22,True,,0.0,0.5,0.24390243902439024,True,True,False,16,True,,0.0,0.0,0.36666666666666664,True,True,False,16,True,,0.0,0.0,0.36666666666666664,True
+json0,print_string_ptr,0x402526,36,13,True,False,207,True,,49.0,0.2857142857142857,0.16129032258064516,False,True,False,125,False,,40.0,0.0,0.0,False,True,False,125,False,,40.0,0.0,0.0,False
+json0,cJSON_AddItemReferenceToArray,0x40452a,3,1,True,False,23,True,,0.0,0.0,0.2765957446808511,True,True,False,9,True,,0.0,0.0,0.3870967741935484,True,True,False,9,True,,0.0,0.0,0.3870967741935484,True
+json0,get_object_item,0x4040c6,20,10,True,False,72,True,,12.0,0.25,0.1787709497206704,False,True,False,22,True,,0.0,0.0,0.5172413793103449,True,True,False,22,True,,0.0,0.0,0.5172413793103449,True
+json0,minify_string,0x4058df,9,3,True,False,70,True,,8.0,1.0,0.19111111111111112,True,True,False,25,False,,3.0,0.0,0.0,False,True,False,25,False,,3.0,0.0,0.0,False
+json0,cJSON_PrintPreallocated,0x402e95,5,2,True,False,58,True,,0.0,0.4,0.08374384236453201,True,True,False,20,True,,0.0,0.4,0.28169014084507044,True,True,False,20,True,,0.0,0.4,0.28169014084507044,True
+json0,parse_object,0x4038a2,47,26,True,False,239,True,,61.0,0.0,0.09932885906040269,False,True,False,79,False,,53.0,0.0,0.0,False,True,False,79,False,,53.0,0.0,0.0,False
+json0,cJSON_AddObjectToObject,0x404846,3,1,True,False,28,True,,0.0,0.0,0.23728813559322035,True,True,False,10,True,,0.0,0.0,0.92,True,True,False,10,True,,0.0,0.0,0.92,True
+json0,print_string,0x4027e8,1,0,True,False,15,True,,0.0,0.0,0.19444444444444445,True,True,False,4,True,,0.0,0.0,0.8,True,True,False,4,True,,0.0,0.0,0.8,True
+json0,cJSON_CreateTrue,0x404ea8,3,1,True,False,13,True,,0.0,0.0,0.43478260869565216,True,True,False,9,True,,0.0,0.0,0.5555555555555556,True,True,False,9,True,,0.0,0.0,0.5555555555555556,True
+json0,compare_double,0x401bae,4,1,True,False,45,True,,0.0,0.0,0.03389830508474576,True,True,False,10,True,,0.0,0.6666666666666666,0.10666666666666667,True,True,False,10,True,,0.0,0.6666666666666666,0.10666666666666667,True
+json0,cast_away_const,0x4043aa,1,0,True,False,3,True,,0.0,0.0,1.0,True,True,False,4,True,,0.0,0.0,1.0,True,True,False,4,True,,0.0,0.0,1.0,True
+json0,cJSON_DetachItemViaPointer,0x4048f0,13,6,True,False,40,True,,0.0,0.0,0.13953488372093023,True,True,False,20,True,,0.0,0.0,0.34065934065934067,True,True,False,20,True,,0.0,0.0,0.34065934065934067,True
+json0,cJSON_DeleteItemFromArray,0x4049f4,1,0,True,False,20,True,,0.0,0.5,0.20930232558139536,True,True,False,7,True,,0.0,0.5,0.42857142857142855,True,True,False,7,True,,0.0,0.5,0.42857142857142855,True
+json2,cJSON_GetStringValue,0x4021f0,3,1,True,False,5,True,,8.0,0.0,0.45454545454545453,False,True,True,7,True,,8.0,0.0,0.45454545454545453,False,False,True,,,no matching entry,,,,False
+json2,cJSON_AddItemToObject,0x402e60,1,0,True,False,6,True,,0.0,0.0,0.05263157894736842,True,True,True,4,True,,0.0,0.0,0.6666666666666666,True,False,True,,,no matching entry,,,,False
+json2,parse_hex4,0x4011e0,19,8,True,False,36,True,,23.0,0.3333333333333333,0.2037037037037037,False,True,False,41,False,,32.0,0.3333333333333333,0.0,False,True,False,41,False,,32.0,0.3333333333333333,0.0,False
+json2,cJSON_IsNumber,0x4047b0,3,1,True,False,5,True,,0.0,,0.875,True,True,True,4,True,,6.0,,0.6666666666666666,False,False,True,,,no matching entry,,,,False
+json2,cJSON_AddArrayToObject,0x4034c0,3,1,True,False,60,True,,8.0,0.0,0.5555555555555556,False,True,False,20,True,,8.0,0.0,0.5,False,True,False,20,True,,8.0,0.0,0.5,False
+json2,cJSON_free,0x404a60,1,0,True,False,4,True,,0.0,,0.0,True,True,False,5,False,,0.0,,0.0,True,True,False,5,False,,0.0,,0.0,True
+json2,cJSON_Duplicate,0x404410,25,13,True,False,150,True,,16.0,0.16666666666666666,0.15765765765765766,False,True,False,106,True,,13.0,0.0,0.32571428571428573,False,True,False,106,True,,13.0,0.0,0.32571428571428573,False
+json2,cJSON_AddBoolToObject,0x403170,3,1,True,False,78,True,,8.0,0.25,0.38028169014084506,False,True,False,20,True,,8.0,0.25,0.5517241379310345,False,True,False,20,True,,8.0,0.25,0.5517241379310345,False
+json2,cJSON_AddFalseToObject,0x403100,3,1,True,False,60,True,,8.0,0.0,0.5555555555555556,False,True,False,20,True,,8.0,0.0,0.5,False,True,False,20,True,,8.0,0.0,0.5,False
+json2,cJSON_IsArray,0x4047f0,3,1,True,False,5,True,,0.0,0.0,0.875,True,True,True,4,True,,6.0,0.0,0.6666666666666666,False,False,True,,,no matching entry,,,,False
+json2,cJSON_CreateFloatArray,0x404010,17,8,True,False,150,True,,10.0,0.16666666666666666,0.08780487804878048,False,True,False,72,False,,14.0,0.3333333333333333,0.0,False,True,False,72,False,,14.0,0.3333333333333333,0.0,False
+json2,cJSON_GetArraySize,0x402d50,6,2,True,False,14,True,,5.0,0.0,0.22727272727272727,False,True,True,19,True,,3.0,0.0,0.23809523809523808,False,False,True,,,no matching entry,,,,False
+json2,cJSON_AddItemReferenceToObject,0x402f60,5,2,True,False,82,True,,24.0,0.0,0.14563106796116504,False,True,True,31,False,,17.0,0.0,0.0,False,False,True,,,no matching entry,,,,False
+json2,cJSON_ReplaceItemInArray,0x403940,3,1,True,False,23,True,,26.0,0.3333333333333333,0.25,False,True,True,79,False,,98.0,0.0,0.0,False,False,True,,,no matching entry,,,,False
+json2,cJSON_CreateStringArray,0x4042b0,17,8,True,False,136,True,,17.0,0.3333333333333333,0.19230769230769232,False,True,False,80,False,,15.0,0.16666666666666666,0.0,False,True,False,80,False,,15.0,0.16666666666666666,0.0,False
+json2,cJSON_IsRaw,0x404830,3,1,True,False,5,True,,0.0,0.0,0.875,True,True,True,4,True,,6.0,0.0,0.6666666666666666,False,False,True,,,no matching entry,,,,False
+json2,cJSON_SetValuestring,0x402900,17,8,True,False,95,True,,14.0,0.3333333333333333,0.2072072072072072,False,True,False,36,True,,12.0,0.3333333333333333,0.27,False,True,False,36,True,,12.0,0.3333333333333333,0.27,False
+json2,cJSON_malloc,0x404a50,1,0,True,False,4,True,,0.0,0.0,0.0,True,True,False,5,True,,0.0,1.0,0.0,True,True,False,5,True,,0.0,1.0,0.0,True
+json2,cJSON_InsertItemInArray,0x4037b0,14,6,True,False,79,True,,38.0,0.25,0.2826086956521739,False,True,True,67,False,,35.0,0.0,0.0,False,False,True,,,no matching entry,,,,False
+json2,cJSON_HasObjectItem,0x402de0,1,0,True,False,6,True,,0.0,0.0,0.3684210526315789,True,True,False,4,True,,0.0,0.0,1.0,True,True,False,4,True,,0.0,0.0,1.0,True
+json2,cJSON_Minify,0x4045a0,13,5,True,False,28,True,,19.0,0.5,0.06140350877192982,False,True,True,123,True,,84.0,0.0,0.2826086956521739,False,False,True,,,no matching entry,,,,False
+json2,cJSON_IsNull,0x404790,3,1,True,False,5,True,,0.0,0.0,0.875,True,True,True,4,True,,6.0,0.0,0.6666666666666666,False,False,True,,,no matching entry,,,,False
+json2,cJSON_GetObjectItemCaseSensitive,0x402dd0,1,0,True,False,6,True,,0.0,,0.058823529411764705,True,True,True,4,True,,0.0,,0.6666666666666666,True,False,True,,,no matching entry,,,,False
+json2,cJSON_CreateObject,0x403eb0,3,1,True,False,16,True,,0.0,,0.3333333333333333,True,True,False,15,True,,0.0,,0.30434782608695654,True,True,False,15,True,,0.0,,0.30434782608695654,True
+json2,cJSON_CreateString,0x403c90,4,2,True,False,65,True,,16.0,,0.3013698630136986,False,True,False,32,True,,9.0,,0.38235294117647056,False,True,False,32,True,,9.0,,0.38235294117647056,False
+json2,cJSON_InitHooks,0x402270,10,4,True,False,45,True,,21.0,0.0,0.21666666666666667,False,True,True,45,False,,11.0,0.0,0.0,False,False,True,,,no matching entry,,,,False
+json2,cJSON_Compare,0x404850,64,22,True,False,154,True,,128.0,0.14285714285714285,0.18723404255319148,False,True,False,116,False,,65.0,0.14285714285714285,0.0,False,True,False,116,False,,65.0,0.14285714285714285,0.0,False
+json2,cJSON_CreateArray,0x403e70,3,1,True,False,16,True,,0.0,,0.3333333333333333,True,True,False,15,True,,0.0,,0.30434782608695654,True,True,False,15,True,,0.0,,0.30434782608695654,True
+json2,cJSON_CreateNumber,0x403c00,7,3,True,False,49,True,,10.0,,0.08974358974358974,False,True,False,27,True,,0.0,,0.2916666666666667,True,True,False,27,True,,0.0,,0.2916666666666667,True
+json2,cJSON_ParseWithOpts,0x402ba0,3,1,True,False,41,True,,0.0,,0.3684210526315789,True,True,True,9,True,,0.0,,0.8571428571428571,True,False,True,,,no matching entry,,,,False
+json2,cJSON_AddNullToObject,0x403020,3,1,True,False,60,True,,8.0,0.0,0.5555555555555556,False,True,False,20,True,,8.0,0.0,0.5,False,True,False,20,True,,8.0,0.0,0.5,False
+json2,cJSON_DetachItemFromObjectCaseSensitive,0x4036e0,1,0,True,False,37,True,,43.0,,0.41818181818181815,False,True,False,32,True,,43.0,,0.24528301886792453,False,True,False,32,True,,43.0,,0.24528301886792453,False
+json2,cJSON_ReplaceItemViaPointer,0x403890,21,10,True,False,63,True,,9.0,0.0,0.26136363636363635,False,False,True,,,no matching entry,,,,False,False,True,,,no matching entry,,,,False
+json2,cJSON_ParseWithLengthOpts,0x4029d0,23,13,True,False,136,True,,31.0,0.2857142857142857,0.1794871794871795,False,True,False,76,False,,41.0,0.0,0.0,False,True,False,76,False,,41.0,0.0,0.0,False
+json2,cJSON_AddItemToObjectCS,0x402e70,1,0,True,False,6,True,,0.0,0.0,0.05263157894736842,True,True,True,4,True,,0.0,0.0,0.6666666666666666,True,False,True,,,no matching entry,,,,False
+json2,cJSON_AddNumberToObject,0x403200,3,1,True,False,90,True,,24.0,0.0,0.26956521739130435,False,True,False,32,True,,24.0,0.25,0.37662337662337664,False,True,False,32,True,,24.0,0.25,0.37662337662337664,False
+json2,cJSON_CreateBool,0x403bc0,6,2,True,False,31,True,,11.0,,0.13157894736842105,False,True,False,15,True,,11.0,,0.4074074074074074,False,True,False,15,True,,11.0,,0.4074074074074074,False
+json2,print_string_ptr,0x4016b0,36,13,True,False,199,True,,46.0,0.14285714285714285,0.14733542319749215,False,True,False,169,False,,52.0,0.14285714285714285,0.0,False,True,False,169,False,,52.0,0.14285714285714285,0.0,False
+json2,cJSON_AddItemReferenceToArray,0x402e80,3,1,True,False,81,True,,35.0,0.0,0.2857142857142857,False,True,True,47,False,,34.0,0.0,0.0,False,False,True,,,no matching entry,,,,False
+json2,get_object_item,0x401910,20,10,True,False,67,True,,21.0,0.5,0.2627118644067797,False,True,False,52,False,,9.0,0.0,0.0,False,True,False,52,False,,9.0,0.0,0.0,False
+json2,cJSON_PrintPreallocated,0x402cf0,5,2,True,False,33,True,,0.0,0.4,0.14583333333333334,True,True,False,20,False,,0.0,0.4,0.0,True,True,False,20,False,,0.0,0.4,0.0,True
+json2,cJSON_AddObjectToObject,0x403450,3,1,True,False,60,True,,8.0,0.0,0.5555555555555556,False,True,False,20,True,,8.0,0.0,0.5,False,True,False,20,True,,8.0,0.0,0.5,False
+json2,cJSON_CreateTrue,0x403b40,3,1,True,False,16,True,,0.0,,0.3333333333333333,True,True,False,15,True,,0.0,,0.30434782608695654,True,True,False,15,True,,0.0,,0.30434782608695654,True
+json2,cJSON_DetachItemViaPointer,0x403530,13,6,True,False,38,True,,12.0,,0.3541666666666667,False,True,False,30,True,,7.0,,0.22,False,True,False,30,True,,7.0,,0.22,False
+json2,cJSON_DeleteItemFromArray,0x403600,1,0,True,False,28,True,,42.0,0.5,0.43902439024390244,False,True,True,28,True,,42.0,0.0,0.5428571428571428,False,False,True,,,no matching entry,,,,False
+json2,cJSON_DetachItemFromObject,0x403660,1,0,True,False,37,True,,43.0,,0.41818181818181815,False,True,False,32,True,,43.0,,0.24528301886792453,False,True,False,32,True,,43.0,,0.24528301886792453,False
+json2,cJSON_PrintUnformatted,0x402c30,1,0,True,False,6,True,,0.0,0.0,0.09090909090909091,True,True,True,4,True,,0.0,0.0,0.6666666666666666,True,False,True,,,no matching entry,,,,False
+json2,cJSON_ReplaceItemInObjectCaseSensitive,0x403a40,1,0,True,False,83,True,,38.0,0.3333333333333333,0.2857142857142857,False,True,True,50,False,,97.0,0.3333333333333333,0.0,False,False,True,,,no matching entry,,,,False
+json2,cJSON_SetNumberHelper,0x4028c0,6,2,True,False,29,True,,10.0,0.0,0.07272727272727272,False,True,True,18,True,,2.0,0.5,0.21428571428571427,False,False,True,,,no matching entry,,,,False
+json2,cJSON_Print,0x402c20,1,0,True,False,6,True,,0.0,0.0,0.09090909090909091,True,True,True,4,True,,0.0,0.0,0.6666666666666666,True,False,True,,,no matching entry,,,,False
+json2,cJSON_AddTrueToObject,0x403090,3,1,True,False,60,True,,8.0,0.0,0.5555555555555556,False,True,False,20,True,,8.0,0.0,0.5,False,True,False,20,True,,8.0,0.0,0.5,False
+json2,cJSON_CreateDoubleArray,0x404160,17,8,True,False,144,True,,10.0,0.16666666666666666,0.0845771144278607,False,True,False,72,False,,14.0,0.3333333333333333,0.0,False,True,False,72,False,,14.0,0.3333333333333333,0.0,False
+json2,cJSON_IsObject,0x404810,3,1,True,False,5,True,,0.0,0.0,0.875,True,True,True,4,True,,6.0,0.0,0.6666666666666666,False,False,True,,,no matching entry,,,,False
+json2,cJSON_GetErrorPtr,0x4021e0,1,0,True,False,4,True,,0.0,,0.2,True,True,True,4,True,,0.0,,1.0,True,False,True,,,no matching entry,,,,False
+json2,cJSON_CreateRaw,0x403de0,4,2,True,False,65,True,,16.0,,0.3013698630136986,False,True,False,32,True,,9.0,,0.38235294117647056,False,True,False,32,True,,9.0,,0.38235294117647056,False
+json2,cJSON_DeleteItemFromObjectCaseSensitive,0x403780,1,0,True,False,22,True,,0.0,0.0,0.2857142857142857,True,True,False,9,True,,0.0,0.5,0.8333333333333334,True,True,False,9,True,,0.0,0.5,0.8333333333333334,True
+json2,parse_value,0x4023e0,51,25,True,False,358,True,,145.0,0.0,0.16638935108153077,False,True,False,289,False,,139.0,0.0,0.0,False,True,False,289,False,,139.0,0.0,0.0,False
+json2,print_value,0x4019d0,24,8,True,False,205,True,,153.0,0.0,0.22821576763485477,False,True,False,329,False,,291.0,0.0,0.0,False,True,False,329,False,,291.0,0.0,0.0,False
+json2,cJSON_ReplaceItemInObject,0x403990,1,0,True,False,83,True,,38.0,0.3333333333333333,0.2857142857142857,False,True,True,50,False,,97.0,0.3333333333333333,0.0,False,False,True,,,no matching entry,,,,False
+json2,cJSON_GetObjectItem,0x402dc0,1,0,True,False,6,True,,0.0,,0.058823529411764705,True,True,True,4,True,,0.0,,0.6666666666666666,True,False,True,,,no matching entry,,,,False
+lua0,luaH_newkey,0x42e069,33,15,True,False,274,True,,23.0,0.0,0.08308895405669599,False,True,False,86,True,,19.0,0.0,0.1810344827586207,False,True,False,86,True,,19.0,0.0,0.1810344827586207,False
+lua0,unmakemask,0x40f549,7,3,True,False,47,True,,0.0,1.0,0.16964285714285715,True,True,False,25,True,,0.0,0.0,0.6607142857142857,True,True,False,25,True,,0.0,0.0,0.6607142857142857,True
+lua0,print_version,0x430bb1,1,0,True,False,8,True,,0.0,,0.5769230769230769,True,True,False,6,True,,0.0,,0.8095238095238095,True,True,False,6,True,,0.0,,0.8095238095238095,True
+lua0,aux_rawset,0x4049a0,9,3,True,False,68,True,,16.0,0.4,0.11165048543689321,False,True,False,16,False,,8.0,0.4,0.0,False,True,False,16,False,,8.0,0.4,0.0,False
+lua0,os_setlocale,0x421952,1,0,True,False,33,True,,0.0,0.2,0.25,True,True,False,12,True,,0.0,0.0,0.4375,True,True,False,12,True,,0.0,0.0,0.4375,True
+lua0,tmove,0x42ef54,21,10,True,False,160,True,,17.0,0.8571428571428571,0.18181818181818182,False,True,False,46,True,,11.0,0.14285714285714285,0.3119266055045872,False,True,False,46,True,,11.0,0.14285714285714285,0.3119266055045872,False
+lua0,finishbinexpval,0x40ce11,1,0,True,False,79,True,,0.0,0.45454545454545453,0.10222222222222223,True,True,False,23,True,,0.0,0.5454545454545454,0.8888888888888888,True,True,False,23,True,,0.0,0.5454545454545454,0.8888888888888888,True
+lua0,luaB_collectgarbage,0x40952b,14,6,True,False,45,True,,35.0,0.11764705882352941,0.10358565737051793,False,True,False,99,True,,17.0,0.0,0.3103448275862069,False,True,False,99,True,,17.0,0.0,0.3103448275862069,False
+lua0,os_difftime,0x4218ec,1,0,True,False,25,True,,0.0,0.3333333333333333,0.2807017543859649,True,True,False,12,True,,0.0,0.0,0.5263157894736842,True,True,False,12,True,,0.0,0.0,0.5263157894736842,True
+lua0,trymt,0x428aa9,5,2,True,False,89,True,,11.0,0.0,0.20270270270270271,False,True,False,20,True,,0.0,0.0,0.3333333333333333,True,True,False,20,True,,0.0,0.0,0.3333333333333333,True
+lua0,math_cos,0x41cde1,1,0,True,False,22,True,,0.0,0.0,0.20408163265306123,True,True,False,10,True,,0.0,0.0,0.3142857142857143,True,True,False,10,True,,0.0,0.0,0.3142857142857143,True
+lua0,findpcall,0x4137c8,6,2,True,False,19,True,,0.0,0.0,0.27906976744186046,True,True,False,11,True,,0.0,0.0,0.6896551724137931,True,True,False,11,True,,0.0,0.0,0.6896551724137931,True
+lua0,str2K,0x40b7bb,1,0,True,False,22,True,,0.0,0.0,0.16981132075471697,True,True,False,6,True,,0.0,0.0,0.6818181818181818,True,True,False,6,True,,0.0,0.0,0.6818181818181818,True
+lua0,checkoption,0x42141b,10,4,True,False,82,True,,8.0,0.3333333333333333,0.11162790697674418,False,True,False,26,True,,8.0,0.3333333333333333,0.1732283464566929,False,True,False,26,True,,8.0,0.3333333333333333,0.1732283464566929,False
+lua0,randseed,0x41dbe3,1,0,True,False,22,True,,0.0,0.0,0.1125,True,True,False,7,True,,0.0,0.0,0.5909090909090909,True,True,False,7,True,,0.0,0.0,0.5909090909090909,True
+lua0,swapexps,0x40d160,1,0,True,False,14,True,,0.0,0.0,0.08,True,True,False,19,True,,0.0,0.0,0.14516129032258066,True,True,False,19,True,,0.0,0.0,0.14516129032258066,True
+lua0,str_upper,0x428473,4,1,True,False,62,True,,0.0,0.0,0.10270270270270271,True,True,False,15,False,,0.0,0.16666666666666666,0.0,True,True,False,15,False,,0.0,0.16666666666666666,0.0,True
+lua0,luaB_load,0x409cb1,4,1,True,False,80,True,,11.0,0.0,0.14285714285714285,False,True,False,32,True,,11.0,0.0,0.7888888888888889,False,True,False,32,True,,11.0,0.0,0.7888888888888889,False
+lua0,freestack,0x426bb6,3,1,True,False,31,True,,6.0,0.0,0.18888888888888888,False,True,False,13,True,,0.0,0.0,0.3275862068965517,True,True,False,13,True,,0.0,0.0,0.3275862068965517,True
+lua0,fitsC,0x40b51f,1,0,True,False,3,True,,0.0,1.0,0.9,True,True,False,4,False,,0.0,1.0,0.0,True,True,False,4,False,,0.0,1.0,0.0,True
+lua0,codebitwise,0x40d374,7,3,True,False,61,True,,0.0,0.5,0.1509433962264151,True,True,False,15,True,,0.0,0.3333333333333333,1.0,True,True,False,15,True,,0.0,0.3333333333333333,1.0,True
+lua0,str_lower,0x4283c5,4,1,True,False,62,True,,0.0,0.0,0.10270270270270271,True,True,False,15,False,,0.0,0.16666666666666666,0.0,True,True,False,15,False,,0.0,0.16666666666666666,0.0,True
+lua0,simpleexp,0x42453b,14,2,True,False,37,True,,25.0,0.0,0.10215053763440861,False,True,False,51,True,,41.0,0.0,0.28019323671497587,False,True,False,51,True,,41.0,0.0,0.28019323671497587,False
+lua0,io_tmpfile,0x419819,3,1,True,False,31,True,,6.0,0.0,0.2608695652173913,False,True,False,12,True,,6.0,0.0,0.6666666666666666,False,True,False,12,True,,6.0,0.0,0.6666666666666666,False
+lua0,findsetreg,0x410862,22,8,True,False,158,True,,43.0,0.9230769230769231,0.08564231738035265,False,True,False,61,False,,20.0,0.23076923076923078,0.0,False,True,False,61,False,,20.0,0.23076923076923078,0.0,False
+lua0,adjust_assign,0x422969,13,6,True,False,99,True,,3.0,0.5714285714285714,0.09125475285171103,False,True,False,27,False,,0.0,0.2857142857142857,0.0,True,True,False,27,False,,0.0,0.2857142857142857,0.0,True
+lua0,dofilecont,0x409de6,1,0,True,False,17,True,,0.0,0.6666666666666666,0.14545454545454545,True,True,False,4,True,,0.0,0.0,0.6428571428571429,True,True,False,4,True,,0.0,0.0,0.6428571428571429,True
+lua0,loadUpvalues,0x43240c,11,3,True,False,82,True,,20.0,0.5,0.10037174721189591,False,True,False,29,True,,19.0,0.25,0.20689655172413793,False,True,False,29,True,,19.0,0.25,0.20689655172413793,False
+lua0,checkHeader,0x432969,8,3,True,False,80,True,,8.0,0.0,0.1626984126984127,False,True,False,28,False,,5.0,0.0,0.0,False,True,False,28,False,,5.0,0.0,0.0,False
+lua0,luaB_assert,0x409eb2,3,1,True,False,41,True,,0.0,0.0,0.2815533980582524,True,True,False,13,True,,6.0,0.0,0.5961538461538461,False,True,False,13,True,,6.0,0.0,0.5961538461538461,False
+lua0,ll_searchpath,0x41ebcf,3,1,True,False,83,True,,0.0,0.0,0.1935483870967742,True,True,False,17,True,,0.0,0.0,0.3614457831325301,True,True,False,17,True,,0.0,0.0,0.3614457831325301,True
+lua0,suffixedexp,0x4243de,7,1,True,False,114,True,,45.0,0.0,0.10831234256926953,False,True,False,54,True,,53.0,0.0,0.3081761006289308,False,True,False,54,True,,53.0,0.0,0.3081761006289308,False
+lua0,skipBOM,0x407d29,7,3,True,False,41,True,,5.0,0.5,0.25882352941176473,False,True,False,10,True,,0.0,0.5,1.0,True,True,False,10,True,,0.0,0.5,1.0,True
+lua0,checkcontrol,0x408a1a,9,4,True,False,57,True,,12.0,0.6666666666666666,0.1417910447761194,False,True,False,19,True,,12.0,0.3333333333333333,0.3484848484848485,False,True,False,19,True,,12.0,0.3333333333333333,0.3484848484848485,False
+lua0,findvararg,0x40fed0,4,2,True,False,34,True,,5.0,0.5,0.15625,False,True,False,12,True,,3.0,0.25,0.5098039215686274,False,True,False,12,True,,3.0,0.25,0.5098039215686274,False
+lua0,check_readonly,0x4221c2,9,3,True,False,78,True,,21.0,0.0,0.14912280701754385,False,True,False,61,False,,21.0,0.0,0.0,False,True,False,61,False,,21.0,0.0,0.0,False
+lua0,io_read,0x41a484,1,0,True,False,16,True,,0.0,0.0,0.22,True,True,False,7,True,,0.0,0.0,0.43478260869565216,True,True,False,7,True,,0.0,0.0,0.43478260869565216,True
+lua0,getgclist,0x415594,8,1,True,False,14,True,,15.0,0.0,0.15517241379310345,False,True,False,30,True,,15.0,0.0,0.6170212765957447,False,True,False,30,True,,15.0,0.0,0.6170212765957447,False
+lua0,touserdata,0x40352b,10,4,True,False,36,True,,13.0,0.0,0.1978021978021978,False,True,False,16,False,,10.0,0.0,0.0,False,True,False,16,False,,10.0,0.0,0.0,False
+lua0,callclosemethod,0x414d84,3,1,True,False,79,True,,0.0,0.08333333333333333,0.1232876712328767,True,True,False,19,True,,0.0,0.08333333333333333,0.26229508196721313,True,True,False,19,True,,0.0,0.08333333333333333,0.26229508196721313,True
+lua0,loadProtos,0x4322a1,16,5,True,False,102,True,,28.0,0.5,0.10559006211180125,False,True,False,29,False,,22.0,0.25,0.0,False,True,False,29,False,,22.0,0.25,0.0,False
+lua0,start_capture,0x429493,5,2,True,False,61,True,,0.0,0.3333333333333333,0.07142857142857142,True,True,False,16,False,,0.0,0.16666666666666666,0.0,True,True,False,16,False,,0.0,0.16666666666666666,0.0,True
+lua0,auxresume,0x40dfe9,9,4,True,False,98,True,,0.0,0.2,0.13128491620111732,True,True,False,32,True,,8.0,0.2,0.49074074074074076,False,True,False,32,True,,8.0,0.2,0.49074074074074076,False
+lua0,searchvar,0x422695,9,3,True,False,48,True,,5.0,0.2,0.20161290322580644,False,True,False,19,False,,2.0,0.2,0.0,False,True,False,19,False,,2.0,0.2,0.0,False
+lua0,io_fclose,0x4194cc,1,0,True,False,26,True,,0.0,0.0,0.2631578947368421,True,True,False,10,True,,0.0,0.0,0.7666666666666667,True,True,False,10,True,,0.0,0.0,0.7666666666666667,True
+lua0,f_tostring,0x4192b3,4,1,True,False,33,True,,0.0,0.0,0.2112676056338028,True,True,False,14,True,,0.0,0.0,0.3333333333333333,True,True,False,14,True,,0.0,0.0,0.3333333333333333,True
+lua0,unopr2op,0x40cd6a,1,0,True,False,4,True,,0.0,1.0,0.45454545454545453,True,True,False,4,True,,0.0,1.0,0.875,True,True,False,4,True,,0.0,1.0,0.875,True
+lua0,lastlevel,0x4065ee,8,3,True,False,57,True,,0.0,0.0,0.08823529411764706,True,True,False,25,True,,0.0,0.0,0.4444444444444444,True,True,False,25,True,,0.0,0.0,0.4444444444444444,True
+lua0,funcname,0x425e8d,6,2,True,False,36,True,,0.0,0.3333333333333333,0.23958333333333334,True,True,False,15,True,,0.0,0.0,0.8421052631578947,True,True,False,15,True,,0.0,0.0,0.8421052631578947,True
+lua0,arith_unm,0x428d20,1,0,True,False,13,True,,0.0,0.0,0.21052631578947367,True,True,False,4,True,,0.0,0.0,0.8333333333333334,True,True,False,4,True,,0.0,0.0,0.8333333333333334,True
+lua0,luaB_coresume,0x40e112,3,1,True,False,43,True,,0.0,0.3333333333333333,0.18333333333333332,True,True,False,22,True,,0.0,0.0,0.5074626865671642,True,True,False,22,True,,0.0,0.0,0.5074626865671642,True
+lua0,getjump,0x40a610,3,1,True,False,21,True,,0.0,0.6666666666666666,0.17857142857142858,True,True,False,10,False,,0.0,0.3333333333333333,0.0,True,True,False,10,False,,0.0,0.3333333333333333,0.0,True
+lua0,lsys_sym,0x41e2a3,1,0,True,False,10,True,,0.0,0.0,0.3076923076923077,True,True,False,5,True,,0.0,0.0,0.6,True,True,False,5,True,,0.0,0.0,0.6,True
+lua0,io_output,0x4199c6,1,0,True,False,13,True,,0.0,0.0,0.21052631578947367,True,True,False,4,True,,0.0,0.0,0.6923076923076923,True,True,False,4,True,,0.0,0.0,0.6923076923076923,True
+lua0,isKint,0x40c89d,3,1,True,False,12,True,,0.0,0.0,0.2826086956521739,True,True,False,4,True,,0.0,0.0,0.6956521739130435,True,True,False,4,True,,0.0,0.0,0.6956521739130435,True
+lua0,ll_loadlib,0x41e7f7,3,1,True,False,46,True,,11.0,0.25,0.27927927927927926,False,True,False,21,True,,11.0,0.0,0.5714285714285714,False,True,False,21,True,,11.0,0.0,0.5714285714285714,False
+lua0,checkclosemth,0x414e9d,4,1,True,False,47,True,,3.0,0.2,0.1896551724137931,False,True,False,18,True,,5.0,0.0,0.4189189189189189,False,True,False,18,True,,5.0,0.0,0.4189189189189189,False
+lua0,filterpc,0x410844,3,1,True,False,12,True,,0.0,1.0,0.17857142857142858,True,True,False,7,True,,0.0,1.0,0.5,True,True,False,7,True,,0.0,1.0,0.5,True
+lua0,clearbykeys,0x416e9f,13,4,True,False,61,True,,3.0,0.0,0.1411764705882353,False,True,False,23,False,,0.0,0.0,0.0,True,True,False,23,False,,0.0,0.0,0.0,True
+lua0,aux_close,0x4193c1,1,0,True,False,22,True,,0.0,0.0,0.22,True,True,False,10,True,,0.0,0.0,0.6296296296296297,True,True,False,10,True,,0.0,0.0,0.6296296296296297,True
+lua2,luaH_newkey,0x422750,33,15,True,False,343,True,,151.0,0.0,0.09545454545454546,False,True,False,274,False,,119.0,0.0,0.0,False,True,False,274,False,,119.0,0.0,0.0,False
+lua2,os_setlocale,0x4194f0,1,0,True,False,43,True,,0.0,0.0,0.6052631578947368,True,True,False,12,True,,0.0,0.0,0.7666666666666667,True,True,False,12,True,,0.0,0.0,0.7666666666666667,True
+lua2,tmove,0x423e10,21,10,True,False,148,True,,9.0,0.0,0.30288461538461536,False,True,False,51,True,,7.0,0.0,0.41899441340782123,False,True,False,51,True,,7.0,0.0,0.41899441340782123,False
+lua2,finishbinexpval,0x40ab50,1,0,True,False,98,True,,0.0,0.2727272727272727,0.21052631578947367,True,True,False,23,True,,0.0,0.5454545454545454,0.45348837209302323,True,True,False,23,True,,0.0,0.5454545454545454,0.45348837209302323,True
+lua2,luaB_collectgarbage,0x4087e0,14,6,True,False,62,True,,35.0,0.0,0.15950920245398773,False,True,False,106,True,,29.0,0.0,0.5396825396825397,False,True,False,106,True,,29.0,0.0,0.5396825396825397,False
+lua2,os_difftime,0x419720,1,0,True,False,34,True,,0.0,0.0,0.39285714285714285,True,True,False,12,True,,0.0,0.0,0.8333333333333334,True,True,False,12,True,,0.0,0.0,0.8333333333333334,True
+lua2,math_cos,0x416730,1,0,True,False,10,True,,0.0,0.0,0.7692307692307693,True,True,False,10,True,,0.0,0.0,0.5882352941176471,True,True,False,10,True,,0.0,0.0,0.5882352941176471,True
+lua2,str_upper,0x41eb00,13,5,True,False,58,True,,37.0,0.0,0.13253012048192772,False,True,False,27,False,,37.0,0.0,0.0,False,True,False,27,False,,37.0,0.0,0.0,False
+lua2,luaB_load,0x408390,4,1,True,False,95,True,,0.0,0.0,0.3211009174311927,True,True,False,27,True,,0.0,0.0,0.7631578947368421,True,True,False,27,True,,0.0,0.0,0.7631578947368421,True
+lua2,str_lower,0x41ed50,13,5,True,False,58,True,,37.0,0.0,0.13253012048192772,False,True,False,27,False,,37.0,0.0,0.0,False,True,False,27,False,,37.0,0.0,0.0,False
+lua2,io_tmpfile,0x413840,3,1,True,False,53,True,,6.0,,0.6136363636363636,False,True,False,20,True,,6.0,,0.5952380952380952,False,True,False,20,True,,6.0,,0.5952380952380952,False
+lua2,dofilecont,0x407b10,1,0,True,False,5,True,,0.0,,1.0,True,True,False,4,True,,0.0,,1.0,True,True,False,4,True,,0.0,,1.0,True
+lua2,luaB_assert,0x408540,3,1,True,False,21,True,,0.0,,0.55,True,True,False,13,True,,6.0,,0.7714285714285715,False,True,False,13,True,,6.0,,0.7714285714285715,False
+lua2,ll_searchpath,0x4178b0,3,1,True,False,78,True,,0.0,0.0,0.7681159420289855,True,True,False,23,True,,0.0,0.0,0.8666666666666667,True,True,False,23,True,,0.0,0.0,0.8666666666666667,True
+lua2,suffixedexp,0x41d0a0,7,1,True,False,164,True,,80.0,0.0,0.16516516516516516,False,True,False,81,True,,80.0,0.0,0.4,False,True,False,81,True,,80.0,0.0,0.4,False
+lua2,check_readonly,0x419fa0,9,3,True,False,70,True,,24.0,0.0,0.17886178861788618,False,True,False,48,False,,10.0,0.0,0.0,False,True,False,48,False,,10.0,0.0,0.0,False
+lua2,io_read,0x414230,1,0,True,False,46,True,,10.0,0.0,0.5945945945945946,False,True,False,13,True,,10.0,0.0,0.6764705882352942,False,True,False,13,True,,10.0,0.0,0.6764705882352942,False
+lua2,auxresume,0x40b6e0,9,4,True,False,106,True,,8.0,0.2,0.39603960396039606,False,True,False,28,True,,7.0,0.2,0.34065934065934067,False,True,False,28,True,,7.0,0.2,0.34065934065934067,False
+lua2,io_fclose,0x413420,1,0,True,False,23,True,,0.0,0.0,0.7407407407407407,True,True,False,14,True,,0.0,0.0,0.8333333333333334,True,True,False,14,True,,0.0,0.0,0.8333333333333334,True
+lua2,f_tostring,0x413770,4,1,True,False,19,True,,5.0,0.0,0.2727272727272727,False,True,False,14,True,,0.0,0.0,0.6071428571428571,True,True,False,14,True,,0.0,0.0,0.6071428571428571,True
+lua2,arith_unm,0x41f3d0,1,0,True,False,4,True,,0.0,0.0,0.4,True,True,False,4,True,,0.0,0.0,0.4,True,True,False,4,True,,0.0,0.0,0.4,True
+lua2,luaB_coresume,0x40ba30,3,1,True,False,62,True,,8.0,0.0,0.5571428571428572,False,True,False,24,True,,8.0,0.0,0.5230769230769231,False,True,False,24,True,,8.0,0.0,0.5230769230769231,False
+lua2,io_output,0x413a10,1,0,True,False,4,True,,0.0,0.0,0.4,True,True,False,4,True,,0.0,0.0,0.16666666666666666,True,True,False,4,True,,0.0,0.0,0.16666666666666666,True
+lua2,ll_loadlib,0x417a10,3,1,True,False,54,True,,0.0,0.0,0.5833333333333334,True,True,False,24,True,,8.0,0.0,0.7872340425531915,False,True,False,24,True,,8.0,0.0,0.7872340425531915,False
+lua2,clearbykeys,0x4112f0,13,4,True,False,56,True,,29.0,0.0,0.1834862385321101,False,True,False,64,False,,27.0,0.0,0.0,False,True,False,64,False,,27.0,0.0,0.0,False
+lua2,str_reverse,0x41eb80,4,1,True,False,54,True,,2.0,0.0,0.20833333333333334,False,True,False,23,False,,5.0,0.16666666666666666,0.0,False,True,False,23,False,,5.0,0.16666666666666666,0.0,False
+lua2,f_parser,0x40e4b0,7,2,True,False,99,True,,35.0,0.0,0.22727272727272727,False,True,False,49,False,,36.0,0.0,0.0,False,True,False,49,False,,36.0,0.0,0.0,False
+lua2,luaB_setmetatable,0x407c70,7,3,True,False,65,True,,0.0,0.0,0.515625,True,True,False,18,True,,6.0,0.0,0.6428571428571429,False,True,False,18,True,,6.0,0.0,0.6428571428571429,False
+lua2,db_getinfo,0x40c960,25,12,True,False,303,True,,56.0,0.0,0.24705882352941178,False,True,False,128,False,,50.0,0.0,0.0,False,True,False,128,False,,50.0,0.0,0.0,False
+lua2,addfield,0x423450,3,1,True,False,67,True,,6.0,0.3333333333333333,0.39655172413793105,False,True,False,18,True,,0.0,0.3333333333333333,0.47058823529411764,True,True,False,18,True,,0.0,0.3333333333333333,0.47058823529411764,True
+lua2,loadStringN,0x425850,11,4,True,False,135,True,,6.0,0.0,0.19148936170212766,False,True,False,40,False,,8.0,0.0,0.0,False,True,False,40,False,,8.0,0.0,0.0,False
+lua2,os_remove,0x4195b0,1,0,True,False,38,True,,0.0,0.0,0.5454545454545454,True,True,False,10,True,,0.0,0.0,0.8333333333333334,True,True,False,10,True,,0.0,0.0,0.8333333333333334,True
+lua2,savelineinfo,0x408ba0,9,4,True,False,105,True,,5.0,0.2,0.43564356435643564,False,True,False,49,False,,8.0,0.2,0.0,False,True,False,49,False,,8.0,0.2,0.0,False
+lua2,os_execute,0x4196c0,3,1,True,False,47,True,,0.0,0.0,0.3076923076923077,True,True,False,13,True,,0.0,0.0,0.5555555555555556,True,True,False,13,True,,0.0,0.0,0.5555555555555556,True
+lua2,db_upvalueid,0x40c190,4,1,True,False,48,True,,5.0,0.0,0.8648648648648649,False,True,False,14,True,,0.0,0.0,0.9411764705882353,True,True,False,14,True,,0.0,0.0,0.9411764705882353,True
+lua2,clearbyvalues,0x4113b0,21,7,True,False,132,True,,45.0,0.0,0.16831683168316833,False,True,False,102,False,,42.0,0.0,0.0,False,True,False,102,False,,42.0,0.0,0.0,False
+lua2,luaB_pcall,0x4089f0,1,0,True,False,22,True,,8.0,0.0,0.6170212765957447,False,True,False,14,True,,8.0,0.0,0.627906976744186,False,True,False,14,True,,8.0,0.0,0.627906976744186,False
+lua2,dumpFunction,0x40fc40,6,2,True,False,367,True,,223.0,0.0,0.15118110236220472,False,True,False,239,False,,217.0,0.0,0.0,False,True,False,239,False,,217.0,0.0,0.0,False
+lua2,error_expected,0x41a050,1,0,True,False,29,True,,0.0,0.0,0.23684210526315788,True,True,False,12,True,,,0.0,0.35,False,True,False,12,True,,,0.0,0.35,False
+lua2,math_tan,0x416350,1,0,True,False,10,True,,0.0,0.0,0.7692307692307693,True,True,False,10,True,,0.0,0.0,0.5882352941176471,True,True,False,10,True,,0.0,0.0,0.5882352941176471,True
+lua2,enterinc,0x4108d0,1,0,True,False,40,True,,35.0,0.0,0.45901639344262296,False,True,False,22,True,,35.0,0.0,0.4098360655737705,False,True,False,22,True,,35.0,0.0,0.4098360655737705,False
+lua2,str_sub,0x4201c0,4,1,True,False,96,True,,30.0,0.0,0.17424242424242425,False,True,False,45,False,,42.0,0.0,0.0,False,True,False,45,False,,42.0,0.0,0.0,False
+lua2,match_class,0x41edd0,24,8,True,False,41,True,,141.0,0.5,0.17307692307692307,False,True,False,68,False,,97.0,0.5,0.0,False,True,False,68,False,,97.0,0.5,0.0,False
+lua2,math_log,0x416510,8,3,True,False,82,True,,8.0,0.0,0.3170731707317073,False,True,False,34,True,,0.0,0.25,0.4146341463414634,True,True,False,34,True,,0.0,0.25,0.4146341463414634,True
+lua2,read_numeral,0x414f80,26,11,True,False,182,True,,14.0,0.0,0.1558073654390935,False,True,False,135,False,,16.0,0.0,0.0,False,True,False,135,False,,16.0,0.0,0.0,False
+lua2,sort,0x423a50,7,3,True,False,65,True,,8.0,0.0,0.8363636363636363,False,True,False,20,True,,8.0,0.0,0.9215686274509803,False,True,False,20,True,,8.0,0.0,0.9215686274509803,False
+lua2,arith_div,0x41f3f0,1,0,True,False,4,True,,0.0,0.0,0.4,True,True,False,4,True,,0.0,0.0,0.4,True,True,False,4,True,,0.0,0.0,0.4,True
+lua2,iter_codes,0x4261b0,6,2,True,False,50,True,,11.0,0.0,0.5636363636363636,False,True,False,16,True,,9.0,0.0,0.6521739130434783,False,True,False,16,True,,9.0,0.0,0.6521739130434783,False
+lua2,luaB_getmetatable,0x4084f0,3,1,True,False,15,True,,0.0,,0.8695652173913043,True,True,False,9,True,,5.0,,0.8695652173913043,False,True,False,9,True,,5.0,,0.8695652173913043,False
+lua2,getobjname,0x40d090,10,3,True,False,60,True,,22.0,0.1,0.07453416149068323,False,True,False,88,True,,91.0,0.2,0.2087378640776699,False,True,False,88,True,,91.0,0.2,0.2087378640776699,False
+lua2,sweep2old,0x410ac0,12,4,True,False,71,True,,12.0,0.0,0.27472527472527475,False,True,False,45,True,,2.0,0.0,0.2625,False,True,False,45,True,,2.0,0.0,0.2625,False
+lua2,byteoffset,0x426340,31,16,True,False,177,True,,45.0,0.0,0.23809523809523808,False,True,False,96,False,,15.0,0.0,0.0,False,True,False,96,False,,15.0,0.0,0.0,False
+lua2,adjustlocalvars,0x41a600,3,0,True,False,154,True,,56.0,0.14285714285714285,0.10588235294117647,False,True,False,102,False,,51.0,0.14285714285714285,0.0,False,True,False,102,False,,51.0,0.14285714285714285,0.0,False
+lua2,math_asin,0x4167c0,1,0,True,False,10,True,,0.0,0.0,0.7692307692307693,True,True,False,10,True,,0.0,0.0,0.5882352941176471,True,True,False,10,True,,0.0,0.0,0.5882352941176471,True
+lua2,searcher_C,0x417e90,3,1,True,False,82,True,,6.0,0.0,0.34782608695652173,False,True,False,23,True,,8.0,0.0,0.4657534246575342,False,True,False,23,True,,8.0,0.0,0.4657534246575342,False
+lua2,str_dump,0x41f1c0,3,1,True,False,62,True,,0.0,0.0,0.3108108108108108,True,True,False,19,True,,6.0,0.0,0.46153846153846156,False,True,False,19,True,,6.0,0.0,0.46153846153846156,False
+lua2,io_type,0x413370,6,2,True,False,21,True,,7.0,0.0,0.6410256410256411,False,True,False,20,True,,8.0,0.0,0.6857142857142857,False,True,False,20,True,,8.0,0.0,0.6857142857142857,False
+lua2,get2digits,0x41eff0,4,2,True,False,14,True,,7.0,1.0,0.25925925925925924,True,True,False,9,False,,5.0,1.0,0.0,True,True,False,9,False,,5.0,1.0,0.0,True
+lua2,pushstr,0x4184c0,3,1,True,False,53,True,,0.0,0.16666666666666666,0.3559322033898305,True,True,False,19,True,,0.0,0.16666666666666666,0.9,True,True,False,19,True,,0.0,0.16666666666666666,0.9,True
+lua2,luaB_rawget,0x407d60,1,0,True,False,12,True,,0.0,0.0,1.0,True,True,False,8,True,,0.0,0.0,1.0,True,True,False,8,True,,0.0,0.0,1.0,True
+lz0,LZ4F_compressBegin,0x46508d,1,0,True,False,21,True,,0.0,0.25,0.12195121951219512,True,True,False,4,True,,0.0,0.0,0.3793103448275862,True,True,False,4,True,,0.0,0.0,0.3793103448275862,True
+lz0,LZ4_renormDictT,0x422ebc,10,3,True,False,55,True,,5.0,0.6,0.1286549707602339,False,True,False,27,True,,3.0,0.4,0.1590909090909091,False,True,False,27,True,,3.0,0.4,0.1590909090909091,False
+lz0,LZ4F_freeCompressionContext,0x4647b2,3,1,True,False,69,True,,0.0,0.0,0.04065040650406504,True,True,False,18,True,,0.0,0.0,0.0759493670886076,True,True,False,18,True,,0.0,0.0,0.0759493670886076,True
+lz0,LZ4HC_init_internal,0x449808,3,1,True,False,44,True,,0.0,0.5,0.13740458015267176,True,True,False,20,False,,0.0,0.0,0.0,True,True,False,20,False,,0.0,0.0,0.0,True
+lz0,LZ4_loadDict_internal,0x4228af,14,6,True,False,334,True,,124.0,0.5833333333333334,0.08362369337979095,False,True,False,54,False,,22.0,0.16666666666666666,0.0,False,True,False,54,False,,22.0,0.16666666666666666,0.0,False
+lz0,LZ4F_compressBegin_usingCDict,0x465171,1,0,True,False,23,True,,0.0,0.2,0.10526315789473684,True,True,False,4,True,,0.0,0.0,0.2571428571428571,True,True,False,4,True,,0.0,0.0,0.2571428571428571,True
+lz0,XXH_free,0x4683d5,1,0,True,False,15,True,,0.0,1.0,0.19444444444444445,True,True,False,4,True,,0.0,1.0,1.0,True,True,False,4,True,,0.0,1.0,1.0,True
+lz0,LZ4F_compressBlockHC_continue,0x4654ca,1,0,True,False,26,True,,0.0,0.42857142857142855,0.07692307692307693,True,True,False,4,True,,0.0,0.2857142857142857,0.85,True,True,False,4,True,,0.0,0.2857142857142857,0.85,True
+lz0,LZ4F_compressUpdateImpl,0x4655d4,40,19,True,False,325,True,,14.0,0.47368421052631576,0.078125,False,True,False,109,False,,5.0,0.15789473684210525,0.0,False,True,False,109,False,,5.0,0.15789473684210525,0.0,False
+lz0,LZ4HC_reverseCountPattern,0x44c712,9,4,True,False,55,True,,0.0,0.2,0.12682926829268293,True,True,False,18,False,,10.0,0.2,0.0,False,True,False,18,False,,10.0,0.2,0.0,False
+lz0,LZ4MID_hash7,0x4496b8,1,0,True,False,3,True,,0.0,1.0,1.0,True,True,False,4,False,,0.0,1.0,0.0,True,True,False,4,False,,0.0,1.0,0.0,True
+lz0,XXH_isLittleEndian,0x468433,1,0,True,False,11,True,,0.0,0.0,0.1724137931034483,True,True,False,4,True,,0.0,0.0,0.5,True,True,False,4,True,,0.0,0.0,0.5,True
+lz0,LZ4_decompress_safe_partial_withSmallPrefix,0x441745,1,0,True,False,1453,True,,795.0,0.8333333333333334,0.0006401024163866218,False,True,False,778,False,,506.0,1.0,0.0,True,True,False,778,False,,506.0,1.0,0.0,True
+lz0,LZ4_decompress_safe_forceExtDict,0x443155,1,0,True,False,1459,True,,795.0,0.6666666666666666,0.000637551801083838,False,True,False,788,False,,516.0,0.8333333333333334,0.0,False,True,False,788,False,,516.0,0.8333333333333334,0.0,False
+lz0,LZ4F_isError,0x463bd1,1,0,True,False,13,True,,0.0,1.0,0.15789473684210525,True,True,False,4,False,,0.0,1.0,0.0,True,True,False,4,False,,0.0,1.0,0.0,True
+lz0,LZ4HC_hashPtr,0x44964e,1,0,True,False,14,True,,0.0,0.0,0.225,True,True,False,4,True,,0.0,0.0,0.7692307692307693,True,True,False,4,True,,0.0,0.0,0.7692307692307693,True
+lz0,LZ4F_createCDict_advanced,0x46430d,11,5,True,False,162,True,,4.0,0.0,0.07868852459016394,False,True,False,68,True,,0.0,0.2,0.17288135593220338,True,True,False,68,True,,0.0,0.2,0.17288135593220338,True
+lz0,read_long_length_no_check,0x438fb2,3,1,True,False,25,True,,0.0,0.6666666666666666,0.32653061224489793,True,True,False,14,False,,0.0,0.0,0.0,True,True,False,14,False,,0.0,0.0,0.0,True
+lz0,LZ4F_compressBound,0x4651c0,5,2,True,False,24,True,,0.0,0.5,0.2459016393442623,True,True,False,7,True,,0.0,0.5,0.8275862068965517,True,True,False,7,True,,0.0,0.5,0.8275862068965517,True
+lz0,LZ4HC_getCLevelParams,0x4495f8,3,1,True,False,25,True,,11.0,1.0,0.06818181818181818,True,True,False,13,True,,8.0,1.0,0.19047619047619047,True,True,False,13,True,,8.0,1.0,0.19047619047619047,True
+lz0,LZ4F_writeLE64,0x463b1b,1,0,True,False,13,True,,0.0,0.3333333333333333,0.8333333333333334,True,True,False,8,False,,0.0,0.3333333333333333,0.0,True,True,False,8,False,,0.0,0.3333333333333333,0.0,True
+lz0,LZ4F_compressFrame_usingCDict,0x463f53,20,7,True,False,171,True,,20.0,0.13333333333333333,0.06821705426356589,False,True,False,72,False,,20.0,0.13333333333333333,0.0,False,True,False,72,False,,20.0,0.13333333333333333,0.0,False
+lz0,LZ4F_readLE32,0x4639a8,1,0,True,False,33,True,,0.0,0.0,0.1328125,True,True,False,4,False,,0.0,0.0,0.0,True,True,False,4,False,,0.0,0.0,0.0,True
+lz0,LZ4F_calloc,0x4638ab,7,3,True,False,52,True,,0.0,0.3333333333333333,0.140625,True,True,False,23,True,,0.0,0.3333333333333333,0.5272727272727272,True,True,False,23,True,,0.0,0.3333333333333333,0.5272727272727272,True
+lz0,LZ4F_freeCDict,0x46459b,3,1,True,False,83,True,,6.0,0.0,0.03821656050955414,False,True,False,22,True,,0.0,0.0,0.06829268292682927,True,True,False,22,True,,0.0,0.0,0.06829268292682927,True
+lz0,LZ4F_getErrorCode,0x463c1d,3,1,True,False,12,True,,0.0,1.0,0.37037037037037035,True,True,False,10,False,,0.0,1.0,0.0,True,True,False,10,False,,0.0,1.0,0.0,True
+lz0,LZ4_compress_destSize_extState_internal,0x41ce84,7,3,True,False,4643,True,,1717.0,0.375,0.000226466369744093,False,True,False,680,False,,667.0,0.5,0.0,False,True,False,680,False,,667.0,0.5,0.0,False
+lz0,LZ4MID_hash8Ptr,0x4496d8,1,0,True,False,15,True,,0.0,0.0,0.23076923076923078,True,True,False,7,False,,0.0,0.0,0.0,True,True,False,7,False,,0.0,0.0,0.0,True
+lz0,LZ4MID_fillHTable,0x44a4cc,11,4,True,False,112,True,,6.0,0.4444444444444444,0.07333333333333333,False,True,False,34,False,,0.0,0.1111111111111111,0.0,True,True,False,34,False,,0.0,0.1111111111111111,0.0,True
+lz0,XXH64_avalanche,0x46a7b3,1,0,True,False,24,True,,0.0,1.0,0.08490566037735849,True,True,False,8,False,,0.0,1.0,0.0,True,True,False,8,False,,0.0,1.0,0.0,True
+lz0,LZ4F_compressFrame,0x4641b1,9,4,True,False,87,True,,4.0,0.2222222222222222,0.09634551495016612,False,True,False,48,False,,0.0,0.2222222222222222,0.0,True,True,False,48,False,,0.0,0.2222222222222222,0.0,True
+lz0,LZ4F_writeLE32,0x463a06,1,0,True,False,10,True,,0.0,0.3333333333333333,0.3333333333333333,True,True,False,7,True,,0.0,0.3333333333333333,0.3333333333333333,True,True,False,7,True,,0.0,0.3333333333333333,0.3333333333333333,True
+lz0,LZ4F_initStream,0x46487d,7,1,True,False,43,True,,16.0,0.5,0.19811320754716982,False,True,False,18,True,,12.0,0.5,0.2463768115942029,False,True,False,18,True,,12.0,0.5,0.2463768115942029,False
+lz0,XXH_read64,0x46a6d3,1,0,True,False,4,True,,0.0,0.0,0.8,True,True,False,4,True,,0.0,0.0,0.45454545454545453,True,True,False,4,True,,0.0,0.0,0.45454545454545453,True
+lz0,XXH32_round,0x468485,1,0,True,False,25,True,,0.0,1.0,0.03409090909090909,True,True,False,4,True,,0.0,1.0,0.3333333333333333,True,True,False,4,True,,0.0,1.0,0.3333333333333333,True
+lz0,LZ4F_uncompressedUpdate,0x465b03,1,0,True,False,26,True,,0.0,0.3333333333333333,0.08181818181818182,True,True,False,4,False,,0.0,0.3333333333333333,0.0,True,True,False,4,False,,0.0,0.3333333333333333,0.0,True
+lz0,LZ4F_compressBlock_continue,0x4653ea,3,1,True,False,37,True,,3.0,0.5,0.08888888888888889,False,True,False,10,True,,3.0,0.375,0.8064516129032258,False,True,False,10,True,,3.0,0.375,0.8064516129032258,False
+lz0,LZ4HC_clearTables,0x4497c7,1,0,True,False,16,True,,0.0,0.0,0.27450980392156865,True,True,False,5,True,,0.0,0.0,1.0,True,True,False,5,True,,0.0,0.0,1.0,True
+lz0,LZ4F_doNotCompressBlock,0x465508,1,0,True,False,3,True,,0.0,0.0,0.45454545454545453,True,True,False,4,True,,0.0,0.0,0.45454545454545453,True,True,False,4,True,,0.0,0.0,0.45454545454545453,True
+lz0,LZ4HC_compress_optimal,0x45c055,94,45,True,False,6189,True,,1935.0,0.029411764705882353,0.00010664012512441348,False,True,False,3197,False,,360.0,0.14705882352941177,0.0,False,True,False,3197,False,,360.0,0.14705882352941177,0.0,False
+lz0,LZ4F_compressionLevel_max,0x463c62,1,0,True,False,3,True,,0.0,,1.0,True,True,False,4,True,,0.0,,1.0,True,True,False,4,True,,0.0,,1.0,True
+lz0,LZ4F_freeDecompressionContext,0x465f33,3,1,True,False,73,True,,0.0,0.0,0.048507462686567165,True,True,False,51,True,,0.0,0.0,0.07317073170731707,True,True,False,51,True,,0.0,0.0,0.07317073170731707,True
+lz0,LZ4F_createDecompressionContext_advanced,0x465e27,3,1,True,False,54,True,,0.0,0.0,0.03867403314917127,True,True,False,29,True,,0.0,0.0,0.13414634146341464,True,True,False,29,True,,0.0,0.0,0.13414634146341464,True
+lz0,LZ4F_compressBlockHC,0x465447,3,1,True,False,61,True,,0.0,0.42857142857142855,0.09090909090909091,True,True,False,15,True,,0.0,0.42857142857142855,1.0,True,True,False,15,True,,0.0,0.42857142857142855,1.0,True
+lz0,LZ4_decompress_safe_partial_forceExtDict,0x444ba6,1,0,True,False,1465,True,,806.0,0.5714285714285714,0.0006342159505311559,False,True,False,787,False,,512.0,0.8571428571428571,0.0,False,True,False,787,False,,512.0,0.8571428571428571,0.0,False
+lz0,XXH_read32,0x46841d,1,0,True,False,4,True,,0.0,0.0,0.6363636363636364,True,True,False,4,True,,0.0,0.0,0.4166666666666667,True,True,False,4,True,,0.0,0.0,0.4166666666666667,True
+lz0,LZ4_decompress_safe_partial_withPrefix64k,0x43e083,1,0,True,False,1449,True,,795.0,0.8,0.0006417455478902615,False,True,False,778,False,,506.0,1.0,0.0,True,True,False,778,False,,506.0,1.0,0.0,True
+lz0,LZ4_getPositionOnHash,0x401357,1,0,True,False,4,True,,0.0,0.25,0.5882352941176471,True,True,False,4,True,,0.0,0.25,0.3888888888888889,True,True,False,4,True,,0.0,0.25,0.3888888888888889,True
+lz0,LZ4F_compressBlock,0x465348,5,2,True,False,70,True,,3.0,0.5,0.07734806629834254,False,True,False,16,True,,3.0,0.375,0.7777777777777778,False,True,False,16,True,,3.0,0.375,0.7777777777777778,False
+lz0,LZ4_compress_forceExtDict,0x43388a,6,2,True,False,4604,True,,1710.0,0.3333333333333333,0.00022843219371050026,False,True,False,1011,False,,694.0,0.3333333333333333,0.0,False,True,False,1011,False,,694.0,0.3333333333333333,0.0,False
+lz0,LZ4F_free,0x463965,5,2,True,False,32,True,,8.0,0.5,0.14285714285714285,False,True,False,20,True,,3.0,0.5,0.4411764705882353,False,True,False,20,True,,3.0,0.5,0.4411764705882353,False
+lz0,LZ4F_compressUpdate,0x465ab1,1,0,True,False,26,True,,0.0,0.3333333333333333,0.08181818181818182,True,True,False,4,False,,0.0,0.3333333333333333,0.0,True,True,False,4,False,,0.0,0.3333333333333333,0.0,True
+lz0,LZ4HC_searchExtDict,0x4498d2,13,6,True,False,352,True,,128.0,0.10526315789473684,0.03161512027491409,False,True,False,163,False,,125.0,0.21052631578947367,0.0,False,True,False,163,False,,125.0,0.21052631578947367,0.0,False
+lz0,LZ4HC_setExternalDict,0x45b9ec,5,2,True,False,141,True,,16.0,0.0,0.05490848585690516,False,True,False,35,False,,19.0,0.0,0.0,False,True,False,35,False,,19.0,0.0,0.0,False
+lz0,LZ4F_compressEnd,0x465cfe,15,6,True,False,71,True,,14.0,0.375,0.24561403508771928,False,True,False,31,False,,14.0,0.125,0.0,False,True,False,31,False,,14.0,0.125,0.0,False
+lz0,XXH32_finalize,0x4684f5,20,2,True,False,33,True,,77.0,0.5714285714285714,0.02195945945945946,False,True,False,290,False,,324.0,0.42857142857142855,0.0,False,True,False,290,False,,324.0,0.42857142857142855,0.0,False
+lz0,LZ4HC_compress_generic,0x45b2b2,3,1,True,False,62,True,,0.0,0.2857142857142857,0.06832298136645963,True,True,False,7,True,,0.0,0.42857142857142855,0.3728813559322034,True,True,False,7,True,,0.0,0.42857142857142855,0.3728813559322034,True
+lz0,LZ4F_createCompressionContext,0x46472a,7,2,True,False,56,True,,12.0,0.5,0.08387096774193549,False,True,False,18,True,,12.0,0.5,0.22857142857142856,False,True,False,18,True,,12.0,0.5,0.22857142857142856,False
+lz0,XXH_readBE64,0x46a6ec,4,1,True,False,18,True,,5.0,0.0,0.3611111111111111,False,True,False,7,True,,5.0,0.0,0.75,False,True,False,7,True,,5.0,0.0,0.75,False
+lz0,ctxTypeID_to_size,0x464904,4,1,True,False,16,True,,12.0,1.0,0.26666666666666666,True,True,False,8,True,,5.0,1.0,0.631578947368421,True,True,False,8,True,,5.0,1.0,0.631578947368421,True
+lz2,LZ4F_compressBegin,0x41c470,1,0,True,False,9,True,,0.0,0.25,0.25,True,True,False,4,True,,0.0,0.0,0.8888888888888888,True,True,False,4,True,,0.0,0.0,0.8888888888888888,True
+lz2,LZ4_renormDictT,0x401190,10,3,True,False,61,True,,17.0,0.2,0.09859154929577464,False,True,False,37,False,,17.0,0.2,0.0,False,True,False,37,False,,17.0,0.2,0.0,False
+lz2,LZ4F_freeCompressionContext,0x41bec0,3,1,True,False,58,True,,48.0,0.0,0.2087912087912088,False,True,True,59,True,,46.0,0.0,0.3170731707317073,False,False,True,,,no matching entry,,,,False
+lz2,LZ4HC_init_internal,0x40ea80,3,1,True,False,58,True,,3.0,,0.3442622950819672,False,True,False,27,False,,3.0,,0.0,False,True,False,27,False,,3.0,,0.0,False
+lz2,LZ4_loadDict_internal,0x405a10,14,6,True,False,106,True,,7.0,0.18181818181818182,0.15555555555555556,False,True,False,70,True,,7.0,0.2727272727272727,0.1935483870967742,False,True,False,70,True,,7.0,0.2727272727272727,0.1935483870967742,False
+lz2,LZ4F_compressBegin_usingCDict,0x41c4d0,1,0,True,False,9,True,,0.0,,0.25,True,True,False,4,True,,0.0,,0.7,True,True,False,4,True,,0.0,,0.7,True
+lz2,LZ4F_compressBlockHC_continue,0x41b5c0,1,0,True,False,8,True,,0.0,0.2857142857142857,0.25,True,True,False,5,True,,0.0,0.14285714285714285,0.5,True,True,False,5,True,,0.0,0.14285714285714285,0.5,True
+lz2,LZ4F_compressUpdateImpl,0x41c670,40,19,True,False,282,True,,52.0,0.10526315789473684,0.12373225152129817,False,True,False,202,False,,64.0,0.15789473684210525,0.0,False,True,False,202,False,,64.0,0.15789473684210525,0.0,False
+lz2,LZ4_decompress_safe_forceExtDict,0x40b1a0,1,0,True,False,660,True,,630.0,0.6666666666666666,0.07792207792207792,False,True,False,648,False,,644.0,0.6666666666666666,0.0,False,True,False,648,False,,644.0,0.6666666666666666,0.0,False
+lz2,LZ4F_isError,0x41baa0,1,0,True,False,3,True,,0.0,,0.75,True,True,True,4,False,,0.0,,0.0,True,False,True,,,no matching entry,,,,False
+lz2,LZ4F_createCDict_advanced,0x41bba0,11,5,True,False,135,True,,28.0,0.0,0.19662921348314608,False,True,False,65,False,,24.0,0.2,0.0,False,True,False,65,False,,24.0,0.2,0.0,False
+lz2,LZ4F_compressBound,0x41c4f0,5,2,True,False,9,True,,0.0,0.5,0.6666666666666666,True,True,True,7,True,,0.0,0.5,0.6666666666666666,True,False,True,,,no matching entry,,,,False
+lz2,LZ4F_compressFrame_usingCDict,0x41cb20,20,7,True,False,189,True,,31.0,0.13333333333333333,0.1553030303030303,False,True,False,132,False,,29.0,0.13333333333333333,0.0,False,True,False,132,False,,29.0,0.13333333333333333,0.0,False
+lz2,LZ4F_freeCDict,0x41bd60,3,1,True,False,7,True,,0.0,,0.13333333333333333,True,True,True,8,True,,0.0,,0.1111111111111111,True,False,True,,,no matching entry,,,,False
+lz2,LZ4F_getErrorCode,0x41bad0,3,1,True,False,3,True,,6.0,1.0,1.0,True,True,True,9,False,,0.0,1.0,0.0,True,False,True,,,no matching entry,,,,False
+lz2,LZ4_compress_destSize_extState_internal,0x402ee0,7,3,True,False,836,True,,589.0,0.5714285714285714,0.06333739342265529,False,True,False,630,False,,283.0,0.5714285714285714,0.0,False,True,False,630,False,,283.0,0.5714285714285714,0.0,False
+lz2,LZ4F_compressFrame,0x41cd70,9,4,True,False,125,True,,9.0,0.2222222222222222,0.13114754098360656,False,True,False,38,False,,15.0,0.3333333333333333,0.0,False,True,False,38,False,,15.0,0.3333333333333333,0.0,False
+lz2,LZ4F_initStream,0x41b820,7,1,True,False,61,True,,9.0,,0.38596491228070173,False,True,False,18,True,,12.0,,0.5306122448979592,False,True,False,18,True,,12.0,,0.5306122448979592,False
+lz2,LZ4F_uncompressedUpdate,0x41ca60,1,0,True,False,10,True,,0.0,0.3333333333333333,0.0,True,True,False,4,False,,0.0,0.3333333333333333,0.0,True,True,False,4,False,,0.0,0.3333333333333333,0.0,True
+lz2,LZ4F_compressBlock_continue,0x41b5d0,3,1,True,False,7,True,,0.0,0.125,0.07142857142857142,True,True,False,4,True,,10.0,0.125,0.125,False,True,False,4,True,,10.0,0.125,0.125,False
+lz2,LZ4F_doNotCompressBlock,0x41b370,1,0,True,False,3,True,,0.0,0.0,1.0,True,True,False,4,True,,0.0,0.0,1.0,True,True,False,4,True,,0.0,0.0,1.0,True
+lz2,LZ4HC_compress_optimal,0x40fbc0,94,45,True,False,3292,True,,1598.0,0.05084745762711865,0.0002667733760170735,False,True,False,2736,False,,296.0,0.15254237288135594,0.0,False,True,False,2736,False,,296.0,0.15254237288135594,0.0,False
+lz2,LZ4F_compressionLevel_max,0x41baf0,1,0,True,False,3,True,,0.0,,1.0,True,True,True,4,True,,0.0,,1.0,True,False,True,,,no matching entry,,,,False
+lz2,LZ4F_freeDecompressionContext,0x41cff0,3,1,True,False,79,True,,53.0,0.0,0.18446601941747573,False,True,True,61,True,,46.0,0.0,0.3707865168539326,False,False,True,,,no matching entry,,,,False
+lz2,LZ4F_createDecompressionContext_advanced,0x41ced0,3,1,True,False,76,True,,23.0,,0.17894736842105263,False,True,False,50,False,,25.0,,0.0,False,True,False,50,False,,25.0,,0.0,False
+lz2,LZ4F_compressBlockHC,0x41b920,3,1,True,False,106,True,,16.0,0.5714285714285714,0.34951456310679613,False,True,False,25,True,,17.0,0.5714285714285714,0.4875,False,True,False,25,True,,17.0,0.5714285714285714,0.4875,False
+lz2,LZ4_decompress_safe_partial_forceExtDict,0x40bc30,1,0,True,False,696,True,,662.0,0.42857142857142855,0.07840236686390532,False,True,False,664,False,,687.0,0.7142857142857143,0.0,False,True,False,664,False,,687.0,0.7142857142857143,0.0,False
+lz2,LZ4F_compressBlock,0x41b890,5,2,True,False,87,True,,3.0,0.5,0.33766233766233766,False,True,False,8,True,,8.0,0.25,0.3018867924528302,False,True,False,8,True,,8.0,0.25,0.3018867924528302,False
+lz2,LZ4_compress_forceExtDict,0x408780,6,2,True,False,1050,True,,558.0,0.3333333333333333,0.001759014951627089,False,True,False,869,False,,249.0,0.3333333333333333,0.0,False,True,False,869,False,,249.0,0.3333333333333333,0.0,False
+lz2,LZ4F_compressUpdate,0x41ca50,1,0,True,False,10,True,,0.0,,0.0,True,True,False,4,False,,0.0,,0.0,True,True,False,4,False,,0.0,,0.0,True
+lz2,LZ4HC_searchExtDict,0x419f70,13,6,True,False,250,True,,142.0,0.10526315789473684,0.07792207792207792,False,True,False,178,False,,131.0,0.21052631578947367,0.0,False,True,False,178,False,,131.0,0.21052631578947367,0.0,False
+lz2,LZ4HC_setExternalDict,0x40e920,5,2,True,False,79,True,,15.0,0.0,0.125,False,True,False,59,False,,31.0,0.0,0.0,False,True,False,59,False,,31.0,0.0,0.0,False
+lz2,LZ4F_compressEnd,0x41ca70,15,6,True,False,80,True,,18.0,0.125,0.34177215189873417,False,True,False,41,False,,16.0,0.125,0.0,False,True,False,41,False,,16.0,0.125,0.0,False
+lz2,LZ4HC_compress_generic,0x419f30,3,1,True,False,20,True,,14.0,,0.2916666666666667,False,True,False,8,True,,14.0,,0.5882352941176471,False,True,False,8,True,,14.0,,0.5882352941176471,False
+lz2,LZ4F_createCompressionContext,0x41be50,7,2,True,False,46,True,,12.0,0.5,0.6153846153846154,False,True,True,22,True,,12.0,0.5,0.75,False,False,True,,,no matching entry,,,,False
+lz2,LZ4F_decompress_usingDict,0x41e1b0,3,1,True,False,17,True,,0.0,0.0,0.2857142857142857,True,True,True,17,True,,0.0,0.125,0.8888888888888888,True,False,True,,,no matching entry,,,,False
+lz2,LZ4F_headerSize,0x41d0e0,10,4,True,False,30,True,,10.0,,0.325,False,True,False,22,False,,8.0,,0.0,False,True,False,22,False,,8.0,,0.0,False
+lz2,LZ4F_compressFrameBound,0x41bb30,4,1,True,False,34,True,,0.0,,0.1702127659574468,True,True,False,24,False,,0.0,,0.0,True,True,False,24,False,,0.0,,0.0,True
+lz2,LZ4F_compressBegin_usingDictOnce,0x41c490,1,0,True,False,9,True,,0.0,,0.1,True,True,False,4,True,,0.0,,0.8571428571428571,True,True,False,4,True,,0.0,,0.8571428571428571,True
+lz2,LZ4F_compressBound_internal,0x41b290,3,1,True,False,62,True,,30.0,0.14285714285714285,0.11382113821138211,False,True,False,59,False,,29.0,0.14285714285714285,0.0,False,True,False,59,False,,29.0,0.14285714285714285,0.0,False
+lz2,LZ4F_makeBlock,0x41b520,8,3,True,False,93,True,,9.0,0.18181818181818182,0.25806451612903225,False,True,False,34,True,,9.0,0.2727272727272727,0.3977272727272727,False,True,False,34,True,,9.0,0.2727272727272727,0.3977272727272727,False
+lz2,LZ4MID_searchExtDict,0x40f920,13,6,True,False,222,True,,141.0,0.13333333333333333,0.10540540540540541,False,True,False,147,False,,18.0,0.2,0.0,False,True,False,147,False,,18.0,0.2,0.0,False
+lz2,LZ4HC_compress_generic_dictCtx,0x416220,9,4,True,False,3648,True,,2102.0,0.375,0.00022802417056207958,False,True,False,3116,False,,199.0,0.75,0.0,False,True,False,3116,False,,199.0,0.75,0.0,False
+lz2,LZ4_decompress_safe_withSmallPrefix,0x401240,1,0,True,False,522,True,,515.0,0.8,0.08530318602261049,False,True,False,476,False,,526.0,0.8,0.0,False,True,False,476,False,,526.0,0.8,0.0,False
+lz2,LZ4F_updateDict,0x41b380,23,11,True,False,126,True,,25.0,0.2,0.28484848484848485,False,True,False,84,False,,20.0,0.3,0.0,False,True,False,84,False,,20.0,0.3,0.0,False
+lz2,LZ4MID_searchHCDict,0x41a2a0,1,0,True,False,13,True,,0.0,0.2,0.25,True,True,False,4,False,,0.0,0.4,0.0,True,True,False,4,False,,0.0,0.4,0.0,True
+lz2,LZ4F_getErrorName,0x41bab0,3,1,True,False,4,True,,0.0,0.5,0.6363636363636364,True,True,True,9,False,,0.0,0.5,0.0,True,False,True,,,no matching entry,,,,False
+lz2,LZ4F_compressBegin_internal,0x41bf70,49,22,True,False,325,True,,84.0,0.13333333333333333,0.2310838445807771,False,True,False,238,False,,100.0,0.13333333333333333,0.0,False,True,False,238,False,,100.0,0.13333333333333333,0.0,False
+lz2,LZ4F_getFrameInfo,0x41e070,12,5,True,False,123,True,,5.0,0.25,0.20422535211267606,False,True,False,71,False,,10.0,0.125,0.0,False,True,False,71,False,,10.0,0.125,0.0,False
+lz2,LZ4F_flush,0x41c520,11,5,True,False,102,True,,33.0,0.125,0.34375,False,True,False,71,False,,42.0,0.125,0.0,False,True,False,71,False,,42.0,0.125,0.0,False
+lz2,LZ4F_decompress,0x41d150,204,88,True,False,155,True,,454.0,0.037037037037037035,0.04362050163576881,False,True,False,782,False,,24.0,0.0,0.0,False,True,False,782,False,,24.0,0.0,0.0,False
+lz2,LZ4F_compressBegin_usingDict,0x41c4b0,1,0,True,False,9,True,,0.0,0.3333333333333333,0.1,True,True,False,10,False,,0.0,0.3333333333333333,0.0,True,True,False,10,False,,0.0,0.3333333333333333,0.0,True
+lz2,LZ4F_getVersion,0x41bae0,1,0,True,False,3,True,,0.0,,1.0,True,True,True,4,True,,0.0,,1.0,True,False,True,,,no matching entry,,,,False
+lz2,LZ4HC_countPattern,0x40ea10,18,8,True,False,35,True,,19.0,0.0,0.10294117647058823,False,True,False,40,False,,34.0,0.0,0.0,False,True,False,40,False,,34.0,0.0,0.0,False
+lz2,LZ4_decompress_fast_extDict,0x4019e0,1,0,True,False,176,True,,105.0,0.4,0.2420091324200913,False,True,False,113,False,,112.0,0.8,0.0,False,True,False,113,False,,112.0,0.8,0.0,False
+lz2,LZ4F_createDecompressionContext,0x41cf90,6,2,True,False,45,True,,7.0,0.5,0.6052631578947368,False,True,True,21,True,,7.0,0.5,0.7419354838709677,False,False,True,,,no matching entry,,,,False
+lz2,LZ4F_createCompressionContext_advanced,0x41bd80,3,1,True,False,77,True,,23.0,,0.17525773195876287,False,True,False,51,False,,25.0,,0.0,False,True,False,51,False,,25.0,,0.0,False
+lz2,LZ4MID_compress,0x40eb20,79,43,True,False,919,True,,498.0,0.05357142857142857,0.0015592515592515593,False,True,False,696,False,,59.0,0.08928571428571429,0.0,False,True,False,696,False,,59.0,0.08928571428571429,0.0,False
+lz2,LZ4_compressHC_continue_generic,0x41a8b0,16,8,True,False,115,True,,16.0,0.2727272727272727,0.48333333333333334,False,True,False,49,False,,8.0,0.2727272727272727,0.0,False,True,False,49,False,,8.0,0.2727272727272727,0.0,False
+lz2,LZ4F_getBlockSize,0x41bb00,7,3,True,False,8,True,,10.0,,0.4375,False,True,True,15,True,,11.0,,0.5,False,False,True,,,no matching entry,,,,False

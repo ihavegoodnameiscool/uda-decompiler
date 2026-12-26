@@ -1,0 +1,10 @@
+matrix,cases,changed,old_unconditional_loops,uda_unconditional_loops,old_conditional_loops,uda_conditional_loops,old_switches,uda_switches,old_flag_placeholders,uda_flag_placeholders,old_assertion_calls,uda_assertion_calls,old_gotos,uda_gotos,old_single_pass,uda_single_pass
+loop28-expanded,2808,253,1257,1256,468,468,49,49,468,468,361,361,9796,9796,1095,1095
+loop28-previous,1019,49,606,604,483,483,21,21,276,276,30,30,1375,1375,180,180
+loop28-second,1210,376,797,795,540,540,17,17,373,373,1059,1059,3504,3504,351,351
+loop28-third,905,139,206,206,206,206,6,6,57,57,257,257,538,538,102,102
+loop28-new,868,103,593,592,493,493,6,6,110,110,143,143,1077,1077,113,113
+loop28-fifth,864,12,192,192,596,596,0,0,240,240,0,0,603,603,170,170
+loop28-sixth,852,2,180,180,92,92,10,10,90,90,0,0,904,904,61,61
+loop28-seventh,706,96,182,175,43,43,93,93,45,45,67,67,1172,1172,80,80
+all,9232,1030,4013,4000,2921,2921,202,202,1659,1659,1917,1917,18969,18969,2152,2152

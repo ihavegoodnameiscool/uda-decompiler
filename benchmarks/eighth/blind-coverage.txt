@@ -1,0 +1,8 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 717 385 385 67 67 505 505 1 0 0
+arm64 359 168 168 17 17 239 239 1 0 0
+libschrift 300 296 296 49 49 448 448 1 0 0
+utf8proc 417 89 89 18 18 57 57 0 0 0
+x64 358 217 217 50 50 266 266 0 0 0
+Remaining opaque instructions [('rev16', 146), ('rol', 74), ('and', 43), ('bt', 28), ('cvtdq2pd', 24), ('cvttpd2dq', 20), ('add', 12), ('sbb', 7), ('test', 5), ('rep', 5), ('scvtf', 4), ('ror', 4), ('xchg', 4), ('ld2', 2), ('st2', 2), ('cmp', 2), ('movzx', 2), ('or', 1)]
+Changes by build and function, previous hit, current hit, IDA hit

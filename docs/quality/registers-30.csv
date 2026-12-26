@@ -1,0 +1,31 @@
+Address,Previous,Current,Gotos before,Gotos now,Unavailable after calls before,Unavailable after calls now,Entry registers before,Entry registers now,Remaining issues
+0x10000180c,PartialSsa,PartialSsa,18,18,1,1,0,0,unavailable after call
+0x100001fec,PartialSsa,PartialSsa,19,18,0,0,2,2,unproven entry
+0x100004010,PartialSsa,PartialSsa,27,21,0,0,2,2,unproven entry
+0x1000042b8,PartialSsa,PartialSsa,111,110,1,1,0,0,unavailable after call
+0x100007634,PartialSsa,PartialSsa,12,12,0,0,0,0,explicit frame
+0x100007a1c,PartialSsa,PartialSsa,15,15,0,0,0,0,explicit frame
+0x100008b6c,PartialSsa,PartialSsa,36,31,0,0,0,0,explicit frame
+0x100009678,PartialSsa,PartialSsa,36,31,0,0,0,0,explicit frame
+0x10000ddf8,PartialSsa,PartialSsa,19,12,3,3,0,0,"unavailable after call, explicit frame"
+0x10000ebc0,PartialSsa,PartialSsa,13,12,3,3,0,0,"unavailable after call, explicit frame, control stops"
+0x10000ffa4,PartialSsa,PartialSsa,145,137,18,18,0,0,unavailable after call
+0x100011448,PartialSsa,PartialSsa,189,179,24,24,0,0,"unavailable after call, explicit frame, control stops"
+0x100014650,PartialSsa,PartialSsa,7,3,0,0,1,1,unproven entry
+0x100017a04,PartialSsa,PartialSsa,105,100,11,0,0,0,incomplete callee reads
+0x100018180,PartialSsa,PartialSsa,179,174,0,0,2,2,unproven entry
+0x10001a8f8,PartialSsa,PartialSsa,7,6,6,6,0,0,"unavailable after call, unresolved flags, explicit frame, control stops"
+0x10001e04c,PartialSsa,PartialSsa,46,41,0,0,2,2,"unproven entry, control stops"
+0x100022ac4,PartialSsa,Ssa,22,18,5,0,1,0,
+0x100022fbc,PartialSsa,PartialSsa,0,0,0,0,0,0,incomplete callee reads
+0x100023178,PartialSsa,PartialSsa,0,0,1,1,0,0,"indirect target, unavailable after call"
+0x10002615c,PartialSsa,Ssa,13,10,2,0,1,0,
+0x100026500,PartialSsa,PartialSsa,101,90,1,1,1,1,"unavailable after call, unproven entry"
+0x10002a074,PartialSsa,PartialSsa,0,0,0,0,0,0,incomplete callee reads
+0x10002a09c,PartialSsa,PartialSsa,16,16,0,0,0,0,explicit frame
+0x10002abd0,PartialSsa,PartialSsa,0,0,0,0,0,0,incomplete callee reads
+0x10002e9ec,PartialSsa,PartialSsa,17,15,0,0,0,0,"indirect target, explicit frame"
+0x1000303cc,PartialSsa,PartialSsa,23,20,0,0,2,2,"unproven entry, control stops"
+0x1000309ec,PartialSsa,PartialSsa,101,97,8,8,0,0,"unavailable after call, control stops"
+0x100033330,PartialSsa,PartialSsa,0,0,0,0,0,0,indirect target
+0x1000334bc,PartialSsa,PartialSsa,10,9,1,1,0,0,"indirect target, unavailable after call, explicit frame, control stops"

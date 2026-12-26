@@ -1,0 +1,5 @@
+project,name,branches,change,builds
+miniz,mz_file_read_func_stdio,2,gain,1
+miniz,mz_zip_file_read_func,2,gain,1
+recast,log,2,gain,1
+speex,sinc,2,gain,1

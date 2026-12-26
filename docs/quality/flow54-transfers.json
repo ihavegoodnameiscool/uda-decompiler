@@ -1,0 +1,131 @@
+{
+  "ledger": {
+    "matched": 574,
+    "before": {
+      "gotos": 2504,
+      "labels": 1429,
+      "breaks": 953,
+      "continues": 266,
+      "one_shot": 101,
+      "returns": 1284,
+      "switches": 10,
+      "lines": 48073,
+      "characters": 1784056,
+      "deep_lines": 3039,
+      "else_blocks": 1545,
+      "else_if": 0,
+      "negated_groups": 803,
+      "long_lines": 647
+    },
+    "after": {
+      "gotos": 2254,
+      "labels": 1298,
+      "breaks": 1149,
+      "continues": 215,
+      "one_shot": 167,
+      "returns": 1311,
+      "switches": 10,
+      "lines": 46309,
+      "characters": 1749225,
+      "deep_lines": 2629,
+      "else_blocks": 943,
+      "else_if": 118,
+      "negated_groups": 218,
+      "long_lines": 644
+    },
+    "extra_vs_ida": [
+      551,
+      390
+    ],
+    "fewer_vs_ida": [
+      242,
+      331
+    ]
+  },
+  "O2": {
+    "matched": 1146,
+    "before": {
+      "gotos": 2726,
+      "labels": 1576,
+      "breaks": 1350,
+      "continues": 274,
+      "one_shot": 104,
+      "returns": 2770,
+      "switches": 106,
+      "lines": 62309,
+      "characters": 2267589,
+      "deep_lines": 6249,
+      "else_blocks": 1660,
+      "else_if": 0,
+      "negated_groups": 1474,
+      "long_lines": 653
+    },
+    "after": {
+      "gotos": 2365,
+      "labels": 1347,
+      "breaks": 1662,
+      "continues": 221,
+      "one_shot": 170,
+      "returns": 2787,
+      "switches": 106,
+      "lines": 58899,
+      "characters": 2192133,
+      "deep_lines": 4862,
+      "else_blocks": 1052,
+      "else_if": 120,
+      "negated_groups": 411,
+      "long_lines": 653
+    },
+    "extra_vs_ida": [
+      658,
+      480
+    ],
+    "fewer_vs_ida": [
+      703,
+      886
+    ]
+  },
+  "Os": {
+    "matched": 1146,
+    "before": {
+      "gotos": 2726,
+      "labels": 1576,
+      "breaks": 1350,
+      "continues": 274,
+      "one_shot": 104,
+      "returns": 2194,
+      "switches": 106,
+      "lines": 58755,
+      "characters": 2104361,
+      "deep_lines": 3081,
+      "else_blocks": 1660,
+      "else_if": 0,
+      "negated_groups": 898,
+      "long_lines": 653
+    },
+    "after": {
+      "gotos": 2365,
+      "labels": 1347,
+      "breaks": 1662,
+      "continues": 221,
+      "one_shot": 170,
+      "returns": 2211,
+      "switches": 106,
+      "lines": 56497,
+      "characters": 2068841,
+      "deep_lines": 2654,
+      "else_blocks": 1052,
+      "else_if": 120,
+      "negated_groups": 219,
+      "long_lines": 653
+    },
+    "extra_vs_ida": [
+      658,
+      480
+    ],
+    "fewer_vs_ida": [
+      895,
+      1078
+    ]
+  }
+}

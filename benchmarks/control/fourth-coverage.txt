@@ -1,0 +1,13 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 868 112 112 72 72 1562 1558 1 0 0
+arm64 434 15 15 15 15 644 640 0 0 0
+jpeg 312 31 31 29 29 0 0 0 0 0
+kiss 124 11 11 9 9 201 201 0 0 0
+recast 432 70 70 34 34 1361 1357 1 0 0
+x64 434 97 97 57 57 918 918 1 0 0
+Remaining opaque instructions [('idiv', 67), ('rep', 14), ('ldpsw', 13), ('sbb', 6), ('mov', 5), ('bt', 3), ('div', 2), ('xchg', 2)]
+Changes by build and function, previous hit, current hit, IDA hit
+arm64_clang_0_recast inConeLoose False True False
+arm64_clang_2_recast rcSqrt False True True
+arm64_clang_s_recast rcSqrt False True True
+arm64_gcc_2_kiss kfc_cleanup False True True

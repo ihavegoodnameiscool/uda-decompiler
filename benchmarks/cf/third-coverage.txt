@@ -1,0 +1,10 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 905 52 52 46 46 1039 1039 0 0 0
+arm64 453 20 20 18 18 472 472 0 0 0
+box2d 432 17 17 15 15 363 363 0 0 0
+mpack 404 25 25 24 24 629 629 0 0 0
+ogg 69 10 10 7 7 47 47 0 0 0
+x64 452 32 32 28 28 567 567 0 0 0
+Remaining opaque instructions [('rep', 10), ('rol', 9), ('ldpsw', 8), ('mov', 8), ('rev16', 6), ('bt', 3), ('add', 2), ('test', 2), ('movzx', 2), ('addv', 1), ('tbl', 1)]
+Changes by build and function, previous hit, current hit, IDA hit
+x64_clang_0_box2d GetAreaRatio False True True

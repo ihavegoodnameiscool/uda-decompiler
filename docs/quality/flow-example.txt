@@ -1,0 +1,46 @@
+// 0x3c0   Arm64   inferred integer inputs and result
+bits32 _select_item(bits32 arg1) {
+    switch (arg1) {
+        case 2:
+        case 4:
+        {
+            return 31;
+        }
+        case 3:
+        {
+            return 41;
+        }
+        case 5:
+        {
+            return 59;
+        }
+        default:
+        {
+            return 99;
+        }
+    }
+}
+// 0x404   Arm64   inferred integer inputs and result
+ptr _reserve(u64 arg1) {
+    ptr result = malloc(arg1); /* tail 0x404 */
+    return result;
+}
+// 0x408   Arm64   inferred integer inputs and result
+void _release(ptr arg1) {
+    free(arg1); /* tail 0x408 */
+    return;
+}
+// 0x40c   Arm64   inferred integer inputs and result
+u64 _checked_length(ptr arg1) {
+    if ((arg1 != 0)) {
+        u64 result2 = strlen(arg1); /* tail 0x41c */
+        return result2;
+    } else {
+        abort(); /* noreturn 0x410 */
+    }
+}
+// 0x420   Arm64   inferred integer inputs and result
+_log(x0) {
+    return printf(x0, ...); /* tail 0x420 */
+}
+// warning: incomplete callee arguments marked with ...

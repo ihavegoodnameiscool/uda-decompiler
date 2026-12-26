@@ -1,0 +1,39 @@
+_outer 0x3f8   callees   (2 functions examined)
+  _outer 0x3f8  @ 0x400  ->  _lookup 0x3c8
+  _lookup 0x3c8  @ 0x3e0  ->  ? (blr x9)
+
+// 0x3f8   inferred integer inputs and result
+bits64 _outer(bits64 arg1, bits64 arg2) {
+    bits64 result = _lookup(arg1, arg2); /* 0x400 */
+    return (result + 1);
+}
+// call 0x400   x0 ← function input (64-bit read)   x1 ← function input (64-bit read)
+
+// 0x3c8   inferred integer inputs and result
+bits64 _lookup(bits64 arg1, bits64 arg2) {
+    ptr loaded = load64(0x4000);
+    ptr result = (*loaded)(0x4000); /* thread local 0x3e0 */
+    bits64 loaded2 = load64(result);
+    return ((loaded2 + arg1) ^ arg2);
+}
+// call 0x3e0   Darwin TLS   ptr (ptr)   x0 ← write at 0x3d8
+
+// 0x100033330   Arm64   inferred integer inputs and result
+noreturn sub_100033330(ptr<bits64> arg1, ...) {
+    bits64 loaded = atomic_load64_rcpc_acquire(0x100048cd0);
+    bits64 loaded2 = load64(arg1);
+    bits64 loaded3 = load64((arg1 + 8));
+    (*((loaded == 0) ? 0x10001a478 : loaded))(x0? = loaded2, x1? = loaded3, ...); /* 0x10003335c */
+    sub_100033da8(); /* noreturn 0x100033360 */
+}
+// warning: unresolved indirect call at 0x10003335c
+
+// 0x100020160   Arm64   inferred integer inputs and result
+unknown sub_100020160(ptr<bits64> arg1, bits64 arg2, ...) {
+    bits64 loaded = load64(arg1);
+    bits64 loaded2 = load64((arg1 + 8));
+    /* possible inputs: x2 = loaded2 */
+    unknown result = sub_10002c3e0(arg2, x1? = loaded, ...); /* tail 0x10002016c */
+    return result;
+}
+// warning: incomplete callee arguments marked with ...

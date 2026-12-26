@@ -1,0 +1,44 @@
+585 candidates, 248 incomplete graphs (0 failed starts), 515 with warnings
+48713 instruction visits, 1316 opaque
+Graph · outside estimated range · 131 functions · 131 occurrences · e.g. 0x100000a5c, 0x100000b34, 0x1000010e0
+Graph · explicit stop · 64 functions · 66 occurrences · e.g. 0x100000a5c, 0x100001344, 0x100007634
+Graph · indirect call · 52 functions · 127 occurrences · e.g. 0x100000888, 0x100000934, 0x10000d918
+Graph · indirect branch · 28 functions · 34 occurrences · e.g. 0x100001b74, 0x1000042b8, 0x100004b9c
+Graph · possible tail transfer · 15 functions · 16 occurrences · e.g. 0x1000028e8, 0x10000376c, 0x10000e69c
+Rendering {"registers": 534, "typed SSA": 51}
+Fallback · graph warning · 248 functions · 248 occurrences · e.g. 0x100000888, 0x100000934, 0x100000a5c
+Fallback · incomplete signature · 187 functions · 187 occurrences · e.g. 0x10000089c, 0x1000008b8, 0x1000008d4
+Fallback · unlifted instruction · 73 functions · 73 occurrences · e.g. 0x100002510, 0x10000270c, 0x100002b00
+Fallback · unknown SSA input · 11 functions · 11 occurrences · e.g. 0x100006bc8, 0x10000f414, 0x100013a30
+Fallback · unresolved stack access · 8 functions · 8 occurrences · e.g. 0x100022f4c, 0x100022f64, 0x100022f7c
+Fallback · other SSA construction failure · 7 functions · 7 occurrences · e.g. 0x100007eac, 0x100007f40, 0x100007ff8
+1684 partial call sites, 1360 with known register reads
+Decompiler · partial call · 439 functions · 1684 occurrences · e.g. 0x10000089c, 0x1000008b8, 0x1000008d4
+Decompiler · unresolved flags · 142 functions · 142 occurrences · e.g. 0x100000b34, 0x1000010e0, 0x100001fec
+Decompiler · unlifted instruction · 133 functions · 1316 occurrences · e.g. 0x100000b34, 0x100001344, 0x100002510
+Decompiler · SSA built but not printable · 19 functions · 19 occurrences · e.g. 0x100006bc8, 0x10000f414, 0x100013a30
+Decompiler · SSA size limit · 1 functions · 1 occurrences · e.g. 0x10001b2f0
+Opaque · ldaddl · 35 functions · 51 occurrences · e.g. 0x100002510, 0x10000270c, 0x100002b00
+Opaque · dmb · 35 functions · 48 occurrences · e.g. 0x100002510, 0x10000270c, 0x100002b00
+Opaque · ldp · 32 functions · 50 occurrences · e.g. 0x100003cd4, 0x100007634, 0x1000080a0
+Opaque · movi · 17 functions · 116 occurrences · e.g. 0x100000b34, 0x10000db38, 0x100019c4c
+Opaque · fmov · 17 functions · 58 occurrences · e.g. 0x100000b34, 0x10000e568, 0x100016c28
+Opaque · cmp · 16 functions · 34 occurrences · e.g. 0x10000ffa4, 0x100011448, 0x100012f04
+Opaque · dup · 14 functions · 29 occurrences · e.g. 0x100011448, 0x100014650, 0x100014b70
+Opaque · umulh · 13 functions · 16 occurrences · e.g. 0x100009bac, 0x10001b2f0, 0x100023330
+Opaque · ldapr · 12 functions · 15 occurrences · e.g. 0x1000037c0, 0x10000d918, 0x10000e6b4
+Opaque · add · 10 functions · 146 occurrences · e.g. 0x100001344, 0x100020280, 0x100020424
+Opaque · udiv · 10 functions · 14 occurrences · e.g. 0x100008194, 0x100008680, 0x100008b6c
+Opaque · ldadd · 10 functions · 11 occurrences · e.g. 0x10000ebc0, 0x100010e40, 0x100011448
+Opaque · casal · 8 functions · 15 occurrences · e.g. 0x1000037c0, 0x10000e6b4, 0x100010e40
+Opaque · and · 7 functions · 114 occurrences · e.g. 0x10002148c, 0x10002ba7c, 0x10002c0d0
+Opaque · ushll · 7 functions · 107 occurrences · e.g. 0x10001b2f0, 0x10002ba7c, 0x10002c0d0
+Opaque · cmeq · 7 functions · 43 occurrences · e.g. 0x100000b34, 0x100016c28, 0x1000178b4
+Opaque · addp · 7 functions · 11 occurrences · e.g. 0x100020280, 0x100020424, 0x10002ba7c
+Opaque · cas · 7 functions · 7 occurrences · e.g. 0x10000d918, 0x10000db38, 0x100019c4c
+Opaque · ushll2 · 6 functions · 91 occurrences · e.g. 0x10002ba7c, 0x10002c0d0, 0x10002c598
+Opaque · shrn · 6 functions · 26 occurrences · e.g. 0x100000b34, 0x100016c28, 0x1000178b4
+Opaque · casa · 6 functions · 11 occurrences · e.g. 0x10001a8f8, 0x10001d850, 0x10001e04c
+Opaque · orr · 5 functions · 102 occurrences · e.g. 0x100000b34, 0x100023478, 0x100023704
+Opaque · cmgt · 5 functions · 15 occurrences · e.g. 0x10002ba7c, 0x10002c0d0, 0x10002d42c
+Opaque · ccmn · 5 functions · 6 occurrences · e.g. 0x100014b70, 0x10001a8f8, 0x10001b2f0

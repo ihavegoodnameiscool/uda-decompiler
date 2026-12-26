@@ -1,0 +1,9 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 1019 119 119 60 60 1633 1633 1 0 0
+arm64 510 20 20 6 6 870 870 0 0 0
+bz 202 28 28 14 14 243 243 0 0 0
+jsoncpp 432 8 8 6 6 1223 1223 1 0 0
+x64 509 99 99 54 54 763 763 1 0 0
+zlib 385 83 83 40 40 167 167 0 0 0
+Remaining opaque instructions [('sbb', 28), ('rep', 26), ('bt', 18), ('mov', 17), ('ld1', 16), ('movzx', 5), ('xchg', 5), ('add', 2), ('sminv', 1), ('cmtst', 1)]
+Changes by build and function, previous hit, current hit, IDA hit

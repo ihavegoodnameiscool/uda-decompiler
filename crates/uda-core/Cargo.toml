@@ -1,0 +1,17 @@
+[package]
+name = "uda-core"
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+object = { version = "0.39", default-features = false, features = ["read_core", "std", "elf", "pe", "macho", "unaligned"] }
+iced-x86 = { version = "1", default-features = false, features = ["std", "decoder", "intel"] }
+yaxpeax-arch = { version = "0.3", default-features = false, features = ["std"] }
+yaxpeax-arm = { version = "0.5", default-features = false, features = ["std", "fmt", "alloc"] }
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+thiserror = "2"
+gimli = { version = "0.32", default-features = false, features = ["read", "std"] }

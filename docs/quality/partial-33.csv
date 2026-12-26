@@ -1,0 +1,34 @@
+Function,Previous rendering,Current rendering,Previous jumps,Current jumps,Previous open calls,Current open calls,Review
+0x100000888,PartialSsa,Ssa,0,0,1,0,inferred closure arguments from entry and method table
+0x10000089c,PartialSsa,Ssa,0,0,1,0,inferred closure arguments from entry and method table
+0x1000008b8,PartialSsa,Ssa,0,0,1,0,inferred closure arguments from entry and method table
+0x10000180c,PartialSsa,PartialSsa,20,18,0,0,register unavailable after call
+0x100001fec,PartialSsa,PartialSsa,21,19,0,0,unproven entry register
+0x100004010,PartialSsa,PartialSsa,30,27,0,0,unproven entry register
+0x1000042b8,PartialSsa,PartialSsa,112,111,0,0,register unavailable after call
+0x100007634,PartialSsa,PartialSsa,12,12,0,0,explicit frame
+0x100007a1c,PartialSsa,PartialSsa,15,15,0,0,explicit frame
+0x100008b6c,PartialSsa,PartialSsa,36,36,0,0,explicit frame
+0x100009678,PartialSsa,PartialSsa,36,36,0,0,explicit frame
+0x10000ddf8,PartialSsa,PartialSsa,21,19,0,0,"register unavailable after call, explicit frame"
+0x10000ebc0,PartialSsa,PartialSsa,13,13,0,0,"register unavailable after call, control stops, explicit frame"
+0x10000ffa4,PartialSsa,PartialSsa,150,145,0,0,register unavailable after call
+0x100011448,PartialSsa,PartialSsa,201,189,0,0,"register unavailable after call, control stops, explicit frame"
+0x100014650,PartialSsa,PartialSsa,8,7,0,0,unproven entry register
+0x100017a04,PartialSsa,PartialSsa,110,105,1,1,"incomplete callee reads, register unavailable after call"
+0x100018180,PartialSsa,PartialSsa,191,179,0,0,unproven entry register
+0x10001a8f8,PartialSsa,PartialSsa,9,7,0,0,"register unavailable after call, unresolved flag, control stops, explicit frame"
+0x10001e04c,PartialSsa,PartialSsa,46,46,0,0,"unproven entry register, control stops"
+0x100022ac4,PartialSsa,PartialSsa,26,22,0,0,"unproven entry register, register unavailable after call"
+0x100022fbc,PartialSsa,PartialSsa,0,0,1,1,incomplete callee reads
+0x100023178,PartialSsa,PartialSsa,0,0,1,1,"indirect target, register unavailable after call"
+0x10002615c,PartialSsa,PartialSsa,15,13,0,0,"unproven entry register, register unavailable after call"
+0x100026500,PartialSsa,PartialSsa,106,101,0,0,"unproven entry register, register unavailable after call"
+0x10002a074,PartialSsa,PartialSsa,0,0,1,1,incomplete callee reads
+0x10002a09c,PartialSsa,PartialSsa,18,16,0,0,explicit frame
+0x10002abd0,PartialSsa,PartialSsa,0,0,1,1,incomplete callee reads
+0x10002e9ec,PartialSsa,PartialSsa,17,17,1,1,"indirect target, explicit frame"
+0x1000303cc,PartialSsa,PartialSsa,24,23,0,0,"unproven entry register, control stops"
+0x1000309ec,PartialSsa,PartialSsa,105,101,0,0,"register unavailable after call, control stops"
+0x100033330,PartialSsa,PartialSsa,0,0,1,1,indirect target
+0x1000334bc,PartialSsa,PartialSsa,11,10,1,1,"indirect target, register unavailable after call, control stops, explicit frame"

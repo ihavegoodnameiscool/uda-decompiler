@@ -1,0 +1,100 @@
+{
+  "arity_agreement": [
+    2592,
+    2592
+  ],
+  "arity_compared": 2592,
+  "changed": 0,
+  "columns": [
+    "Previous UDA",
+    "Current UDA",
+    "IDA"
+  ],
+  "excess_gotos": [
+    0,
+    0
+  ],
+  "ida_only_count": 0,
+  "matched": 2592,
+  "metrics": [
+    {
+      "breaks": 0,
+      "casts": 0,
+      "continues": 0,
+      "deep_expressions": 986,
+      "deep_lines": 0,
+      "fields": 1728,
+      "for_loops": 0,
+      "gotos": 0,
+      "indexed": 3329,
+      "indirect_calls": 0,
+      "labels": 0,
+      "lines": 13319,
+      "locals": 2466,
+      "long_lines": 1,
+      "max_depth": 0,
+      "one_shot": 0,
+      "single_use": 123,
+      "unknown_values": 0,
+      "updates": 0
+    },
+    {
+      "breaks": 0,
+      "casts": 0,
+      "continues": 0,
+      "deep_expressions": 986,
+      "deep_lines": 0,
+      "fields": 1728,
+      "for_loops": 0,
+      "gotos": 0,
+      "indexed": 3329,
+      "indirect_calls": 0,
+      "labels": 0,
+      "lines": 13319,
+      "locals": 2466,
+      "long_lines": 1,
+      "max_depth": 0,
+      "one_shot": 0,
+      "single_use": 123,
+      "unknown_values": 0,
+      "updates": 0
+    },
+    {
+      "breaks": 0,
+      "casts": 6164,
+      "continues": 0,
+      "deep_expressions": 370,
+      "deep_lines": 1476,
+      "fields": 0,
+      "for_loops": 0,
+      "gotos": 0,
+      "indexed": 864,
+      "indirect_calls": 0,
+      "labels": 0,
+      "lines": 18585,
+      "locals": 985,
+      "long_lines": 0,
+      "max_depth": 6,
+      "one_shot": 0,
+      "single_use": 0,
+      "unknown_values": 0,
+      "updates": 0
+    }
+  ],
+  "rendering_all": [
+    {
+      "Ssa": 2592
+    },
+    {
+      "Ssa": 2592
+    }
+  ],
+  "sha256": "d48f4eea08c30e512869b25791f4c5b0c6ff7c7065be81b9ed22d3bc33b188a0",
+  "tag_candidates": 0,
+  "type_matches": [
+    864,
+    864
+  ],
+  "typed_formals": 1728,
+  "uda_only": []
+}

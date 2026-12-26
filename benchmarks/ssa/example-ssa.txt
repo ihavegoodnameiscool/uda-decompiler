@@ -1,0 +1,25 @@
+// 0x268   Arm64   inferred inputs and result
+f32 _arm_diamond(f32 input0, f32 input1) {
+    f32 joined1;
+    if (input0 < input1) {
+        joined1 = (input0 + input1);
+    } else {
+        joined1 = (input0 - input1);
+    }
+    return (joined1 * joined1);
+}
+
+scalar SSA f32 (f32 input0, f32 input1)
+block 0x268
+  branch input0 < input1 -> 0x278, 0x270
+block 0x270
+  value1 = (input0 - input1)
+  jump 0x27c
+block 0x278
+  value2 = (input0 + input1)
+  jump 0x27c
+block 0x27c
+  joined1 = phi(0x270: value1, 0x278: value2)
+  value3 = (joined1 * joined1)
+  return value3
+

@@ -1,0 +1,18 @@
+address,before,after,IDA,count_status,evidence
+0x1000066a0,3,2,2,agrees,Wrapper no longer forwards unused X2 to recursive X4
+0x100006848,3,2,2,agrees,Tail wrapper no longer forwards unused X2 to recursive X4
+0x10000cfd0,5,4,4,agrees,Private first-word spill and reload only feed recursion
+0x10000d4e0,5,4,4,agrees,Saved X4 only feeds recursion. BRK exit decoded
+0x10000ea58,0,0,1,open,X0 unchanged into a call with only X1 and X2 visibly consumed
+0x10000eb64,0,0,1,open,X0 unchanged into a call with only X1 and X2 visibly consumed
+0x10001a478,2,2,0,open,X1 passed to caller-frame store helper
+0x10001b0a8,1,1,0,open,W0 contributes a stored byte. Removing the input would lose data
+0x10001fed4,1,1,0,open,Leaf changes X1 and preserves X0. Return convention remains ambiguous
+0x100022e50,1,1,0,open,Conditional select writes a scratch register. Scalar return remains ambiguous
+0x100022e84,8,8,10,open,Stack addresses passed by adapter. Two extra stack formals unverified
+0x100022f08,1,1,0,open,Conditional select writes a scratch register. Scalar return remains ambiguous
+0x100022f7c,2,2,0,open,Store of X1 to caller memory is observable
+0x100022fa8,0,0,47,open,Load at caller SP + 304. Insufficient evidence for 47 scalar arguments
+0x100023014,1,1,0,open,"Caller register dependencies in X8, X20 and X28"
+0x10002302c,1,1,0,open,W11 transformation and comparison flags. Predicate use uncertain
+0x1000302a8,8,8,10,open,Stack addresses passed by adapter. Two extra stack formals unverified

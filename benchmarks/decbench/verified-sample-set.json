@@ -1,0 +1,286 @@
+{
+  "targets": 250,
+  "uda": {
+    "metrics": {
+      "ged": {
+        "available": 246,
+        "perfect": 80
+      },
+      "type_match": {
+        "available": 234,
+        "perfect": 17
+      },
+      "byte_match": {
+        "available": 250,
+        "perfect": 2
+      }
+    },
+    "union": 91,
+    "outputs": 250,
+    "clean": 68,
+    "compiled": 250,
+    "by_arch": {
+      "ELF32-ARM": {
+        "outputs": 84,
+        "clean": 38,
+        "warnings": {
+          "incomplete callee arguments marked with ...": 25,
+          "unlifted instructions retained as asm; inferred arguments may be incomplete": 15,
+          "unresolved indirect call": 12,
+          "unresolved flag dependencies retained as flags(...)": 7,
+          "possible tail transfer": 4,
+          "unresolved indirect branch": 7
+        }
+      },
+      "ELF64-x86-64": {
+        "outputs": 158,
+        "clean": 30,
+        "warnings": {
+          "incomplete callee arguments marked with ...": 120,
+          "unresolved flag dependencies retained as flags(...)": 27,
+          "unresolved indirect branch": 15,
+          "unlifted instructions retained as asm; inferred arguments may be incomplete": 38,
+          "control leaves estimated function range": 5,
+          "unresolved indirect call": 6,
+          "register values unavailable after calls, marked unknown_after_call": 2
+        }
+      },
+      "PE32-i386": {
+        "outputs": 8,
+        "clean": 0,
+        "warnings": {
+          "unresolved indirect call": 7,
+          "incomplete callee arguments marked with ...": 4,
+          "i386 stack parameters are not yet reconstructed": 8,
+          "unlifted instructions retained as asm; inferred arguments may be incomplete": 2
+        }
+      }
+    },
+    "scorer_warnings": []
+  },
+  "previous": {
+    "metrics": {
+      "ged": {
+        "available": 246,
+        "perfect": 68
+      },
+      "type_match": {
+        "available": 234,
+        "perfect": 13
+      },
+      "byte_match": {
+        "available": 250,
+        "perfect": 2
+      }
+    },
+    "union": 76,
+    "outputs": 250,
+    "clean": 65,
+    "compiled": 250,
+    "by_arch": {
+      "ELF32-ARM": {
+        "outputs": 84,
+        "clean": 37,
+        "warnings": {
+          "incomplete callee arguments marked with ...": 25,
+          "unlifted instructions retained as asm; inferred arguments may be incomplete": 17,
+          "unresolved indirect call": 12,
+          "unresolved flag dependencies retained as flags(...)": 7,
+          "possible tail transfer": 4,
+          "unresolved indirect branch": 7
+        }
+      },
+      "ELF64-x86-64": {
+        "outputs": 158,
+        "clean": 28,
+        "warnings": {
+          "incomplete callee arguments marked with ...": 120,
+          "unresolved flag dependencies retained as flags(...)": 29,
+          "unresolved indirect branch": 15,
+          "unlifted instructions retained as asm; inferred arguments may be incomplete": 40,
+          "possible tail transfer": 8,
+          "unresolved indirect call": 6,
+          "control leaves estimated function range": 3,
+          "register values unavailable after calls, marked unknown_after_call": 2
+        }
+      },
+      "PE32-i386": {
+        "outputs": 8,
+        "clean": 0,
+        "warnings": {
+          "unresolved indirect call": 7,
+          "incomplete callee arguments marked with ...": 4,
+          "i386 stack parameters are not yet reconstructed": 8,
+          "unlifted instructions retained as asm; inferred arguments may be incomplete": 2
+        }
+      }
+    },
+    "scorer_warnings": []
+  },
+  "current_on_previous_scored_targets": {
+    "metrics": {
+      "ged": {
+        "available": 246,
+        "perfect": 80
+      },
+      "type_match": {
+        "available": 234,
+        "perfect": 17
+      },
+      "byte_match": {
+        "available": 250,
+        "perfect": 2
+      }
+    },
+    "union": 91,
+    "changes": {
+      "ged": {
+        "paired": 246,
+        "previous_mean": 36.41869918699187,
+        "current_mean": 34.3130081300813,
+        "gained_perfect": 12,
+        "lost_perfect": 0,
+        "improved": 20,
+        "regressed": 4
+      },
+      "type_match": {
+        "paired": 234,
+        "previous_mean": 0.1805288639387242,
+        "current_mean": 0.19263712604698632,
+        "gained_perfect": 4,
+        "lost_perfect": 0,
+        "improved": 4,
+        "regressed": 1
+      },
+      "byte_match": {
+        "paired": 250,
+        "previous_mean": 0.16382104842712655,
+        "current_mean": 0.16948602389135073,
+        "gained_perfect": 0,
+        "lost_perfect": 0,
+        "improved": 35,
+        "regressed": 6
+      }
+    }
+  },
+  "ida": {
+    "metrics": {
+      "ged": {
+        "available": 239,
+        "perfect": 68
+      },
+      "type_match": {
+        "available": 230,
+        "perfect": 15
+      },
+      "byte_match": {
+        "available": 154,
+        "perfect": 4
+      }
+    },
+    "union": 77,
+    "paired_with_uda": {
+      "ged": {
+        "common": 239,
+        "uda_perfect": 78,
+        "reference_perfect": 68
+      },
+      "type_match": {
+        "common": 228,
+        "uda_perfect": 15,
+        "reference_perfect": 15
+      },
+      "byte_match": {
+        "common": 154,
+        "uda_perfect": 0,
+        "reference_perfect": 4
+      }
+    },
+    "paired_union": {
+      "common": 243,
+      "both": 74,
+      "uda_only": 14,
+      "reference_only": 3
+    }
+  },
+  "binja": {
+    "metrics": {
+      "ged": {
+        "available": 235,
+        "perfect": 62
+      },
+      "type_match": {
+        "available": 225,
+        "perfect": 15
+      },
+      "byte_match": {
+        "available": 156,
+        "perfect": 1
+      }
+    },
+    "union": 70,
+    "paired_with_uda": {
+      "ged": {
+        "common": 235,
+        "uda_perfect": 70,
+        "reference_perfect": 62
+      },
+      "type_match": {
+        "common": 224,
+        "uda_perfect": 17,
+        "reference_perfect": 15
+      },
+      "byte_match": {
+        "common": 156,
+        "uda_perfect": 0,
+        "reference_perfect": 1
+      }
+    },
+    "paired_union": {
+      "common": 239,
+      "both": 62,
+      "uda_only": 19,
+      "reference_only": 8
+    }
+  },
+  "angr": {
+    "metrics": {
+      "ged": {
+        "available": 234,
+        "perfect": 69
+      },
+      "type_match": {
+        "available": 224,
+        "perfect": 16
+      },
+      "byte_match": {
+        "available": 152,
+        "perfect": 7
+      }
+    },
+    "union": 80,
+    "paired_with_uda": {
+      "ged": {
+        "common": 234,
+        "uda_perfect": 78,
+        "reference_perfect": 69
+      },
+      "type_match": {
+        "common": 222,
+        "uda_perfect": 15,
+        "reference_perfect": 16
+      },
+      "byte_match": {
+        "common": 152,
+        "uda_perfect": 0,
+        "reference_perfect": 7
+      }
+    },
+    "paired_union": {
+      "common": 238,
+      "both": 70,
+      "uda_only": 18,
+      "reference_only": 10
+    }
+  }
+}

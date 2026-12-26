@@ -1,0 +1,41 @@
+{
+  "arity_agreement": [
+    2592,
+    2592
+  ],
+  "arity_compared": 2592,
+  "changed": 1728,
+  "columns": [
+    "Previous UDA",
+    "Current UDA",
+    "IDA"
+  ],
+  "ida_only_count": 0,
+  "matched": 2592,
+  "metrics": [
+    {
+      "casts": 371,
+      "gotos": 0,
+      "indirect_calls": 0,
+      "locals": 3332,
+      "single_use": 988
+    },
+    {
+      "casts": 371,
+      "gotos": 0,
+      "indirect_calls": 0,
+      "locals": 2344,
+      "single_use": 0
+    },
+    {
+      "casts": 3948,
+      "gotos": 0,
+      "indirect_calls": 0,
+      "locals": 740,
+      "single_use": 0
+    }
+  ],
+  "sha256": "38c94f1561192df6530786a0d82dd1d44301502b0a557b0ab8366bfdd2e4571d",
+  "tag_candidates": 0,
+  "uda_only": []
+}

@@ -1,0 +1,17 @@
+_checked_length 0x40c   callees   (1 functions examined)
+  _checked_length 0x40c  @ 0x41c  tail ->  strlen 0x464
+
+// 0x40c   inferred integer inputs and result
+u64 _checked_length(ptr arg1) {
+    if ((arg1 != 0)) {
+        u64 result2 = strlen(arg1); /* tail 0x41c */
+        return result2;
+    } else {
+        abort(); /* noreturn 0x410 */
+    }
+}
+// call 0x410   /usr/lib/libSystem.B.dylib   noreturn ()   no integer inputs inferred
+// call 0x41c   /usr/lib/libSystem.B.dylib   u64 (ptr)   x0 ← function input
+
+// 0x464   inferred integer inputs and result
+extern u64 strlen(ptr);

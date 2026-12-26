@@ -1,0 +1,32 @@
+owner,site,target,original_reason,status,registers,machine_inputs,evidence_or_blocker,rendering_after,explicit_frame_after,open_calls_after
+0x10000e054,0x10000e280,0x100031658,forwarded uncertainty,recovered,x0 x1 x2 x3,,argument prefix inferred from nested callback contracts,PartialSsa,True,0
+0x10000e394,0x10000e468,0x100022ef4,incomplete callee reads,recovered,,x8 x21 sp,outlined method with matching inline receiver and slot,Ssa,False,0
+0x10000e394,0x10000e47c,0x100022ef4,incomplete callee reads,recovered,,x8 x21 sp,outlined method with matching inline receiver and slot,Ssa,False,0
+0x10000e568,0x10000e5e4,0x10001b2f0,forwarded uncertainty,recovered,x0 x1 x2 x3,,argument prefix inferred from nested callback contracts,PartialSsa,False,0
+0x10000ebc0,0x10000ece8,0x10000e054,forwarded uncertainty,recovered,x0 x1 x2,,argument prefix inferred from nested callback contracts,PartialSsa,True,0
+0x1000147d8,0x100014980,0x10000ebc0,forwarded uncertainty,recovered,x0 x1 x2 x3,,argument prefix inferred from nested callback contracts,Ssa,False,0
+0x1000147d8,0x1000149c4,0x100010ffc,forwarded uncertainty,recovered,x0 x1 x2,,argument prefix inferred from nested callback contracts,Ssa,False,0
+0x1000147d8,0x100014aac,0x10000e054,forwarded uncertainty,recovered,x0 x1 x2,,argument prefix inferred from nested callback contracts,Ssa,False,0
+0x1000147d8,0x100014ae8,0x100010ffc,forwarded uncertainty,recovered,x0 x1 x2,,argument prefix inferred from nested callback contracts,Ssa,False,0
+0x10001a6f8,0x10001a720,0x100022e5c,incomplete callee reads,recovered,,,Darwin TLS descriptor tail jump,Ssa,False,0
+0x10001a6f8,0x10001a74c,0x10001a830,incomplete callee reads,recovered,x0 x1,,argument prefix inferred from nested callback contracts,Ssa,False,0
+0x10001a8f8,0x10001ab04,0x100022f94,incomplete callee reads,recovered,,x8 x21,inferred receiver and table from observed callers,PartialSsa,True,0
+0x10001a8f8,0x10001ab20,0x10001a6f8,forwarded uncertainty,recovered,x0,,extra registers clobbered on every incoming path,PartialSsa,True,0
+0x10001a8f8,0x10001ab30,0x100022f94,incomplete callee reads,recovered,,x8 x21,inferred receiver and table from observed callers,PartialSsa,True,0
+0x10001a8f8,0x10001ab68,0x100022e5c,incomplete callee reads,recovered,,,Darwin TLS descriptor tail jump,PartialSsa,True,0
+0x10001a8f8,0x10001ab7c,0x100033464,forwarded uncertainty,recovered,x0 x1,,inferred receiver and table from observed callers,PartialSsa,True,0
+0x10001a8f8,0x10001abb4,0x100022f94,incomplete callee reads,recovered,,x8 x21,inferred receiver and table from observed callers,PartialSsa,True,0
+0x10001af4c,0x10001afe0,0x10002ee9c,incomplete callee reads,recovered,x0 x1 x2,,argument prefix inferred from nested callback contracts,Ssa,False,0
+0x100026500,0x100026c9c,0x100027724,forwarded uncertainty,recovered,x0 x1,,argument prefix inferred from nested callback contracts,PartialSsa,False,0
+0x100026500,0x100026d04,0x100027724,forwarded uncertainty,recovered,x0 x1,,argument prefix inferred from nested callback contracts,PartialSsa,False,0
+0x10002a09c,0x10002a1e0,0x10002c3e0,incomplete callee reads,recovered,x0 x1 x2,,dispatch arguments inferred from independent callers,PartialSsa,True,0
+0x10002a09c,0x10002a3e0,0x10002c3e0,incomplete callee reads,recovered,x0 x1 x2,,dispatch arguments inferred from independent callers,PartialSsa,True,0
+0x10002a09c,0x10002a488,0x100030080,incomplete callee reads,recovered,x0 x1,,argument prefix inferred from nested callback contracts,PartialSsa,True,0
+0x10002a670,0x10002a678,0x100029230,forwarded uncertainty,recovered,x0 x1,,forwarded registers inferred from repeated receiver calls,Ssa,False,0
+0x10002a670,0x10002a6a8,0x100027724,forwarded uncertainty,recovered,x0 x1,,argument prefix inferred from nested callback contracts,Ssa,False,0
+0x10002e9ec,0x10002eae4,0x10002b5fc,incomplete callee reads,recovered,x0 x1 x2 x3 x4,,argument prefix inferred from nested callback contracts,PartialSsa,True,1
+0x10002e9ec,0x10002eb1c,0x10002b5fc,incomplete callee reads,recovered,x0 x1 x2 x3 x4,,argument prefix inferred from nested callback contracts,PartialSsa,True,1
+0x10002e9ec,0x10002eb40,0x10002b5fc,incomplete callee reads,recovered,x0 x1 x2 x3 x4,,argument prefix inferred from nested callback contracts,PartialSsa,True,1
+0x10002e9ec,0x10002eb94,0x10002f518,incomplete callee reads,recovered,x0 x1,,argument prefix inferred from nested callback contracts,PartialSsa,True,1
+0x100033464,0x100033470,0x100023178,incomplete callee reads,recovered,x0 x1,,inferred receiver and table from observed callers,PartialSsa,True,0
+0x1000334bc,0x100033504,0x10001dec8,forwarded uncertainty,recovered,x0 x1 x2,,argument prefix inferred from nested callback contracts,PartialSsa,True,1

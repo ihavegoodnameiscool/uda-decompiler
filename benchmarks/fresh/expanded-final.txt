@@ -1,0 +1,87 @@
+5480ec395a30bb76712776e46237596b25973f8e15e89909fe6dfbf2633f9d60
+x64_clang_0_pugi
+x64_clang_0_tiny
+x64_clang_0_yaml
+x64_clang_1_math
+x64_clang_1_pugi
+x64_clang_1_tiny
+x64_clang_1_yaml
+x64_clang_2_math
+x64_clang_2_pugi
+x64_clang_2_tiny
+x64_clang_2_yaml
+x64_clang_3_math
+x64_clang_3_pugi
+x64_clang_3_tiny
+x64_clang_3_yaml
+x64_clang_s_math
+x64_clang_s_pugi
+x64_clang_s_tiny
+x64_clang_s_yaml
+x64_gcc_0_math
+x64_gcc_0_pugi
+x64_gcc_0_tiny
+x64_gcc_0_yaml
+x64_gcc_1_math
+x64_gcc_1_pugi
+x64_gcc_1_tiny
+x64_gcc_1_yaml
+x64_gcc_2_math
+x64_gcc_2_pugi
+x64_gcc_2_tiny
+x64_gcc_2_yaml
+x64_gcc_3_math
+x64_gcc_3_pugi
+x64_gcc_3_tiny
+x64_gcc_3_yaml
+x64_gcc_s_math
+x64_gcc_s_pugi
+x64_gcc_s_tiny
+x64_gcc_s_yaml
+unique project / names 439
+all 2808 634 703 682
+arm64 1404 302 342 338
+x64 1404 332 361 344
+clang 1368 284 309 284
+gcc 1440 350 394 398
+O0 504 210 239 254
+O1 576 112 120 114
+O2 576 94 105 93
+O3 576 76 88 77
+Os 576 142 151 144
+math 648 157 159 176
+pugi 720 199 220 198
+tiny 720 200 234 206
+yaml 720 78 90 102
+0 754 427 427 423
+1 471 150 185 144
+2 1583 57 91 115
+c 1368 235 249 278
+cpp 1440 399 454 404
+old output parsed median 2808 2808 54.0
+uda output parsed median 2808 2808 54.0
+ida output parsed median 2780 2705 29.0
+uda vs old common 2808 hits 703 634 lower ged 156 81
+uda only 69 old only 0
+uda vs ida common 2705 hits 694 682 lower ged 576 1055
+uda only 85 ida only 64
+ida requested starts 332
+timeouts 0 0 0
+binary 5480ec395a30bb76712776e46237596b25973f8e15e89909fe6dfbf2633f9d60
+verified cases 2808
+old syntax OK 2808
+old gotos 11551
+old long_lines 11551
+old missing or unparsed 0
+old hits 634
+uda syntax OK 2808
+uda gotos 11522
+uda long_lines 11504
+uda missing or unparsed 0
+uda hits 703
+ida gotos 7968
+ida long_lines 232
+ida missing or unparsed 103
+ida hits 682
+distinct gains 26 largest recurring gain 10
+approximate 95% cluster bootstrap interval in percentage points -0.74 2.41

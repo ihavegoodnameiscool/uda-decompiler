@@ -1,0 +1,44 @@
+unique project / names 220
+all 905 243 248 264
+arm64 453 124 129 135
+x64 452 119 119 129
+clang 445 116 118 128
+gcc 460 127 130 136
+O0 312 127 132 138
+O2 281 44 44 52
+Os 312 72 72 74
+box2d 432 139 139 159
+mpack 404 91 92 93
+ogg 69 13 17 12
+0 252 174 174 173
+1 127 14 14 32
+2 526 55 60 59
+c 473 104 109 105
+cpp 432 139 139 159
+old output parsed median 902 902 53.5
+uda output parsed median 902 902 51.0
+ida output parsed median 876 857 30.0
+uda vs old common 902 hits 248 243 lower ged 45 17
+uda only 5 old only 0
+uda vs ida common 854 hits 245 264 lower ged 187 266
+uda only 22 ida only 38
+ida requested starts 95
+timeouts 0 0 0
+binary 8544af8aacbc7cc6cc74f34466d0443691a7be5ce9c1411b5ecdfef2c62a81e8
+verified cases 905
+old syntax OK 901
+old gotos 687
+old long_lines 1747
+old missing or unparsed 3
+old hits 243
+uda syntax OK 898
+uda gotos 542
+uda long_lines 338
+uda missing or unparsed 3
+uda hits 248
+ida gotos 717
+ida long_lines 72
+ida missing or unparsed 48
+ida hits 264
+distinct gains 3 largest recurring gain 2
+approximate 95% cluster bootstrap interval in percentage points -4.34 0.67

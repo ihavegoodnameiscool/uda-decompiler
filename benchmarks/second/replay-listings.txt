@@ -1,0 +1,9 @@
+paired exports 1208
+metric,old occurrences,new occurrences,old affected exports,new affected exports
+possible argument lists,7636,1269,659,410
+explicit assembly fallbacks,2071,1326,257,207
+for loops,19,21,13,14
+goto statements,13010,3523,483,433
+parallel copy temporaries,7160,1792,225,191
+unresolved post-call values,1851,206,67,31
+library calls with recovered names,188,390,86,183

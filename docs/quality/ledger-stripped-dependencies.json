@@ -1,0 +1,200 @@
+{
+  "candidates": 585,
+  "failed_starts": 0,
+  "incomplete": 91,
+  "with_warnings": 253,
+  "graph_issues": {
+    "explicit stop": {
+      "functions": 35,
+      "occurrences": 35,
+      "example_functions": [
+        4294972228,
+        4295008544,
+        4295010252
+      ]
+    },
+    "indirect branch": {
+      "functions": 23,
+      "occurrences": 27,
+      "example_functions": [
+        4294974324,
+        4295052144,
+        4295097292
+      ]
+    },
+    "indirect call": {
+      "functions": 44,
+      "occurrences": 108,
+      "example_functions": [
+        4294969480,
+        4294969652,
+        4295023416
+      ]
+    },
+    "outside estimated range": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4295111192
+      ]
+    }
+  },
+  "decompiler_issues": {
+    "SSA built but not printable": {
+      "functions": 9,
+      "occurrences": 9,
+      "example_functions": [
+        4294986652,
+        4294990544,
+        4295025544
+      ]
+    },
+    "SSA size limit": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4295078640
+      ]
+    },
+    "partial call": {
+      "functions": 189,
+      "occurrences": 417,
+      "example_functions": [
+        4294969480,
+        4294969500,
+        4294969528
+      ]
+    },
+    "unavailable register after call": {
+      "functions": 52,
+      "occurrences": 234,
+      "example_functions": [
+        4294970164,
+        4294973452,
+        4294983264
+      ]
+    },
+    "unproven preserved register": {
+      "functions": 16,
+      "occurrences": 20,
+      "example_functions": [
+        4294969948,
+        4294975468,
+        4294983696
+      ]
+    },
+    "unresolved flags": {
+      "functions": 14,
+      "occurrences": 14,
+      "example_functions": [
+        4294986652,
+        4294990544,
+        4295036924
+      ]
+    },
+    "unspecified result word": {
+      "functions": 7,
+      "occurrences": 8,
+      "example_functions": [
+        4295024120,
+        4295038024,
+        4295050620
+      ]
+    }
+  },
+  "fallback_reasons": {
+    "graph warning": {
+      "functions": 27,
+      "occurrences": 27,
+      "example_functions": [
+        4294974324,
+        4295036924,
+        4295052144
+      ]
+    },
+    "unknown SSA input": {
+      "functions": 7,
+      "occurrences": 7,
+      "example_functions": [
+        4294986652,
+        4294990544,
+        4295025544
+      ]
+    }
+  },
+  "renderers": {
+    "partial SSA": 256,
+    "registers": 34,
+    "typed SSA": 295
+  },
+  "memory_bodies": 32,
+  "memory": {
+    "forwarded_loads": 7,
+    "reused_loads": 1,
+    "joined_loads": 126
+  },
+  "record_bodies": 63,
+  "field_bodies": 39,
+  "partial_calls": 417,
+  "contextual_sites": 17,
+  "contextual_edges": 44,
+  "dispatch_limit": false,
+  "site_bounded_calls": 293,
+  "callback_setup_hints": 102,
+  "callback_loads": 102,
+  "tentative_literals": 44,
+  "corroborated_calls": 23,
+  "repeated_widths": 1114,
+  "explicit_frames": 170,
+  "goto_bodies": 216,
+  "goto_statements": 7416,
+  "structured_loops": 217,
+  "break_statements": 167,
+  "continue_statements": 10,
+  "result_views": 327,
+  "partial_reasons": {
+    "forwarded uncertainty": {
+      "functions": 76,
+      "occurrences": 155,
+      "example_functions": [
+        4294991740,
+        4294992036,
+        4294992328
+      ]
+    },
+    "incomplete callee reads": {
+      "functions": 93,
+      "occurrences": 153,
+      "example_functions": [
+        4294969500,
+        4294969528,
+        4294978072
+      ]
+    },
+    "indirect target": {
+      "functions": 44,
+      "occurrences": 108,
+      "example_functions": [
+        4294969480,
+        4294969652,
+        4295023416
+      ]
+    },
+    "variadic arguments": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4295070436
+      ]
+    }
+  },
+  "partial_with_registers": 297,
+  "instruction_visits": 50925,
+  "nonreturning_calls": 191,
+  "inferred_nonreturning_calls": 161,
+  "jump_tables": 10,
+  "table_cases": 635,
+  "known_prototypes": 401,
+  "opaque_visits": 0,
+  "opaque_mnemonics": {}
+}

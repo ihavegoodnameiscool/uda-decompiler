@@ -1,0 +1,52 @@
+// 0x370   Arm64   inferred integer inputs and result
+bits64 _apply(ptr<bits64> arg1, ...) {
+    ptr<bits64> loaded = load64(arg1);
+    ptr loaded2 = load64((loaded + 8));
+    /* dispatch slot 1 (+0x8) */
+    bits64 result = (*loaded2)(...); /* 0x380 */
+    return (result + 1);
+}
+// warning: unresolved indirect call at 0x380
+
+_both 0x3b4   callees   (5 functions examined)
+  _both 0x3b4  @ 0x3d0  ->  _pass 0x390
+  _both 0x3b4  @ 0x3e4  ->  _pass 0x390
+  _pass 0x390  @ 0x390  tail ->  _apply 0x370
+  _apply 0x370  @ 0x380  inferred ->  Box::second 0x400
+  _apply 0x370  @ 0x380  inferred ->  Cone::second 0x410
+
+_both 0x3b4   callees   (5 functions examined)
+  _both 0x3b4  @ 0x3d0  ->  _pass 0x390
+  _pass 0x390  @ 0x390  tail ->  _apply 0x370
+  _apply 0x370  @ 0x380  inferred ->  Box::second 0x400
+
+// 0x3b4   inferred integer inputs and result
+bits64 _both(bits64 arg1) {
+    bits64 result = _pass(0x4020, arg1); /* 0x3d0 */
+    bits64 result2 = _pass(0x4048, arg1); /* 0x3e4 */
+    return (result2 + result);
+}
+// call 0x3d0   site only (resolved dispatch through caller arguments)   x0 ← write at 0x3c8 (64-bit read) (64-bit setup across callers)   x1 ← write at 0x3cc (64-bit read) (64-bit setup across callers)
+// call 0x3e4   site only (resolved dispatch through caller arguments)   x0 ← write at 0x3dc (64-bit read) (64-bit setup across callers)   x1 ← write at 0x3e0 (64-bit read) (64-bit setup across callers)
+
+// 0x390   inferred integer inputs and result
+unknown _pass(bits64 arg1, bits64 arg2) {
+    unknown result = _apply(arg1, arg2); /* tail 0x390 */
+    return result;
+}
+// call 0x390   site only (resolved dispatch through caller arguments)   x0 ← function input (64-bit read)   x1 ← function input (64-bit read)
+
+// 0x370   inferred integer inputs and result
+bits64 _apply(ptr<bits64> arg1, bits64 arg2) {
+    ptr<bits64> loaded = load64(arg1);
+    bits64 loaded2 = load64((loaded + 8));
+    /* dispatch slot 1 (+0x8) */
+    bits64 result = Box::second(arg2); /* inferred 0x380 */
+    return (result + 1);
+}
+// call 0x380   dispatch slot 1 (+0x8)   x1 ← function input (64-bit read)
+
+// 0x400   inferred integer inputs and result
+bits64 Box::second(bits64 arg2) {
+    return (arg2 + (arg2 << 1));
+}

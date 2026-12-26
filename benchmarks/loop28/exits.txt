@@ -1,0 +1,2 @@
+-O0 65536 inputs passed for store, scalar and pair results, plus null exit
+-O2 65536 inputs passed for store, scalar and pair results, plus null exit

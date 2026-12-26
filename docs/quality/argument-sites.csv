@@ -1,0 +1,35 @@
+function,call,target,previous_blocker,evidence,arguments
+0x100005f7c,0x100006084,0x100034268,forwarded uncertainty,forwarded argument count inferred from independent callers,x0 x1
+0x1000060a4,0x1000061a0,0x100034268,forwarded uncertainty,forwarded argument count inferred from independent callers,x0 x1
+0x1000061c8,0x100006254,0x100034268,forwarded uncertainty,forwarded argument count inferred from independent callers,x0 x1
+0x100006310,0x10000640c,0x100034268,forwarded uncertainty,forwarded argument count inferred from independent callers,x0 x1
+0x100006434,0x1000064c0,0x100034268,forwarded uncertainty,forwarded argument count inferred from independent callers,x0 x1
+0x10000657c,0x100006678,0x100034268,forwarded uncertainty,forwarded argument count inferred from independent callers,x0 x1
+0x10000ddf8,0x10000de9c,0x10002ced0,incomplete callee reads,dispatch arguments inferred from independent callers,x0 x1 x2 x3
+0x10000e86c,0x10000e86c,0x10000ddf8,forwarded uncertainty,forwarded argument count inferred from independent callers,x0 x1
+0x100014200,0x1000142c4,0x10002ced0,incomplete callee reads,extra registers clobbered on every incoming path,x0 x1 x2 x3
+0x100014200,0x100014334,0x10002ced0,incomplete callee reads,extra registers clobbered on every incoming path,x0 x1 x2 x3
+0x100014200,0x10001438c,0x10002ced0,incomplete callee reads,extra registers clobbered on every incoming path,x0 x1 x2 x3
+0x100014200,0x1000143f8,0x10002ced0,incomplete callee reads,extra registers clobbered on every incoming path,x0 x1 x2 x3
+0x100014200,0x100014498,0x10002ced0,incomplete callee reads,extra registers clobbered on every incoming path,x0 x1 x2 x3
+0x100014200,0x100014514,0x10002ced0,incomplete callee reads,extra registers clobbered on every incoming path,x0 x1 x2 x3
+0x100014200,0x100014544,0x10002ced0,incomplete callee reads,extra registers clobbered on every incoming path,x0 x1 x2 x3
+0x10001a6f8,0x10001a76c,0x10001acb0,forwarded uncertainty,extra registers clobbered on every incoming path,x0
+0x10001af4c,0x10001b020,0x10002ced0,incomplete callee reads,extra registers clobbered on every incoming path,x0 x1 x2 x3
+0x10001b2f0,0x10001d4ac,0x100034268,forwarded uncertainty,extra registers clobbered on every incoming path,x0 x1
+0x10001ffdc,0x10002002c,0x10002ced0,incomplete callee reads,dispatch arguments inferred from independent callers,x0 x1 x2 x3
+0x10002460c,0x100024638,0x100034268,forwarded uncertainty,extra registers clobbered on every incoming path,x0 x1
+0x10002463c,0x100024668,0x100034268,forwarded uncertainty,extra registers clobbered on every incoming path,x0 x1
+0x10002a4c4,0x10002a55c,0x10002ced0,incomplete callee reads,dispatch arguments inferred from independent callers,x0 x1 x2 x3
+0x10002a604,0x10002a610,0x10002fc68,incomplete callee reads,argument bound inferred across direct callers,x0 x1 x2
+0x10002b060,0x10002b06c,0x10002fc68,incomplete callee reads,argument bound inferred across direct callers,x0 x1 x2
+0x10002e9c0,0x10002e9cc,0x10002fc68,incomplete callee reads,argument bound inferred across direct callers,x0 x1 x2
+0x10002e9ec,0x10002eca8,0x10002e770,incomplete callee reads,extra registers clobbered on every incoming path,x0 x1 x2
+0x10002f384,0x10002f3f8,0x10002ced0,incomplete callee reads,dispatch arguments inferred from independent callers,x0 x1 x2 x3
+0x10002f4c4,0x10002f4f8,0x10002ced0,incomplete callee reads,dispatch arguments inferred from independent callers,x0 x1 x2 x3
+0x100033108,0x100033110,0x100033330,incomplete callee reads,argument bound inferred across direct callers,x0
+0x1000334a4,0x1000334b8,0x100033d90,forwarded uncertainty,argument bound inferred across direct callers,x0 x1
+0x100033bb4,0x100033bd4,0x100034268,forwarded uncertainty,extra registers clobbered on every incoming path,x0 x1
+0x100033d90,0x100033da4,0x100033108,forwarded uncertainty,argument bound inferred across direct callers,x0
+0x100034030,0x10003404c,0x100034268,forwarded uncertainty,extra registers clobbered on every incoming path,x0 x1
+0x100034250,0x100034264,0x1000334a4,forwarded uncertainty,argument bound inferred across direct callers,x0 x1

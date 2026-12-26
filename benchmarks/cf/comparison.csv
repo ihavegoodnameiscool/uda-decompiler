@@ -1,0 +1,13 @@
+dataset,filter,cases,old,uda,ida,syntax,gain,loss,uda_closer,ida_closer
+development,all,8526,2653,2679,2606,8524,26,0,1726,2847
+development,shared,8292,2605,2631,2606,8290,26,0,1726,2847
+development,shared_complex,4644,467,493,523,4644,26,0,1298,2314
+first_independent,all,706,231,231,287,705,0,0,151,260
+first_independent,shared,698,231,231,287,698,0,0,151,260
+first_independent,shared_complex,295,41,41,62,295,0,0,89,158
+independent_replay,all,706,231,231,287,705,0,0,151,260
+independent_replay,shared,698,231,231,287,698,0,0,151,260
+independent_replay,shared_complex,295,41,41,62,295,0,0,89,158
+pooled_replay,all,9232,2884,2910,2893,9229,26,0,1877,3107
+pooled_replay,shared,8990,2836,2862,2893,8988,26,0,1877,3107
+pooled_replay,shared_complex,4939,508,534,585,4939,26,0,1387,2472

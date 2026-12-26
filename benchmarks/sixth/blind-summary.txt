@@ -1,0 +1,93 @@
+40af2cb099a1d67de6230be2b73f9e3f193091e5faf6ee56d9b6bddbb8321a4b  baseline
+38b409efcf184cfbb711b86a08764f6a5e80a1a494214d7f70920bf5b69fd7cf  uda
+317336738dbb2078f0c983abfc692819051b0846d71540aa1dd47617e7019db3  manifest.json
+arm64_clang_0_parson
+arm64_clang_0_tinyexpr
+arm64_clang_2_parson
+arm64_clang_2_tinyexpr
+arm64_clang_s_parson
+arm64_clang_s_tinyexpr
+arm64_gcc_0_parson
+arm64_gcc_0_tinyexpr
+arm64_gcc_2_parson
+arm64_gcc_2_tinyexpr
+arm64_gcc_s_parson
+arm64_gcc_s_tinyexpr
+x64_clang_0_parson
+x64_clang_0_tinyexpr
+x64_clang_2_parson
+x64_clang_2_tinyexpr
+x64_clang_s_parson
+x64_clang_s_tinyexpr
+x64_gcc_0_parson
+x64_gcc_0_tinyexpr
+x64_gcc_2_parson
+x64_gcc_2_tinyexpr
+x64_gcc_s_parson
+x64_gcc_s_tinyexpr
+arm64_clang_0_parson
+arm64_clang_0_tinyexpr
+arm64_clang_2_parson
+arm64_clang_2_tinyexpr
+arm64_clang_s_parson
+arm64_clang_s_tinyexpr
+arm64_gcc_0_parson
+arm64_gcc_0_tinyexpr
+arm64_gcc_2_parson
+arm64_gcc_2_tinyexpr
+arm64_gcc_s_parson
+arm64_gcc_s_tinyexpr
+x64_clang_0_parson
+x64_clang_0_tinyexpr
+x64_clang_2_parson
+x64_clang_2_tinyexpr
+x64_clang_s_parson
+x64_clang_s_tinyexpr
+x64_gcc_0_parson
+x64_gcc_0_tinyexpr
+x64_gcc_2_parson
+x64_gcc_2_tinyexpr
+x64_gcc_s_parson
+x64_gcc_s_tinyexpr
+arm64_clang_0_parson
+arm64_clang_0_tinyexpr
+arm64_clang_2_parson
+arm64_clang_2_tinyexpr
+arm64_clang_s_parson
+arm64_clang_s_tinyexpr
+arm64_gcc_0_parson
+arm64_gcc_0_tinyexpr
+arm64_gcc_2_parson
+arm64_gcc_2_tinyexpr
+arm64_gcc_s_parson
+arm64_gcc_s_tinyexpr
+x64_clang_0_parson
+x64_clang_0_tinyexpr
+x64_clang_2_parson
+x64_clang_2_tinyexpr
+x64_clang_s_parson
+x64_clang_s_tinyexpr
+x64_gcc_0_parson
+x64_gcc_0_tinyexpr
+x64_gcc_2_parson
+x64_gcc_2_tinyexpr
+x64_gcc_s_parson
+x64_gcc_s_tinyexpr
+binary 38b409efcf184cfbb711b86a08764f6a5e80a1a494214d7f70920bf5b69fd7cf
+verified cases 852
+old syntax OK 850
+old gotos 908
+old long_lines 33
+old missing or unparsed 0
+old hits 385
+uda syntax OK 848
+uda gotos 904
+uda long_lines 33
+uda missing or unparsed 2
+uda hits 385
+ida gotos 871
+ida long_lines 7
+ida missing or unparsed 6
+ida hits 389
+distinct gains 0 largest recurring gain 0
+approximate 95% cluster bootstrap interval in percentage points -4.08 3.17

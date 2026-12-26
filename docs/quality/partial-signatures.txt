@@ -1,0 +1,37 @@
+// 0x3d0   Arm64   inferred integer inputs and result
+bits32 _first(...) {
+    ptr<bits32> result = _partial(4, x1? = 17, ...); /* 0x3dc */
+    bits32 loaded = load32(result);
+    return loaded;
+}
+// warning: incomplete callee arguments marked with ...
+// 0x414   Arm64   inferred integer inputs and result
+bits32 _conditional(ptr<bits64> arg1, bits64 arg2, bits32 arg3, ptr arg4, ...) {
+    bits32 merged;
+    if ((arg3 == 0)) {
+        merged = 9;
+    } else {
+        store64(arg1, arg2);
+        (*arg4)(...); /* 0x420 */
+        merged = 31;
+    }
+    return merged;
+}
+// warning: unresolved indirect call at 0x420
+// 0x438   Arm64   inferred integer inputs and result
+bits64 _with_stack(bits64 arg1, bits64 arg2, bits64 arg3, bits64 arg4, bits64 arg5, bits64 arg6, bits64 arg7, bits64 arg8) {
+    bits64 result = _ten(arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, bits64(42), bits64(73)); /* 0x44c */
+    return result;
+}
+// warning: stack arguments inferred from outgoing stores and callee or format evidence
+// 0x45c   Arm64   inferred integer inputs and result
+bits64 _ten(bits64 arg1, bits64 arg2, bits64 arg3, bits64 arg4, bits64 arg5, bits64 arg6, bits64 arg7, bits64 arg8, bits64 arg9, bits64 arg10) {
+    return (((((((((arg1 + arg2) + arg3) + arg4) + arg5) + arg6) + arg7) + arg8) + arg9) - arg10);
+}
+// 0x49c   Arm64   inferred integer inputs and result
+i32 _display(bits64 arg1) {
+    i32 result = printf("items: %lld", i64(arg1), ...); /* 0x4b0 */
+    return result;
+}
+// warning: incomplete callee arguments marked with ...
+// warning: stack arguments inferred from outgoing stores and callee or format evidence

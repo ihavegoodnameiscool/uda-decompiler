@@ -1,0 +1,7 @@
+image,function,call,target,before,after,evidence,local_stores
+ledger-no-symbols,0x10000db38,0x10000dd34,0x10002fb14,incomplete callee reads,complete,dispatch arguments inferred from independent callers,0x10000dd24 0x10000dd2c
+ledger-no-symbols,0x10000db38,0x10000ddbc,0x10002fb14,incomplete callee reads,complete,dispatch arguments inferred from independent callers,0x10000ddac 0x10000ddb4
+ledger-no-symbols,0x10001b10c,0x10001b1d4,0x10002fb14,incomplete callee reads,complete,dispatch arguments inferred from independent callers,0x10001b1c4 0x10001b1cc
+ledger,0x10000db38,0x10000dd34,0x10002fb14,incomplete callee reads,complete,dispatch arguments inferred from independent callers,0x10000dd24 0x10000dd2c
+ledger,0x10000db38,0x10000ddbc,0x10002fb14,incomplete callee reads,complete,dispatch arguments inferred from independent callers,0x10000ddac 0x10000ddb4
+ledger,0x10001b10c,0x10001b1d4,0x10002fb14,incomplete callee reads,complete,dispatch arguments inferred from independent callers,0x10001b1c4 0x10001b1cc

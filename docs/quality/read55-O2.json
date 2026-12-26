@@ -1,0 +1,98 @@
+{
+  "arity_agreement": [
+    801,
+    801
+  ],
+  "arity_compared": 823,
+  "changed": 423,
+  "columns": [
+    "Previous UDA",
+    "Current UDA",
+    "IDA"
+  ],
+  "excess_gotos": [
+    480,
+    453
+  ],
+  "ida_only_count": 92,
+  "matched": 1146,
+  "metrics": [
+    {
+      "breaks": 1662,
+      "casts": 4020,
+      "continues": 221,
+      "deep_expressions": 542,
+      "deep_lines": 8952,
+      "fields": 697,
+      "for_loops": 0,
+      "gotos": 2365,
+      "indexed": 1819,
+      "indirect_calls": 555,
+      "labels": 1346,
+      "lines": 57300,
+      "locals": 9416,
+      "long_lines": 265,
+      "one_shot": 170,
+      "single_use": 2269,
+      "updates": 0
+    },
+    {
+      "breaks": 1677,
+      "casts": 3086,
+      "continues": 204,
+      "deep_expressions": 507,
+      "deep_lines": 8763,
+      "fields": 697,
+      "for_loops": 1,
+      "gotos": 2316,
+      "indexed": 1819,
+      "indirect_calls": 555,
+      "labels": 1328,
+      "lines": 57072,
+      "locals": 9369,
+      "long_lines": 253,
+      "one_shot": 177,
+      "single_use": 2233,
+      "updates": 1503
+    },
+    {
+      "breaks": 384,
+      "casts": 9002,
+      "continues": 44,
+      "deep_expressions": 156,
+      "deep_lines": 14186,
+      "fields": 86,
+      "for_loops": 131,
+      "gotos": 2771,
+      "indexed": 5172,
+      "indirect_calls": 187,
+      "labels": 1551,
+      "lines": 64432,
+      "locals": 8203,
+      "long_lines": 9,
+      "one_shot": 0,
+      "single_use": 1591,
+      "updates": 2094
+    }
+  ],
+  "sha256": "4b1f7ad8e57345a9c4a53e6e6b16212350d8a4392d853a3801d14ff7c13d1d93",
+  "tag_candidates": 1,
+  "type_matches": [
+    110,
+    110
+  ],
+  "typed_formals": 143,
+  "uda_only": [
+    "0x100002a30",
+    "0x100002a34",
+    "0x100002a38",
+    "0x100002a3c",
+    "0x100002a40",
+    "0x100010854",
+    "0x100010904",
+    "0x10001098c",
+    "0x100024a94",
+    "0x1000271d4",
+    "0x100030624"
+  ]
+}

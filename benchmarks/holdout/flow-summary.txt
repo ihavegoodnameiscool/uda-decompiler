@@ -1,0 +1,39 @@
+unique project / names 439
+all 2808 545 634 682
+arm64 1404 250 302 338
+x64 1404 295 332 344
+clang 1368 240 284 284
+gcc 1440 305 350 398
+O0 504 145 210 254
+O1 576 102 112 114
+O2 576 91 94 93
+O3 576 75 76 77
+Os 576 132 142 144
+math 648 141 157 176
+pugi 720 171 199 198
+tiny 720 169 200 206
+yaml 720 64 78 102
+0 754 417 427 423
+1 471 110 150 144
+2 1583 18 57 115
+c 1368 205 235 278
+cpp 1440 340 399 404
+old output parsed median 2632 2632 50.0
+uda output parsed median 2808 2808 54.0
+ida output parsed median 2780 2705 29.0
+uda vs old common 2632 hits 620 545 lower ged 268 74
+uda only 89 old only 0
+uda vs ida common 2705 hits 625 682 lower ged 553 1110
+uda only 44 ida only 92
+ida requested starts 332
+timeouts 0 0 0
+syntax Counter({(True, True): 1902, (False, True): 906})
+all 2808 previous / new / IDA 545 634 682 syntax OK 2808
+gains / losses 89 0
+previously missing 176 previous / new / IDA 0 14 15 syntax OK 176
+gains / losses 14 0
+ARM64 missing 162 previous / new / IDA 0 10 11 syntax OK 162
+gains / losses 10 0
+multiple branches 1583 previous / new / IDA 18 57 115 syntax OK 1583
+gains / losses 39 0
+unique improved project/name pairs 51

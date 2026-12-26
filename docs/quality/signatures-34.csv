@@ -1,0 +1,35 @@
+address,before,after,IDA,count_status,evidence
+0x100000a08,0,2,2,agrees,Entry copies X1 and sign-extends W0 before forwarding
+0x1000066a0,3,3,2,open,Wrapper copies X2 to X4 before the tail transfer
+0x100006848,3,3,2,open,Wrapper copies X2 to X4 before the tail transfer
+0x10000cfd0,5,5,4,open,X4 stored at SP then reloaded for recursion. Outgoing slot aliasing remains possible
+0x10000d4e0,5,5,4,open,X4 preserved in X20 across the recursive path. Full use proof remains open
+0x10000ea58,0,0,1,open,X0 unchanged into a call with only X1 and X2 visibly consumed
+0x10000eb64,0,0,1,open,X0 unchanged into a call with only X1 and X2 visibly consumed
+0x100011448,4,5,5,agrees,Preserved integer register positions. Gap types unknown
+0x100018180,3,7,7,agrees,Preserved integer register positions. Gap types unknown
+0x100019c4c,3,5,5,agrees,Preserved integer register positions. Gap types unknown
+0x10001a478,2,2,0,open,X1 passed to caller-frame store helper
+0x10001b0a8,1,1,0,open,W0 contributes a stored byte. Removing the input would lose data
+0x10001fac0,2,5,5,agrees,Preserved integer register positions. Gap types unknown
+0x10001fed4,1,1,0,open,Leaf changes X1 and preserves X0. Return convention remains ambiguous
+0x100020170,2,3,3,agrees,Preserved integer register positions. Gap types unknown
+0x100020200,2,3,3,agrees,Preserved integer register positions. Gap types unknown
+0x1000226ac,2,3,3,agrees,Preserved integer register positions. Gap types unknown
+0x1000228b0,2,3,3,agrees,Preserved integer register positions. Gap types unknown
+0x100022ac4,4,5,5,agrees,Preserved integer register positions. Gap types unknown
+0x100022e3c,1,2,2,agrees,Preserved integer register positions. Gap types unknown
+0x100022e50,1,1,0,open,Conditional select writes a scratch register. Scalar return remains ambiguous
+0x100022e84,5,8,10,open,Stack addresses passed by adapter. Two extra stack formals unverified
+0x100022e94,1,2,2,agrees,Preserved integer register positions. Gap types unknown
+0x100022f08,1,1,0,open,Conditional select writes a scratch register. Scalar return remains ambiguous
+0x100022f7c,2,2,0,open,Store of X1 to caller memory is observable
+0x100022fa8,0,0,47,open,Load at caller SP + 304. Insufficient evidence for 47 scalar arguments
+0x100022fc4,1,2,2,agrees,Preserved integer register positions. Gap types unknown
+0x100022fd8,1,2,2,agrees,Preserved integer register positions. Gap types unknown
+0x100022ff4,1,0,0,agrees,Explicit register outputs replace scalar passthrough
+0x100023014,1,1,0,open,"Caller register dependencies in X8, X20 and X28"
+0x10002302c,1,1,0,open,W11 transformation and comparison flags. Predicate use uncertain
+0x100023040,1,0,0,agrees,Explicit register outputs replace scalar passthrough
+0x100023068,1,0,0,agrees,Explicit register outputs replace scalar passthrough
+0x1000302a8,5,8,10,open,Stack addresses passed by adapter. Two extra stack formals unverified

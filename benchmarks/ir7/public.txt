@@ -1,0 +1,12 @@
+uda {'ged': {'available': 246, 'perfect': 80}, 'type_match': {'available': 234, 'perfect': 17}, 'byte_match': {'available': 250, 'perfect': 2}} union 91
+previous {'ged': {'available': 246, 'perfect': 80}, 'type_match': {'available': 234, 'perfect': 17}, 'byte_match': {'available': 250, 'perfect': 2}} union 91
+current_on_previous_scored_targets {'ged': {'available': 246, 'perfect': 80}, 'type_match': {'available': 234, 'perfect': 17}, 'byte_match': {'available': 250, 'perfect': 2}} union 91
+ida {'ged': {'available': 239, 'perfect': 68}, 'type_match': {'available': 230, 'perfect': 15}, 'byte_match': {'available': 154, 'perfect': 4}} union 77
+binja {'ged': {'available': 235, 'perfect': 62}, 'type_match': {'available': 225, 'perfect': 15}, 'byte_match': {'available': 156, 'perfect': 1}} union 70
+angr {'ged': {'available': 234, 'perfect': 69}, 'type_match': {'available': 224, 'perfect': 16}, 'byte_match': {'available': 152, 'perfect': 7}} union 80
+{'shared_functions': 243, 'previous': 88, 'current': 88, 'ida': 77, 'focus_count': 3, 'recovered': 0}
+fill_inbuf [] 
+sendAccel [] 
+validate_trigname [] 
+{'functions': 84, 'instructions': 3451, 'direct_transfers': 556}
+250/250 passed standalone C syntax checking

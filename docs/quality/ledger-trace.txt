@@ -1,0 +1,42 @@
+ledger::total 0x100000958   callees   (3 functions examined)
+  ledger::total 0x100000958  @ 0x100000984  ->  ledger::invoice 0x1000009c8
+  ledger::invoice 0x1000009c8  @ 0x1000009e0  ->  ledger::adjust 0x1000009b4
+  ledger::invoice 0x1000009c8  @ 0x1000009f0  ->  ledger::adjust 0x1000009b4
+
+// 0x100000958   inferred integer inputs and result
+bits32 ledger::total(bits32 arg1, bits32 arg2) {
+    bits32 counter;
+    bits32 accumulator;
+    bits32 value3;
+    bits32 value4;
+    bits32 merged;
+    if ((arg1 == 0)) {
+        merged = 0;
+    } else {
+        (counter, accumulator) = (0, 0);
+        while (true) {
+            value3 = (counter + 1);
+            bits32 result = ledger::invoice(counter, arg2); /* 0x100000984 */
+            value4 = (result + accumulator);
+            if ((arg1 == value3)) break;
+            (counter, accumulator) = (value3, value4);
+        }
+        merged = value4;
+    }
+    return merged;
+}
+// call 0x100000984   x0 ← write at 0x100000978 or write at 0x10000098c   x1 ← write at 0x100000980
+
+// 0x1000009c8   inferred integer inputs and result
+bits32 ledger::invoice(i32 arg1, bits32 arg2) {
+    bits32 result = ledger::adjust(arg1, arg2); /* 0x1000009e0 */
+    bits32 result2 = ledger::adjust((arg1 + 10), arg2); /* 0x1000009f0 */
+    return (result2 + result);
+}
+// call 0x1000009e0   x0 ← function input   x1 ← function input
+// call 0x1000009f0   x0 ← write at 0x1000009e8   x1 ← write at 0x1000009ec
+
+// 0x1000009b4   inferred integer inputs and result
+bits32 ledger::adjust(i32 arg1, bits32 arg2) {
+    return (((arg1 <= 100) ? 2 : -(arg2)) + arg1);
+}

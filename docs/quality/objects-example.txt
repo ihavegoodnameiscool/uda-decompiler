@@ -1,0 +1,54 @@
+_run 0x510   callees   (8 functions examined)
+  _run 0x510  @ 0x52c  ->  _evaluate 0x4bc
+  _evaluate 0x4bc  @ 0x4cc  inferred ->  Item::score 0x764
+
+// 0x510   inferred integer inputs and result
+bits64 _run(bits64 arg1, bits32 arg2, bits64 arg3) {
+    Item *result = _create(arg1, arg2); /* 0x520 */
+    bits64 result2 = _evaluate(result, arg3); /* 0x52c */
+    Item *result3 = Item::~Item(result); /* 0x538 */
+    _ZdlPv(result3); /* 0x53c */
+    return result2;
+}
+
+// 0x4bc   inferred integer inputs and result
+bits64 _evaluate(Item *arg1, bits64 arg2) {
+    ptr<bits64> loaded = arg1->vtable;
+    bits64 loaded2 = load64(loaded);
+    /* dispatch slot 0 (+0x0) */
+    bits64 result = Item::score(arg1, arg2); /* inferred 0x4cc */
+    return (result + 2);
+}
+
+// 0x764   inferred integer inputs and result
+bits64 Item::score(Item *this, bits64 arg2) {
+    bits64 loaded = this->field_8;
+    bits32 loaded2 = this->field_10;
+    return (loaded2 + (loaded * arg2));
+}
+
+_write_read 0x5d4   callees   (3 functions examined)
+  _write_read 0x5d4  @ 0x5dc  tail ->  _hop 0x5bc
+  _hop 0x5bc  @ 0x5c4  ->  _sum 0x5a0
+
+// 0x5d4   inferred integer inputs and result
+bits64 _write_read(record_fd669557 *arg1, bits64 arg2) {
+    arg1->field_0 = arg2;
+    bits64 result = _hop(arg1, 0); /* tail 0x5dc */
+    return result;
+}
+
+// 0x5bc   inferred integer inputs and result
+bits64 _hop(record_fd669557 *arg1, bits64 arg2) {
+    bits64 result = _sum(arg1, arg2); /* 0x5c4 */
+    return (result + 1);
+}
+
+// 0x5a0   inferred integer inputs and result
+bits64 _sum(record_fd669557 *arg1, bits64 arg2) {
+    bits64 loaded = arg1->field_0;
+    bits32 loaded2 = arg1->field_8;
+    ptr<bits64> loaded3 = arg1->field_10;
+    bits64 loaded4 = loaded3[arg2];
+    return ((loaded + loaded2) + loaded4);
+}

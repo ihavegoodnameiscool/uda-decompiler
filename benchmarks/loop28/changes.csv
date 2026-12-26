@@ -1,0 +1,10 @@
+project,name,branches,change,builds
+libcsv,csv_error,1,gain,7
+libcsv,csv_get_delim,1,gain,6
+libcsv,csv_get_quote,1,gain,6
+libcsv,csv_set_blk_size,0,gain,4
+libcsv,csv_set_delim,0,gain,4
+libcsv,csv_set_quote,0,gain,4
+libcsv,csv_set_space_func,0,gain,4
+libcsv,csv_set_term_func,0,gain,4
+sds,sdsull2str,2,gain,4

@@ -1,0 +1,24 @@
+unique project / names 72
+all 706 231 231 287
+arm64 353 109 109 130
+x64 353 122 122 157
+clang 352 106 106 129
+gcc 354 125 125 158
+O0 236 107 107 134
+O2 234 50 50 64
+Os 236 74 74 89
+libcsv 274 92 92 130
+sds 432 139 139 157
+0 251 117 117 134
+1 153 73 73 91
+2 302 41 41 62
+c 706 231 231 287
+old output parsed median 705 705 24
+uda output parsed median 705 705 24
+ida output parsed median 701 699 17
+uda vs old common 705 hits 231 231 lower ged 1 2
+uda only 0 old only 0
+uda vs ida common 698 hits 231 287 lower ged 151 260
+uda only 23 ida only 79
+ida requested starts 139
+timeouts 0 0 0

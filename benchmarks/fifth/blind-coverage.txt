@@ -1,0 +1,18 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 864 19944 170 605 55 1320 1167 42 32 0
+arm64 432 5949 76 285 17 712 608 23 20 0
+ray 432 10753 31 408 14 509 489 25 22 0
+speex 432 9191 139 197 41 811 678 17 10 0
+x64 432 13995 94 320 38 608 559 19 12 0
+Remaining opaque instructions [('div', 52), ('idiv', 23), ('fabd', 22), ('fcvtl', 12), ('fcvtl2', 12), ('mul', 8), ('ld2', 6), ('bic', 6), ('sbb', 6), ('rep', 5), ('frintm', 4), ('ld4', 4), ('st2', 3), ('ld1r', 3), ('fminnm', 2), ('fmaxnm', 1), ('add', 1)]
+Changes by build and function, previous hit, current hit, IDA hit
+arm64_clang_0_ray Vector3Clamp True False True
+arm64_clang_2_ray QuaternionFromVector3ToVector3 True False False
+arm64_clang_2_ray QuaternionNormalize True False False
+arm64_clang_s_ray Vector3Min True False True
+arm64_clang_s_ray Vector4Max True False True
+arm64_gcc_s_ray FloatEquals True False True
+arm64_gcc_s_speex hypergeom_gain True False True
+x64_clang_2_ray Vector3Clamp True False True
+x64_clang_s_ray Vector4Min True False True
+x64_gcc_s_speex hypergeom_gain True False True

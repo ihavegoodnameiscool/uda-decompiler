@@ -1,0 +1,95 @@
+// 0x2e0   Arm64   inferred integer inputs and result
+bits32 _select_item(bits32 arg1) {
+    bits32 merged;
+    switch (arg1) {
+        case 2:
+        case 4:
+        {
+            merged = 31;
+            break;
+        }
+        case 3:
+        {
+            merged = 41;
+            break;
+        }
+        case 5:
+        {
+            merged = 59;
+            break;
+        }
+        default:
+        {
+            merged = 99;
+            break;
+        }
+    }
+    return merged;
+}
+
+// 0x2cc   Arm64   inferred integer inputs and result
+bits32 _vector(ptr<bits128> arg1, bits32 arg2) {
+    bits128 loaded = load128(arg1);
+    store128(arg1, add_16x8(loaded, splat_16x8(arg2)));
+    return 0;
+}
+
+// 0x290   Arm64   inferred integer inputs and result
+bits64 _counter(ptr<bits64> arg1, bits64 arg2) {
+    bits64 previous = atomic_fetch_add64_acq_rel(arg1, arg2);
+    dmb(9);
+    bits64 loaded = atomic_load64_acquire(arg1);
+    return (previous + loaded);
+}
+
+// 0x314   Arm64   inferred integer inputs and result
+bits64 _checked(bits64 arg1, ...) {
+    if ((arg1 == 0)) {
+        trap("brk #0x1");
+    } else {
+        return (arg1 + 1);
+    }
+}
+// warning: control stops at 0x320
+
+// 0x324   Arm64   inferred integer inputs and result
+bits64 _chain() {
+    return 42;
+}
+
+// 0x374   Arm64   inferred integer inputs and result
+bits16 _reduce(ptr<bits128> arg1) {
+    bits128 loaded = load128(arg1);
+    return u16(sum_8x16(zip_low_16x8(loaded, extract_bytes_8(loaded, loaded))));
+}
+
+// 0x38c   Arm64   inferred integer inputs and result
+bits64 _pair(ptr<bits64> arg1) {
+    bits64 loaded = load64((arg1 + 8));
+    bits64 loaded2 = load64((arg1 + 16));
+    return (loaded + loaded2);
+}
+
+// 0x2bc   Arm64   inferred integer inputs and result
+bits16 _publish(ptr<bits16> arg1, bits32 arg2) {
+    atomic_store16_release(arg1, arg2);
+    atomic_fetch_add16_release(arg1, arg2);
+    bits16 loaded = atomic_load16_acquire(arg1);
+    return loaded;
+}
+
+// 0x2e4   Arm64   inferred integer inputs and result
+bits32 _shift(ptr<bits128> arg1) {
+    bits128 loaded = load128(arg1);
+    bits128 loaded2 = load128((arg1 + 16));
+    store128(arg1, ~(ushr_2x64_6(ushl_2x64(loaded, loaded2))));
+    return 0;
+}
+
+// 0x35c   Arm64   inferred integer inputs and result
+bits32 _insert(ptr arg1, bits64 arg2) {
+    bits128 loaded = load128(arg1);
+    bits64 loaded2 = load64(arg1);
+    store128(arg1, set_low64(set_high64(loaded, loaded2), arg2));
+    return 0;
+}

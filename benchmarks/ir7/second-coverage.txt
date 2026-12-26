@@ -1,0 +1,9 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 1210 218 185 95 81 1492 1440 4 1 0
+arm64 605 30 30 12 12 729 729 1 0 0
+double 432 80 48 38 24 176 137 2 1 0
+expat 432 30 30 19 19 710 699 0 0 0
+miniz 346 108 107 38 38 606 604 2 0 0
+x64 605 188 155 83 69 763 711 3 1 0
+Remaining opaque instructions [('rep', 53), ('bt', 38), ('mov', 26), ('sbb', 17), ('ushl', 10), ('add', 6), ('ext', 5), ('bic', 5), ('btr', 5), ('movzx', 4), ('or', 4), ('bts', 2), ('adc', 2), ('xchg', 2), ('addv', 1), ('cmp', 1), ('psrld', 1), ('pslld', 1), ('rol', 1), ('test', 1)]
+Changes by build and function, previous hit, current hit, IDA hit

@@ -1,0 +1,51 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 705 31 31 17 17 783 783 0 0 0
+arm64 353 1 1 1 1 293 293 0 0 0
+libcsv 274 3 3 3 3 324 324 0 0 0
+sds 431 28 28 14 14 459 459 0 0 0
+x64 352 30 30 16 16 490 490 0 0 0
+Remaining opaque instructions [('sbb', 15), ('bt', 7), ('rep', 5), ('mov', 2), ('adc', 2)]
+Changes by build and function, previous hit, current hit, IDA hit
+arm64_clang_0_sds sdsull2str False True True
+arm64_clang_2_libcsv csv_get_quote False True True
+arm64_clang_2_libcsv csv_get_delim False True True
+arm64_clang_2_libcsv csv_error False True True
+arm64_clang_s_libcsv csv_get_delim False True True
+arm64_clang_s_libcsv csv_error False True True
+arm64_clang_s_libcsv csv_get_quote False True True
+arm64_gcc_0_libcsv csv_get_delim False True True
+arm64_gcc_0_libcsv csv_error False True True
+arm64_gcc_0_libcsv csv_get_quote False True True
+arm64_gcc_0_sds sdsull2str False True True
+arm64_gcc_2_libcsv csv_get_delim False True True
+arm64_gcc_2_libcsv csv_error False True True
+arm64_gcc_2_libcsv csv_get_quote False True True
+arm64_gcc_s_libcsv csv_get_quote False True True
+arm64_gcc_s_libcsv csv_error False True True
+arm64_gcc_s_libcsv csv_get_delim False True True
+arm64_gcc_s_sds sdsull2str False True True
+x64_clang_2_libcsv csv_set_quote False True True
+x64_clang_2_libcsv csv_set_space_func False True True
+x64_clang_2_libcsv csv_set_blk_size False True True
+x64_clang_2_libcsv csv_set_term_func False True True
+x64_clang_2_libcsv csv_set_delim False True True
+x64_clang_s_libcsv csv_set_delim False True True
+x64_clang_s_libcsv csv_set_quote False True True
+x64_clang_s_libcsv csv_set_term_func False True True
+x64_clang_s_libcsv csv_set_blk_size False True True
+x64_clang_s_libcsv csv_set_space_func False True True
+x64_gcc_2_libcsv csv_set_quote False True True
+x64_gcc_2_libcsv csv_set_space_func False True True
+x64_gcc_2_libcsv csv_get_quote False True True
+x64_gcc_2_libcsv csv_get_delim False True True
+x64_gcc_2_libcsv csv_set_delim False True True
+x64_gcc_2_libcsv csv_set_term_func False True True
+x64_gcc_2_libcsv csv_error False True True
+x64_gcc_2_libcsv csv_set_blk_size False True True
+x64_gcc_s_libcsv csv_error False True True
+x64_gcc_s_libcsv csv_set_quote False True True
+x64_gcc_s_libcsv csv_set_delim False True True
+x64_gcc_s_libcsv csv_set_term_func False True True
+x64_gcc_s_libcsv csv_set_blk_size False True True
+x64_gcc_s_libcsv csv_set_space_func False True True
+x64_gcc_s_sds sdsull2str False True True

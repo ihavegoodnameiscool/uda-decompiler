@@ -1,0 +1,24 @@
+{
+  "command": "uda IMAGE diagnostics --decompile",
+  "sha256": "036f94f28f07aeb123b693cba23a6f416f9072db5be40e708aef74b1ba935a0f",
+  "warmups_per_binary": 1,
+  "runs": "5 alternating pairs",
+  "previous_seconds": [
+    3.3018,
+    3.3358,
+    2.8347,
+    2.5128,
+    2.9763
+  ],
+  "current_seconds": [
+    3.1082,
+    3.2741,
+    2.9847,
+    2.8356,
+    3.0508
+  ],
+  "median_seconds": [
+    2.9763,
+    3.0508
+  ]
+}

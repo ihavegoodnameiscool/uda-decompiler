@@ -1,0 +1,203 @@
+{
+  "candidates": 585,
+  "failed_starts": 0,
+  "incomplete": 83,
+  "with_warnings": 122,
+  "graph_issues": {
+    "explicit stop": {
+      "functions": 27,
+      "occurrences": 27,
+      "example_functions": [
+        4295008544,
+        4295010252,
+        4295011968
+      ]
+    },
+    "indirect branch": {
+      "functions": 23,
+      "occurrences": 27,
+      "example_functions": [
+        4294974324,
+        4295052144,
+        4295097292
+      ]
+    },
+    "indirect call": {
+      "functions": 44,
+      "occurrences": 106,
+      "example_functions": [
+        4294969480,
+        4294969652,
+        4295023416
+      ]
+    },
+    "outside estimated range": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4295111192
+      ]
+    }
+  },
+  "decompiler_issues": {
+    "SSA built but not printable": {
+      "functions": 8,
+      "occurrences": 8,
+      "example_functions": [
+        4294986652,
+        4294990544,
+        4295025544
+      ]
+    },
+    "SSA size limit": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4295078640
+      ]
+    },
+    "partial call": {
+      "functions": 59,
+      "occurrences": 146,
+      "example_functions": [
+        4294969480,
+        4294969500,
+        4294969528
+      ]
+    },
+    "unavailable register after call": {
+      "functions": 26,
+      "occurrences": 154,
+      "example_functions": [
+        4294973452,
+        4294984376,
+        4294986652
+      ]
+    },
+    "unproven preserved register": {
+      "functions": 8,
+      "occurrences": 12,
+      "example_functions": [
+        4294975468,
+        4294983696,
+        4295050832
+      ]
+    },
+    "unresolved flags": {
+      "functions": 12,
+      "occurrences": 12,
+      "example_functions": [
+        4294986652,
+        4294990544,
+        4295036924
+      ]
+    },
+    "unspecified result word": {
+      "functions": 7,
+      "occurrences": 8,
+      "example_functions": [
+        4295024120,
+        4295038024,
+        4295050620
+      ]
+    }
+  },
+  "fallback_reasons": {
+    "graph warning": {
+      "functions": 26,
+      "occurrences": 26,
+      "example_functions": [
+        4294974324,
+        4295052144,
+        4295078640
+      ]
+    },
+    "unknown SSA input": {
+      "functions": 7,
+      "occurrences": 7,
+      "example_functions": [
+        4294986652,
+        4294990544,
+        4295025544
+      ]
+    }
+  },
+  "renderers": {
+    "partial SSA": 73,
+    "registers": 33,
+    "typed SSA": 479
+  },
+  "memory_bodies": 23,
+  "memory": {
+    "forwarded_loads": 7,
+    "reused_loads": 1,
+    "joined_loads": 72
+  },
+  "record_bodies": 63,
+  "field_bodies": 39,
+  "partial_calls": 146,
+  "contextual_sites": 18,
+  "contextual_edges": 46,
+  "dispatch_limit": false,
+  "site_bounded_calls": 558,
+  "callback_setup_hints": 65,
+  "callback_candidate_sites": 22,
+  "callback_contracts": 35,
+  "open_callback_contracts": 71,
+  "callback_loads": 100,
+  "tentative_literals": 8,
+  "corroborated_calls": 1,
+  "repeated_widths": 1098,
+  "explicit_frames": 44,
+  "goto_bodies": 198,
+  "goto_statements": 6792,
+  "structured_loops": 233,
+  "break_statements": 176,
+  "continue_statements": 10,
+  "result_views": 327,
+  "partial_reasons": {
+    "forwarded uncertainty": {
+      "functions": 14,
+      "occurrences": 26,
+      "example_functions": [
+        4295024724,
+        4295026024,
+        4295027648
+      ]
+    },
+    "incomplete callee reads": {
+      "functions": 28,
+      "occurrences": 48,
+      "example_functions": [
+        4294969500,
+        4294969528,
+        4295023416
+      ]
+    },
+    "indirect target": {
+      "functions": 30,
+      "occurrences": 71,
+      "example_functions": [
+        4294969480,
+        4295023416,
+        4295025556
+      ]
+    },
+    "variadic arguments": {
+      "functions": 1,
+      "occurrences": 1,
+      "example_functions": [
+        4295070436
+      ]
+    }
+  },
+  "partial_with_registers": 64,
+  "instruction_visits": 50694,
+  "nonreturning_calls": 282,
+  "inferred_nonreturning_calls": 279,
+  "jump_tables": 10,
+  "table_cases": 635,
+  "known_prototypes": 370,
+  "opaque_visits": 0,
+  "opaque_mnemonics": {}
+}

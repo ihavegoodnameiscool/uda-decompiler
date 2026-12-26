@@ -1,0 +1,1536 @@
+{
+  "previous": [
+    {
+      "checked": 62208,
+      "failed": 0,
+      "functions": 7776,
+      "metrics": {
+        "casts": 864,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 1736,
+        "single_use": 864
+      },
+      "mode": "named",
+      "path": "target/typed/dev/2",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "row",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "false_pointer": 0,
+          "family": "chain",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "false_pointer": 0,
+          "family": "relay",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "member",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "derived",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "choice",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "lanes",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "false_pointer": 0,
+          "family": "offset",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "mask",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        }
+      ],
+      "seconds": 1.18171175,
+      "sha256": "23d613fb9aa500af4f497392c05d3376000b7166c85128ac3483f473aa7e8bc0",
+      "unsupported": 0
+    },
+    {
+      "checked": 62208,
+      "failed": 0,
+      "functions": 7776,
+      "metrics": {
+        "casts": 864,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 1736,
+        "single_use": 864
+      },
+      "mode": "sample",
+      "path": "target/typed/dev/2",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "row",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "false_pointer": 0,
+          "family": "chain",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "false_pointer": 0,
+          "family": "relay",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "member",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "derived",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "choice",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "lanes",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "false_pointer": 0,
+          "family": "offset",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "mask",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        }
+      ],
+      "seconds": 1.225473834,
+      "sha256": "4ee2054a78fba87568d15657c5a5e96073dbcbfb5ad9a8a0779f3ed2bf8a67bd",
+      "unsupported": 0
+    },
+    {
+      "checked": 62208,
+      "failed": 0,
+      "functions": 7776,
+      "metrics": {
+        "casts": 864,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 1736,
+        "single_use": 864
+      },
+      "mode": "named",
+      "path": "target/typed/dev/s",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "row",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "false_pointer": 0,
+          "family": "chain",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "false_pointer": 0,
+          "family": "relay",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "member",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "derived",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "choice",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "lanes",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "false_pointer": 0,
+          "family": "offset",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "mask",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        }
+      ],
+      "seconds": 2.941507917,
+      "sha256": "23d613fb9aa500af4f497392c05d3376000b7166c85128ac3483f473aa7e8bc0",
+      "unsupported": 0
+    },
+    {
+      "checked": 62208,
+      "failed": 0,
+      "functions": 7776,
+      "metrics": {
+        "casts": 864,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 1736,
+        "single_use": 864
+      },
+      "mode": "sample",
+      "path": "target/typed/dev/s",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "row",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "false_pointer": 0,
+          "family": "chain",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "false_pointer": 0,
+          "family": "relay",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "member",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "derived",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "choice",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "lanes",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "false_pointer": 0,
+          "family": "offset",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "mask",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        }
+      ],
+      "seconds": 2.9977764159999998,
+      "sha256": "4ee2054a78fba87568d15657c5a5e96073dbcbfb5ad9a8a0779f3ed2bf8a67bd",
+      "unsupported": 0
+    },
+    {
+      "checked": 20736,
+      "failed": 0,
+      "functions": 2592,
+      "metrics": {
+        "casts": 371,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 4687,
+        "single_use": 2344
+      },
+      "mode": "named",
+      "path": "target/typed/holdout/2",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "bucket",
+          "full": 864,
+          "pointer": 0,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "window",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "walk",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        }
+      ],
+      "seconds": 0.559261875,
+      "sha256": "1f3c2b98c86c721856f88f93e2db3a77f5b565c9d0d961441e630a56e4f6c6ab",
+      "unsupported": 0
+    },
+    {
+      "checked": 20736,
+      "failed": 0,
+      "functions": 2592,
+      "metrics": {
+        "casts": 371,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 4687,
+        "single_use": 2344
+      },
+      "mode": "sample",
+      "path": "target/typed/holdout/2",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "bucket",
+          "full": 864,
+          "pointer": 0,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "window",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "walk",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        }
+      ],
+      "seconds": 0.515035667,
+      "sha256": "d48f4eea08c30e512869b25791f4c5b0c6ff7c7065be81b9ed22d3bc33b188a0",
+      "unsupported": 0
+    },
+    {
+      "checked": 20736,
+      "failed": 0,
+      "functions": 2592,
+      "metrics": {
+        "casts": 371,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 4072,
+        "single_use": 1728
+      },
+      "mode": "named",
+      "path": "target/typed/holdout/s",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "bucket",
+          "full": 864,
+          "pointer": 0,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "window",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "walk",
+          "full": 864,
+          "pointer": 124,
+          "records": 0,
+          "signedness": 0
+        }
+      ],
+      "seconds": 0.394355083,
+      "sha256": "266f60ff19b1445ad598b1f607e8d33ac60acffbb53bae39eacac4b31437a49e",
+      "unsupported": 0
+    },
+    {
+      "checked": 20736,
+      "failed": 0,
+      "functions": 2592,
+      "metrics": {
+        "casts": 371,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 4072,
+        "single_use": 1728
+      },
+      "mode": "sample",
+      "path": "target/typed/holdout/s",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "bucket",
+          "full": 864,
+          "pointer": 0,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "window",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "walk",
+          "full": 864,
+          "pointer": 124,
+          "records": 0,
+          "signedness": 0
+        }
+      ],
+      "seconds": 0.529254458,
+      "sha256": "38c94f1561192df6530786a0d82dd1d44301502b0a557b0ab8366bfdd2e4571d",
+      "unsupported": 0
+    }
+  ],
+  "current": [
+    {
+      "checked": 62208,
+      "failed": 0,
+      "functions": 7776,
+      "metrics": {
+        "casts": 864,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 1736,
+        "single_use": 864
+      },
+      "mode": "named",
+      "path": "target/typed/dev/2",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "row",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "chain",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "relay",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "member",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "derived",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "choice",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "lanes",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "offset",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "mask",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        }
+      ],
+      "seconds": 0.679338166,
+      "sha256": "23d613fb9aa500af4f497392c05d3376000b7166c85128ac3483f473aa7e8bc0",
+      "unsupported": 0
+    },
+    {
+      "checked": 62208,
+      "failed": 0,
+      "functions": 7776,
+      "metrics": {
+        "casts": 864,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 1736,
+        "single_use": 864
+      },
+      "mode": "sample",
+      "path": "target/typed/dev/2",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "row",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "chain",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "relay",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "member",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "derived",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "choice",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "lanes",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "offset",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "mask",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        }
+      ],
+      "seconds": 0.662739875,
+      "sha256": "4ee2054a78fba87568d15657c5a5e96073dbcbfb5ad9a8a0779f3ed2bf8a67bd",
+      "unsupported": 0
+    },
+    {
+      "checked": 62208,
+      "failed": 0,
+      "functions": 7776,
+      "metrics": {
+        "casts": 864,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 1736,
+        "single_use": 864
+      },
+      "mode": "named",
+      "path": "target/typed/dev/s",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "row",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "chain",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "relay",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "member",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "derived",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "choice",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "lanes",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "offset",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "mask",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        }
+      ],
+      "seconds": 0.657935125,
+      "sha256": "23d613fb9aa500af4f497392c05d3376000b7166c85128ac3483f473aa7e8bc0",
+      "unsupported": 0
+    },
+    {
+      "checked": 62208,
+      "failed": 0,
+      "functions": 7776,
+      "metrics": {
+        "casts": 864,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 1736,
+        "single_use": 864
+      },
+      "mode": "sample",
+      "path": "target/typed/dev/s",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "row",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "chain",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "relay",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "member",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "derived",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "choice",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "lanes",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 864,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "offset",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "mask",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        }
+      ],
+      "seconds": 0.629112458,
+      "sha256": "4ee2054a78fba87568d15657c5a5e96073dbcbfb5ad9a8a0779f3ed2bf8a67bd",
+      "unsupported": 0
+    },
+    {
+      "checked": 20736,
+      "failed": 0,
+      "functions": 2592,
+      "metrics": {
+        "casts": 371,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 4687,
+        "single_use": 2344
+      },
+      "mode": "named",
+      "path": "target/typed/holdout/2",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 864,
+          "false_pointer": 0,
+          "family": "bucket",
+          "full": 864,
+          "pointer": 864,
+          "records": 864,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "window",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "walk",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        }
+      ],
+      "seconds": 0.308972917,
+      "sha256": "1f3c2b98c86c721856f88f93e2db3a77f5b565c9d0d961441e630a56e4f6c6ab",
+      "unsupported": 0
+    },
+    {
+      "checked": 20736,
+      "failed": 0,
+      "functions": 2592,
+      "metrics": {
+        "casts": 371,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 4687,
+        "single_use": 2344
+      },
+      "mode": "sample",
+      "path": "target/typed/holdout/2",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 864,
+          "false_pointer": 0,
+          "family": "bucket",
+          "full": 864,
+          "pointer": 864,
+          "records": 864,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "window",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "walk",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        }
+      ],
+      "seconds": 0.299735208,
+      "sha256": "d48f4eea08c30e512869b25791f4c5b0c6ff7c7065be81b9ed22d3bc33b188a0",
+      "unsupported": 0
+    },
+    {
+      "checked": 20736,
+      "failed": 0,
+      "functions": 2592,
+      "metrics": {
+        "casts": 371,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 3332,
+        "single_use": 988
+      },
+      "mode": "named",
+      "path": "target/typed/holdout/s",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 864,
+          "false_pointer": 0,
+          "family": "bucket",
+          "full": 864,
+          "pointer": 864,
+          "records": 864,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "window",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "walk",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        }
+      ],
+      "seconds": 0.217976666,
+      "sha256": "266f60ff19b1445ad598b1f607e8d33ac60acffbb53bae39eacac4b31437a49e",
+      "unsupported": 0
+    },
+    {
+      "checked": 20736,
+      "failed": 0,
+      "functions": 2592,
+      "metrics": {
+        "casts": 371,
+        "gotos": 0,
+        "indirect_calls": 0,
+        "locals": 3332,
+        "single_use": 988
+      },
+      "mode": "sample",
+      "path": "target/typed/holdout/s",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 864,
+          "false_pointer": 0,
+          "family": "bucket",
+          "full": 864,
+          "pointer": 864,
+          "records": 864,
+          "signedness": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "window",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "exact_bucket_layout": 0,
+          "false_pointer": 0,
+          "family": "walk",
+          "full": 864,
+          "pointer": 864,
+          "records": 0,
+          "signedness": 0
+        }
+      ],
+      "seconds": 0.214009791,
+      "sha256": "38c94f1561192df6530786a0d82dd1d44301502b0a557b0ab8366bfdd2e4571d",
+      "unsupported": 0
+    }
+  ],
+  "ida_stripped": [
+    {
+      "path": "target/typed/dev/2",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "row",
+          "matched": 864,
+          "pointer": 432
+        },
+        {
+          "arity": 864,
+          "deep": 216,
+          "false_pointer": 0,
+          "family": "chain",
+          "matched": 864,
+          "pointer": 216
+        },
+        {
+          "arity": 864,
+          "deep": 216,
+          "false_pointer": 0,
+          "family": "relay",
+          "matched": 864,
+          "pointer": 216
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "member",
+          "matched": 864,
+          "pointer": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "derived",
+          "matched": 864,
+          "pointer": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "choice",
+          "matched": 864,
+          "pointer": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "lanes",
+          "matched": 864,
+          "pointer": 0
+        },
+        {
+          "arity": 864,
+          "deep": 216,
+          "false_pointer": 0,
+          "family": "offset",
+          "matched": 864,
+          "pointer": 216
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "mask",
+          "matched": 864,
+          "pointer": 216
+        }
+      ],
+      "sha256": "4ee2054a78fba87568d15657c5a5e96073dbcbfb5ad9a8a0779f3ed2bf8a67bd"
+    },
+    {
+      "path": "target/typed/dev/s",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "row",
+          "matched": 864,
+          "pointer": 432
+        },
+        {
+          "arity": 864,
+          "deep": 216,
+          "false_pointer": 0,
+          "family": "chain",
+          "matched": 864,
+          "pointer": 216
+        },
+        {
+          "arity": 864,
+          "deep": 216,
+          "false_pointer": 0,
+          "family": "relay",
+          "matched": 864,
+          "pointer": 216
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "member",
+          "matched": 864,
+          "pointer": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "derived",
+          "matched": 864,
+          "pointer": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "choice",
+          "matched": 864,
+          "pointer": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "lanes",
+          "matched": 864,
+          "pointer": 0
+        },
+        {
+          "arity": 864,
+          "deep": 216,
+          "false_pointer": 0,
+          "family": "offset",
+          "matched": 864,
+          "pointer": 216
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "mask",
+          "matched": 864,
+          "pointer": 216
+        }
+      ],
+      "sha256": "4ee2054a78fba87568d15657c5a5e96073dbcbfb5ad9a8a0779f3ed2bf8a67bd"
+    },
+    {
+      "path": "target/typed/holdout/2",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "bucket",
+          "matched": 864,
+          "pointer": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "window",
+          "matched": 864,
+          "pointer": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "walk",
+          "matched": 864,
+          "pointer": 124
+        }
+      ],
+      "sha256": "d48f4eea08c30e512869b25791f4c5b0c6ff7c7065be81b9ed22d3bc33b188a0"
+    },
+    {
+      "path": "target/typed/holdout/s",
+      "rows": [
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "bucket",
+          "matched": 864,
+          "pointer": 0
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "window",
+          "matched": 864,
+          "pointer": 864
+        },
+        {
+          "arity": 864,
+          "deep": 0,
+          "false_pointer": 0,
+          "family": "walk",
+          "matched": 864,
+          "pointer": 124
+        }
+      ],
+      "sha256": "38c94f1561192df6530786a0d82dd1d44301502b0a557b0ab8366bfdd2e4571d"
+    }
+  ]
+}

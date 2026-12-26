@@ -1,0 +1,5 @@
+585 candidates, 0 failed starts, 535 with warnings, 48713 instruction visits, 1899 opaque
+{"control leaves estimated function range": 131, "control stops": 66, "incomplete callee arguments marked with ...": 466, "possible tail transfer": 16, "unlifted instructions": 213, "unresolved flag dependencies retained as flags(...)": 169, "unresolved indirect branch": 34, "unresolved indirect call": 127}
+Rendering {"Registers": 547, "Ssa": 38}
+1731 partial call sites, 1403 with known register reads
+[("add", 146), ("ccmp", 141), ("movi", 116), ("and", 114), ("ushll", 107), ("orr", 102), ("ushll2", 91), ("bfi", 68), ("clz", 65), ("mvn", 60), ("fmov", 58), ("ldaddl", 51), ("ldp", 50), ("dmb", 48), ("lsl", 47), ("umaddl", 45), ("cmeq", 43), ("extr", 42), ("lsr", 37), ("rbit", 36), ("ushl", 36), ("ushr", 36), ("cmp", 34), ("dup", 29)]

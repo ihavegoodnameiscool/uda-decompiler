@@ -1,0 +1,29 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 905 61 61 50 50 1051 1039 0 0 0
+arm64 453 20 20 18 18 482 472 0 0 0
+box2d 432 21 21 17 17 375 363 0 0 0
+mpack 404 25 25 24 24 629 629 0 0 0
+ogg 69 15 15 9 9 47 47 0 0 0
+x64 452 41 41 32 32 569 567 0 0 0
+Remaining opaque instructions [('rep', 10), ('rol', 9), ('ldpsw', 8), ('mov', 8), ('idiv', 7), ('rev16', 6), ('bt', 3), ('add', 2), ('test', 2), ('movzx', 2), ('addv', 1), ('tbl', 1), ('mul', 1), ('imul', 1)]
+Changes by build and function, previous hit, current hit, IDA hit
+arm64_clang_0_box2d BufferMove False True True
+arm64_clang_2_box2d GetInverse22 False True True
+arm64_clang_2_box2d GetCurrentLengthA False True True
+arm64_clang_2_box2d Solve33 False True False
+arm64_clang_s_box2d Solve33 False True False
+arm64_clang_s_box2d GetInverse22 False True True
+arm64_clang_s_box2d GetCurrentLengthA False True True
+arm64_clang_s_box2d GetSymInverse33 False True True
+arm64_clang_s_box2d GetCurrentLength False True True
+arm64_clang_s_box2d Solve22 False True True
+arm64_gcc_2_box2d GetCurrentLengthA False True False
+arm64_gcc_2_box2d GetCurrentLength False True False
+x64_clang_0_box2d GetSymInverse33 False True True
+x64_clang_2_box2d GetInverse22 False True True
+x64_clang_2_box2d GetCurrentLength False True False
+x64_clang_2_box2d Solve22 False True True
+x64_gcc_2_box2d Solve22 False True True
+x64_gcc_2_box2d Solve33 False True True
+x64_gcc_2_box2d GetSymInverse33 False True True
+x64_gcc_s_box2d Solve22 False True True

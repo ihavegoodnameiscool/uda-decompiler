@@ -1,0 +1,6 @@
+project,name,branches,change,builds
+math,mp_init_size,2,loss,4
+speex,multiply_frac,2,loss,2
+parson,json_set_float_serialization_format,2,loss,1
+speex,jitter_buffer_get_another,2,gain,1
+zlib,adler32_combine_,2,gain,1

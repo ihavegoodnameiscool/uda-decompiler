@@ -1,0 +1,77 @@
+{
+  "ledger": {
+    "matched": 574,
+    "before": {
+      "gotos": 2932,
+      "labels": 1657,
+      "breaks": 629,
+      "continues": 260,
+      "one_shot": 17,
+      "returns": 1247,
+      "switches": 11,
+      "lines": 48426,
+      "characters": 1755948
+    },
+    "after": {
+      "gotos": 2504,
+      "labels": 1429,
+      "breaks": 953,
+      "continues": 266,
+      "one_shot": 101,
+      "returns": 1284,
+      "switches": 10,
+      "lines": 48073,
+      "characters": 1784056
+    }
+  },
+  "O2": {
+    "matched": 1146,
+    "before": {
+      "gotos": 3163,
+      "labels": 1802,
+      "breaks": 999,
+      "continues": 266,
+      "one_shot": 16,
+      "returns": 2746,
+      "switches": 106,
+      "lines": 62837,
+      "characters": 2245819
+    },
+    "after": {
+      "gotos": 2726,
+      "labels": 1576,
+      "breaks": 1350,
+      "continues": 274,
+      "one_shot": 104,
+      "returns": 2770,
+      "switches": 106,
+      "lines": 62309,
+      "characters": 2267589
+    }
+  },
+  "Os": {
+    "matched": 1146,
+    "before": {
+      "gotos": 3163,
+      "labels": 1802,
+      "breaks": 999,
+      "continues": 266,
+      "one_shot": 16,
+      "returns": 2170,
+      "switches": 106,
+      "lines": 59283,
+      "characters": 2082591
+    },
+    "after": {
+      "gotos": 2726,
+      "labels": 1576,
+      "breaks": 1350,
+      "continues": 274,
+      "one_shot": 104,
+      "returns": 2194,
+      "switches": 106,
+      "lines": 58755,
+      "characters": 2104361
+    }
+  }
+}

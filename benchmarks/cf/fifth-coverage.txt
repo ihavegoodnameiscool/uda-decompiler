@@ -1,0 +1,12 @@
+subset pairs old_opaque uda_opaque old_affected uda_affected old_args uda_args ida_only_with_asm now_clear now_exact
+all 864 28 28 16 16 1098 1098 0 0 0
+arm64 432 17 17 6 6 590 590 0 0 0
+ray 432 6 6 5 5 461 461 0 0 0
+speex 432 22 22 11 11 637 637 0 0 0
+x64 432 11 11 10 10 508 508 0 0 0
+Remaining opaque instructions [('ld2', 6), ('sbb', 6), ('rep', 5), ('ld4', 4), ('st2', 3), ('ld1r', 3), ('add', 1)]
+Changes by build and function, previous hit, current hit, IDA hit
+arm64_clang_0_speex multiply_frac False True True
+arm64_gcc_0_speex multiply_frac False True True
+x64_clang_0_speex jitter_buffer_get_another False True False
+x64_gcc_0_speex jitter_buffer_get_another False True False

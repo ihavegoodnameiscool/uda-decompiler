@@ -1,0 +1,32 @@
+function,site,before,after,explicit_frame_after,open_calls_in_function_after,argument_status,arguments,machine_inputs,evidence_or_blocker
+0x10000db38,0x10000dd64,PartialSsa,Ssa,False,0,recovered,x0 x1 x2,,inferred saved receiver with bounded bytes or argument record
+0x10000db38,0x10000dd88,PartialSsa,Ssa,False,0,recovered,x0 x1 x2,,inferred saved receiver with bounded bytes or argument record
+0x10000e394,0x10000e450,PartialSsa,PartialSsa,True,2,recovered,x0 x1 x2,,inferred immutable slice corroborated by candidate reads
+0x100014200,0x10001427c,PartialSsa,Ssa,False,0,recovered,x0 x1 x2,,inferred repeated paired receiver and literal slice
+0x100014200,0x1000144b8,PartialSsa,Ssa,False,0,recovered,x0 x1 x2,,inferred repeated paired receiver and literal slice
+0x100014200,0x1000144e8,PartialSsa,Ssa,False,0,recovered,x0 x1 x2,,"inferred receiver, context and copied local record"
+0x100019c4c,0x10001a000,PartialSsa,Ssa,False,0,recovered,x0,,inferred receiver from matching unary wrappers
+0x10001a830,0x10001a84c,PartialSsa,Ssa,False,0,recovered,x0,x8,inferred receiver and X8 result storage from repeated pair reads
+0x10001a830,0x10001a894,PartialSsa,Ssa,False,0,recovered,x0,x8,inferred receiver and X8 result storage from repeated pair reads
+0x10001a8f8,0x10001ab5c,PartialSsa,PartialSsa,True,6,recovered,x0 x1,,inferred receiver and record shared by alternate direct call
+0x10001e04c,0x10001e128,PartialSsa,PartialSsa,False,0,recovered,x0,,tlv_descriptor.thunk
+0x100022ac4,0x100022d7c,PartialSsa,PartialSsa,False,0,recovered,x0,,inferred receiver from matching unary wrappers
+0x10002b8a0,0x10002b914,PartialSsa,Ssa,False,0,recovered,x0 x1,,"inferred receiver and context, restored dispatch table"
+0x10002b8a0,0x10002b944,PartialSsa,Ssa,False,0,recovered,x0 x1 x2,,inferred paired receiver and immutable slice
+0x10002b8a0,0x10002b998,PartialSsa,Ssa,False,0,recovered,x0 x1,,"inferred receiver and context, restored dispatch table"
+0x10002e9ec,0x10002eab4,PartialSsa,PartialSsa,True,5,recovered,x0 x1 x2,,inferred repeated paired receiver and literal slice
+0x10002e9ec,0x10002eaf8,PartialSsa,PartialSsa,True,5,open,,,"Mutable dispatch pointer, insufficient evidence for argument count"
+0x10002e9ec,0x10002ec1c,PartialSsa,PartialSsa,True,5,recovered,x0 x1 x2,,inferred repeated receiver and parallel indexed slice tables
+0x10002e9ec,0x10002ec3c,PartialSsa,PartialSsa,True,5,recovered,x0 x1 x2,,inferred paired receiver and branch-specific slices
+0x10002fc68,0x10002fca0,PartialSsa,Ssa,False,0,recovered,x0 x1,,inferred receiver and scalar from repeated delimiter method
+0x10002fc68,0x10002fe4c,PartialSsa,Ssa,False,0,recovered,x0 x1 x2,,inferred receiver and byte range from matching method calls
+0x10002fc68,0x10002fe68,PartialSsa,Ssa,False,0,recovered,x0 x1,,inferred receiver and scalar from repeated delimiter method
+0x10002fc68,0x10002fe84,PartialSsa,Ssa,False,0,recovered,x0 x1 x2,,inferred receiver and byte range from matching method calls
+0x10002fc68,0x10002ff54,PartialSsa,Ssa,False,0,recovered,x0 x1 x2,,inferred receiver and byte range from matching method calls
+0x10002fc68,0x10002ff6c,PartialSsa,Ssa,False,0,recovered,x0 x1,,inferred receiver and scalar from repeated delimiter method
+0x10002ffd8,0x100030000,PartialSsa,Ssa,False,0,recovered,x0 x1,,inferred receiver and scalar from repeated delimiter method
+0x10002ffd8,0x100030038,PartialSsa,Ssa,False,0,recovered,x0 x1,,inferred receiver and scalar from repeated delimiter method
+0x10002ffd8,0x100030058,PartialSsa,Ssa,False,0,recovered,x0 x1 x2,,inferred receiver and byte range from matching method calls
+0x10002ffd8,0x100030068,PartialSsa,Ssa,False,0,recovered,x0 x1,,inferred receiver and scalar from repeated delimiter method
+0x100033114,0x100033188,PartialSsa,Ssa,False,0,recovered,x0 x1,x8,inferred callback with forwarded X8 storage
+0x1000334bc,0x1000335c0,PartialSsa,PartialSsa,True,2,open,,,Incoming paths disagree on forwarded X4

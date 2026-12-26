@@ -1,0 +1,61 @@
+x86_64-linux-gnu -O0 weighted passed
+x86_64-linux-gnu -O0 clamp passed
+x86_64-linux-gnu -O0 pick passed
+x86_64-linux-gnu -O0 checksum passed
+x86_64-linux-gnu -O2 weighted passed
+x86_64-linux-gnu -O2 clamp passed
+x86_64-linux-gnu -O2 pick passed
+/var/folders/v_/7_8l7sb12cbc8mfnb9l078qr0000gn/T/tmp.8h2I8x8xsh/out.c:23:23: warning: passing arguments to 'uda_opaque' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+   23 |             uda_opaque("mov [rsi+rcx],ah"); /* 0x2011a1 */
+      |                       ^
+/var/folders/v_/7_8l7sb12cbc8mfnb9l078qr0000gn/T/tmp.8h2I8x8xsh/out.c:39:19: warning: passing arguments to 'uda_opaque' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+   39 |         uda_opaque("mov [rsi+rdx],ah"); /* 0x2011dd */
+      |                   ^
+/var/folders/v_/7_8l7sb12cbc8mfnb9l078qr0000gn/T/tmp.8h2I8x8xsh/out.c:45:19: warning: passing arguments to 'uda_opaque' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+   45 |         uda_opaque("mov [rsi+rdx+1],ah"); /* 0x2011ee */
+      |                   ^
+/var/folders/v_/7_8l7sb12cbc8mfnb9l078qr0000gn/T/tmp.8h2I8x8xsh/out.c:51:19: warning: passing arguments to 'uda_opaque' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+   51 |         uda_opaque("mov [rsi+rdx+2],ah"); /* 0x201200 */
+      |                   ^
+/var/folders/v_/7_8l7sb12cbc8mfnb9l078qr0000gn/T/tmp.8h2I8x8xsh/out.c:57:19: warning: passing arguments to 'uda_opaque' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+   57 |         uda_opaque("mov [rsi+rdx+3],ah"); /* 0x201212 */
+      |                   ^
+5 warnings generated.
+x86_64-linux-gnu -O2 checksum passed
+thumbv7m-none-eabi -O0 weighted passed
+thumbv7m-none-eabi -O0 clamp passed
+thumbv7m-none-eabi -O0 pick passed
+thumbv7m-none-eabi -O0 checksum passed
+/var/folders/v_/7_8l7sb12cbc8mfnb9l078qr0000gn/T/tmp.8h2I8x8xsh/out.c:5:15: warning: passing arguments to 'uda_opaque' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+    5 |     uda_opaque("bx lr"); /* 0x20102 */
+      |               ^
+/var/folders/v_/7_8l7sb12cbc8mfnb9l078qr0000gn/T/tmp.8h2I8x8xsh/out.c:6:18: warning: passing arguments to 'indirect_jump' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+    6 |     indirect_jump("bx lr"); /* 0x20102 */
+      |                  ^
+2 warnings generated.
+thumbv7m-none-eabi -O2 weighted passed
+thumbv7m-none-eabi -O2 clamp passed
+thumbv7m-none-eabi -O2 pick passed
+/var/folders/v_/7_8l7sb12cbc8mfnb9l078qr0000gn/T/tmp.8h2I8x8xsh/out.c:4:15: warning: passing arguments to 'uda_opaque' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+    4 |     uda_opaque("bx lr"); /* 0x20180 */
+      |               ^
+/var/folders/v_/7_8l7sb12cbc8mfnb9l078qr0000gn/T/tmp.8h2I8x8xsh/out.c:5:18: warning: passing arguments to 'indirect_jump' without a prototype is deprecated in all versions of C and is not supported in C23 [-Wdeprecated-non-prototype]
+    5 |     indirect_jump("bx lr"); /* 0x20180 */
+      |                  ^
+2 warnings generated.
+thumbv7m-none-eabi -O2 checksum passed
+Stripped ELF recovered four disjoint function ranges
+Thumb VFP matched eight register effects
+arm64_gcc_2_fixtures
+x64_gcc_2_fixtures
+ida 16 of 16
+uda 16 of 16
+json0
+json2
+lua0
+lua2
+lz0
+lz2
+All 250 public outputs identical
+{'functions': 84, 'instructions': 3451, 'direct_transfers': 556}
+250/250 passed standalone C syntax checking
