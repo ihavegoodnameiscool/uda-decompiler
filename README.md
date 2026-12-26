@@ -98,20 +98,32 @@ target/release/uda target/ledger diagnostics --decompile
 
 These commands inspect possible static paths; they do not execute the input. Architecture coverage and known limits are documented in the [decompiler design notes](docs/decompiler.md) and [detailed CLI guide](docs/reference.md#decompile-and-follow-calls).
 
-## Benchmarks and evidence
+## Benchmarks vs Hex-Rays
 
-Benchmark code, frozen results, and reproduction steps live in [`benchmarks/`](benchmarks/).
+We publish the frozen manifests, per-case results, scoring scripts, and limitations—not just aggregate scores. These reports use different UDA builds and metrics, so treat them as separate evaluations rather than one leaderboard.
 
-| Resource | What it covers |
-| --- | --- |
-| [DecBench evaluation](benchmarks/decbench/README.md) | Native C export, upstream DecBench scoring, reproduction steps, and limitations |
-| [Independent local comparison](benchmarks/blind/README.md) | A frozen holdout comparison with local Hex-Rays, including hashes and procedure |
-| [Quality reports](docs/quality.md) | Side-by-side pseudocode, control flow, signatures, objects, and regression checks |
-| [Control-flow suite](benchmarks/cf/README.md) | Control-flow comparisons and coverage measurements |
-| [SSA suite](benchmarks/ssa/README.md) | SSA-focused analysis and checks |
-| [All benchmark suites](benchmarks/) | Additional IR, latency, loop, holdout, and historical runs |
+### Exact control-flow graph matches
 
-These reports measure specific samples and metrics. They do not establish semantic equivalence or guarantee performance on other binaries.
+| Evaluation | Cases | UDA | Hex-Rays / IDA | UDA minus IDA |
+| --- | ---: | ---: | ---: | ---: |
+| [Full development replay](benchmarks/control/README.md) | 7,674 | 2,269 | 2,217 | +52 |
+| [Independent bzip2, zlib, and JsonCpp holdout](benchmarks/fresh/report.md#independent-comparison) | 1,019 | 319 | 352 | −33 |
+| [Independent SDS and libcsv holdout](benchmarks/seventh/README.md) | 706 | 231 | 287 | −56 |
+
+The full replay's lead is sensitive to project mix. On the 7,446 cases with graphs from both tools, UDA leads **2,221 to 2,217**; see the [leave-one-project-out and weighted results](benchmarks/control/README.md) for the full context.
+
+### DecBench: perfect on any available metric
+
+| Evaluation | Cases | UDA | IDA reference | UDA minus IDA |
+| --- | ---: | ---: | ---: | ---: |
+| [Blind cJSON, Lua, and LZ4 holdout](benchmarks/blind/README.md) | 360 | 164 | 173 with addresses; 157 automatic | −9 with addresses; +7 vs automatic |
+| [Public sample](benchmarks/decbench/paired-report.md) | 250 | 91 | 77 published | +14 |
+
+The public sample informed development and is an in-sample result. Under this scoring rule, a perfect graph alone can count as a hit even when expressions or types are wrong.
+
+Browse [all benchmark suites](benchmarks/), the [DecBench procedure and results](benchmarks/decbench/README.md), [control-flow measurements](benchmarks/cf/README.md), [SSA checks](benchmarks/ssa/README.md), and [side-by-side quality reports](docs/quality.md).
+
+Graph matches measure control-flow shape, not data flow, types, readability, or semantic equivalence. Percentages across these tables are not directly comparable, and no result guarantees performance on other binaries.
 
 ## Library API
 
