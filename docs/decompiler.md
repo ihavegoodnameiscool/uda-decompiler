@@ -1,5 +1,7 @@
 # UDA native decompiler
 
+[First walkthrough](start.md) · [CLI examples](reference.md#decompile-and-follow-calls) · [Benchmark findings](../benchmarks/README.md) · [Quality history](quality.md)
+
 ## Partial SSA, paired writes and object results
 
 The [SSA builder](../crates/uda-analysis/src/ssa/mod.rs) has a separate
@@ -978,7 +980,7 @@ edge if even one input can reach it.
 The target workflow is to select a function, inspect its pseudocode and follow a
 call to another function without losing the original call site. This is based on
 the [Hex-Rays interaction guide](https://docs.hex-rays.com/8.4/user-guide/decompiler/interactive).
-The [desktop](../README.md#desktop) and CLI share the Rust analysis library.
+The [desktop](reference.md#desktop) and CLI share the Rust analysis library.
 The desktop worker indexes basic block ranges for function lookup and
 queues F5 requests between functions. Static address propagation identifies
 candidate data references. The desktop groups references inside a string
@@ -1043,7 +1045,7 @@ and [compiled comparison](quality.md#version-6-benchmark).
 
 ## Interpreting a trace
 
-See the [example commands](../README.md#decompile-and-follow-calls). The
+See the [example commands](reference.md#decompile-and-follow-calls). The
 `functions` command lists the initial candidates. Direct calls can introduce
 additional functions during traversal. Thin 64-bit Mach-O files can retain
 linker function starts even when local symbol names are gone. The search

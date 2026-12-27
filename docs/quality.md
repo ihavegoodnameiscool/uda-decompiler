@@ -1,5 +1,9 @@
 # Decompiler quality
 
+[Findings and benchmark index](../benchmarks/README.md) · [Run the checks](#run-the-checks) · [What the benchmark measures](#what-the-benchmark-measures) · [Reproduce a comparison](#reproduce-a-comparison)
+
+The sections below describe different development snapshots. Counts can change as more functions become eligible for analysis.
+
 ## Recovering register listings and simplifying expressions
 
 [Ledger comparison](quality/recover57-ledger.html) · [Every original register fallback](quality/recover57-fallbacks.csv) · [Partial listings](quality/recover57-ledger.csv) · [Method](decompiler.md)
@@ -2414,7 +2418,7 @@ check above tests four functions directly.
 
 ## Inspect the analysis
 
-Run the [ledger example](../README.md#decompile-and-follow-calls) first.
+Run the [ledger example](reference.md#decompile-and-follow-calls) first.
 
 ```sh
 target/release/uda target/ledger decompile total --ssa --blocks

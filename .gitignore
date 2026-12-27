@@ -1,1 +1,8 @@
-/target
+/target/
+.DS_Store
+.idea/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+.env
+.env.local
