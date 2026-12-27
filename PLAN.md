@@ -1,6 +1,16 @@
 # UDA roadmap
 
-## After the Ledger review
+## Current priorities
+
+- Improve nested control flow. The [paired comparison](benchmarks/README.md#why-the-lead-changes) shows the largest remaining gap on functions with multiple branches.
+- Resolve the two [utf8proc export failures](benchmarks/loop28/README.md#exact-graph-matches) and the [i686 call-count discrepancy](benchmarks/loop28/README.md#independent-checks).
+- Check type recovery against known source and track regressions in [Ledger readability](docs/quality.md#recovering-register-listings-and-simplifying-expressions). Keep future first runs separate from replays.
+
+## Earlier planning notes
+
+The counts below refer to earlier builds. See the [benchmark index](benchmarks/README.md) for the later comparisons.
+
+### After the Ledger review
 
 The [28-function review](docs/quality/ledger-28.csv) leaves 25 partial
 listings. Next follow unavailable register values from each call through
@@ -9,7 +19,7 @@ x6 and x7 dependencies at 0x10000ffa4 and 0x1000309ec. Verify the
 downstream reads before treating any payload as inactive. Keep the
 three frame-only cases separate from the six with additional blockers.
 
-## After expression and wrapper recovery
+### After expression and wrapper recovery
 
 The [expression comparison](docs/quality.md) still shows 28 partial SSA
 functions in Ledger and 185 in each mixed build. Next separate the 26
@@ -19,7 +29,7 @@ their first unknown input. Check new signatures independently against
 source fixtures and track the newly closed cohort separately from the
 existing agreement metric.
 
-## Linked-image comparison
+### Linked-image comparison
 
 The [register review](docs/quality/registers-30.csv) leaves 28 of the
 original 30 partial functions open. Next track register values through

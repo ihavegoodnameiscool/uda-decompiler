@@ -1,5 +1,7 @@
 # UDA detailed reference
 
+[First walkthrough](start.md) · [Desktop](#desktop) · [Assistant](#opencode-go-assistant) · [Shortcuts](#desktop-workspace) · [CLI](#cli) · [Decompilation](#decompile-and-follow-calls) · [Library](#library) · [Checks](#checks)
+
 This is the full desktop, assistant, CLI, library, and development reference. [Back to the overview](../README.md).
 
 ## Desktop
